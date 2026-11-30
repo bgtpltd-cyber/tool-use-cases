@@ -1,0 +1,47 @@
+{
+ "date": "2026-11-30",
+ "items": [
+  {
+   "type": "Deadline",
+   "tool": "Claude Code",
+   "what": "Fast mode for Opus 4.8 is removed today, Nov 30, 2026 (deprecated Oct 30). If Opus 4.8 is still your model with fast mode on, the API rejects the request instead of falling back to standard speed, in Claude Code and in direct API calls.",
+   "source_name": "Claude Code docs: Fast mode (Opus 4.8 removal Nov 30, 2026)",
+   "source_url": "https://code.claude.com/docs/en/fast-mode",
+   "checked": "10:20 AM",
+   "test": "In Claude Code, use /model to switch to Opus 5.5 to keep fast mode (v2.1.280 or later), or run /fast off to stay on Opus 4.8. In API code, drop speed: \"fast\" from claude-opus-4-8 requests or move them to Opus 5.5.",
+   "use_case": "best-ai-coding-agents",
+   "deadlines": [
+    {
+     "date": "2026-11-30",
+     "label": "fast mode for Opus 4.8 removed"
+    }
+   ]
+  },
+  {
+   "type": "Deadline",
+   "tool": "Claude Code",
+   "what": "The v2.1.331 changelog says that in a release on or after Nov 30, 2026, plugin marketplaces listed in managed extraKnownMarketplaces will auto-update by default. The current release, v2.1.332, does not mention the switch yet.",
+   "source_name": "Claude Code CHANGELOG.md, v2.1.331",
+   "source_url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "checked": "10:20 AM",
+   "test": "If you manage Claude Code settings for a team, set \"autoUpdate\": false on any managed marketplace entry that must stay frozen before the next update. /status shows a Marketplace auto-update row.",
+   "use_case": "best-ai-coding-agents",
+   "deadlines": [
+    {
+     "date": "2026-11-30",
+     "label": "managed plugin marketplaces auto-update by default (on or after this date)"
+    }
+   ]
+  },
+  {
+   "type": "Breaking change",
+   "tool": "OpenCode",
+   "what": "v2.4.3 (Nov 29, 2026): skills loaded from an MCP server now ask for approval, and the approval covers one version, so OpenCode asks again when the server changes the skill's files. read now returns whole lines instead of cutting them at 2,000 characters.",
+   "source_name": "anomalyco/opencode release v2.4.3",
+   "source_url": "https://github.com/anomalyco/opencode/releases/tag/v2.4.3",
+   "checked": "10:20 AM",
+   "test": "Expect a new prompt the first time an agent loads each MCP skill, and again after the server updates it. If scripts parsed the old '(line truncated to 2000 chars)' marker from read, update them.",
+   "use_case": "best-ai-coding-agents"
+  }
+ ]
+}
