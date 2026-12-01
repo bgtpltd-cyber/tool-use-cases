@@ -245,7 +245,7 @@ UC = {  # slug: (title, blurb, [verdicts in the same order as the English picks]
   "ಟಾಪ್ ಪಿಕ್: ಫೈಲ್ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ, analysis ಮತ್ತು charts ಗಾಗಿ ಇದು ನಿಜವಾದ Python ರನ್ ಮಾಡುತ್ತದೆ.",
   "ಡೇಟಾ ವಿವರಿಸುವುದರಲ್ಲಿ ಮತ್ತು formulas ಬರೆಯುವುದರಲ್ಲಿ ಸೂಪರ್; ಅಪ್‌ಲೋಡ್ ಮಾಡಿದ ಫೈಲ್‌ಗಳ ಮೇಲೆ analysis ಕೂಡ ರನ್ ಮಾಡಬಲ್ಲದು.",
   "ಕೇವಲ data analysis ಗಾಗಿ ತಯಾರಾಗಿದೆ, non-coders ಗೆ ಇನ್ನಷ್ಟು ಸುಲಭ workflow ಜೊತೆ.",
-  "ಕೆಲಸ ಈಗಾಗಲೇ Excel ನಲ್ಲಿದ್ದರೆ ಬೆಸ್ಟ್; Microsoft 365 Copilot ಪ್ಲಾನ್ ಬೇಕು.",
+  "ಕೆಲಸ ಈಗಾಗಲೇ Excel ನಲ್ಲಿದ್ದರೆ ಬೆಸ್ಟ್. Excel ನಲ್ಲಿನ Copilot Microsoft 365 Personal, Family, Premium ಮತ್ತು Pro ನಲ್ಲಿ ಸೇರಿದೆ (AI ಚಂದಾದಾರರ ಮಾಲೀಕರಿಗೆ ಮಾತ್ರ), business Copilot ಯೋಜನೆಗಳಲ್ಲಿಯೂ.",
   "Google Sheets ಒಳಗೆ ಸಹಜ ಆಯ್ಕೆ."]),
  "best-ai-for-presentations": ("Presentations ಗೆ ಬೆಸ್ಟ್ AI", "Outline ಇಂದ ಚೆನ್ನಾಗಿರುವ slide deck ವರೆಗೆ, ಬೇಗ.", [
   "ಟಾಪ್ ಪಿಕ್: prompt ಕೊಡಿ ಅಥವಾ notes ಪೇಸ್ಟ್ ಮಾಡಿ, ಒಂದು ನಿಮಿಷದಲ್ಲಿ ಚೆನ್ನಾಗಿ ಕಾಣುವ deck ಪಡೆಯಿರಿ; PowerPoint ಗೆ export ಆಗುತ್ತದೆ.",

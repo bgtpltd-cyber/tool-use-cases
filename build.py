@@ -221,7 +221,7 @@ UC = [
   ("chatgpt","Top pick: upload a file and it runs real Python to analyze and chart it."),
   ("claude","Great at explaining data and writing formulas; can also run analysis on uploads."),
   ("julius","Built only for data analysis, with a friendlier workflow for non-coders."),
-  ("excel-copilot","Best when the work lives in Excel already; requires a Microsoft 365 Copilot plan."),
+  ("excel-copilot","Best when the work lives in Excel already. Copilot in Excel is included with Microsoft 365 Personal, Family, Premium and Pro (AI for the subscription owner only), and with business Copilot plans."),
   ("gemini","The natural pick inside Google Sheets.")]),
  ("best-ai-for-presentations","Best AI for presentations","Go from outline to a decent slide deck fast.",[
   ("gamma","Top pick: prompt or paste notes and get a good-looking deck in a minute; exports to PowerPoint."),

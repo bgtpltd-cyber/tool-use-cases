@@ -245,7 +245,7 @@ UC = {  # slug: (title, blurb, [verdicts in the same order as the English picks]
   "Top pick: file-ஐ upload செய்யுங்கள், analysis, charts-க்கு இது உண்மையான Python-ஐ run செய்யும்.",
   "Data-வை விளக்குவதிலும் formulas எழுதுவதிலும் அருமை; upload செய்த files-இல் analysis-உம் run செய்யும்.",
   "Data analysis-க்காக மட்டுமே உருவாக்கப்பட்டது, non-coders-க்கு இன்னும் எளிதான workflow உடன்.",
-  "வேலை ஏற்கனவே Excel-இல் இருந்தால் சிறந்தது; Microsoft 365 Copilot plan தேவை.",
+  "வேலை ஏற்கனவே Excel-இல் இருந்தால் சிறந்தது. Excel-இல் Copilot Microsoft 365 Personal, Family, Premium, Pro-இல் அடங்கும் (AI சந்தா உரிமையாளருக்கு மட்டும்), business Copilot திட்டங்களிலும்.",
   "Google Sheets-க்குள் இயல்பான தேர்வு."]),
  "best-ai-for-presentations": ("Presentations-க்கு சிறந்த AI", "Outline-இலிருந்து நல்ல slide deck வரை, சீக்கிரமாக.", [
   "Top pick: prompt கொடுங்கள் அல்லது notes-ஐ paste செய்யுங்கள், ஒரு நிமிடத்தில் அழகான deck கிடைக்கும்; PowerPoint-க்கு export ஆகும்.",

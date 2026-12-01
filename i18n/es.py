@@ -245,7 +245,7 @@ UC = {  # slug: (title, blurb, [verdicts in the same order as the English picks]
   "Opción n.º 1: sube un archivo y la herramienta ejecuta Python de verdad para analizarlo y crear gráficos.",
   "Muy bueno para explicar datos y escribir fórmulas; también puede ejecutar análisis sobre los archivos que subes.",
   "Hecho solo para análisis de datos, con un flujo más amigable para quienes no programan.",
-  "Lo mejor cuando el trabajo ya vive en Excel; requiere un plan de Microsoft 365 Copilot.",
+  "Lo mejor cuando el trabajo ya vive en Excel. Copilot en Excel viene en Microsoft 365 Personal, Family, Premium y Pro (la IA es solo para el titular de la suscripción) y en los planes Copilot para empresas.",
   "La opción natural dentro de Google Sheets."]),
  "best-ai-for-presentations": ("Mejor IA para presentaciones", "Del esquema a una presentación decente, en poco tiempo.", [
   "Opción n.º 1: escribe un prompt o pega tus notas y obtén una presentación atractiva en un minuto; exporta a PowerPoint.",

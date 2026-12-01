@@ -245,7 +245,7 @@ UC = {  # slug: (title, blurb, [verdicts in the same order as the English picks]
   "टॉप पिक: फ़ाइल अपलोड करें और यह analysis और charts के लिए असली Python चलाता है।",
   "डेटा समझाने और formulas लिखने में बढ़िया; अपलोड की गई फ़ाइलों पर analysis भी चला सकता है।",
   "सिर्फ़ data analysis के लिए बना है, non-coders के लिए ज़्यादा आसान workflow के साथ।",
-  "बेस्ट, जब काम पहले से Excel में है; इसके लिए Microsoft 365 Copilot प्लान चाहिए।",
+  "बेस्ट, जब काम पहले से Excel में है। Excel में Copilot, Microsoft 365 Personal, Family, Premium और Pro में शामिल है (AI सिर्फ़ सब्सक्रिप्शन के मालिक के लिए), और business Copilot प्लान में भी।",
   "Google Sheets के अंदर सबसे स्वाभाविक चॉइस।"]),
  "best-ai-for-presentations": ("Presentations के लिए बेस्ट AI", "Outline से ठीक-ठाक slide deck तक, जल्दी।", [
   "टॉप पिक: prompt लिखें या notes पेस्ट करें और एक मिनट में अच्छा दिखने वाला deck पाएँ; PowerPoint में export होता है।",

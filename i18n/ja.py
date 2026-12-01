@@ -245,7 +245,7 @@ UC = {  # slug: (title, blurb, [verdicts in the same order as the English picks]
   "一番のおすすめ。ファイルをアップロードすると、実際にPythonを実行して分析とグラフ作成をしてくれます。",
   "データの説明や数式作りがとても上手。アップロードしたファイルの分析もできます。",
   "データ分析専用に作られていて、コードを書かない人にもやさしい流れです。",
-  "作業がすでにExcelの中にあるならこれ。Microsoft 365 Copilotのプランが必要です。",
+  "作業がすでにExcelの中にあるならこれ。ExcelのCopilotはMicrosoft 365 Personal、Family、Premium、Proに含まれ（AIは契約者本人のみ）、ビジネス向けCopilotプランにも付きます。",
   "Google Sheetsの中なら自然な選択肢。"]),
  "best-ai-for-presentations": ("プレゼン資料作りにおすすめのAI", "アウトラインからちゃんとしたスライドまで、素早く。", [
   "一番のおすすめ。promptを書くかメモを貼るだけで、1分で見栄えのいい資料に。PowerPointにも書き出せます。",

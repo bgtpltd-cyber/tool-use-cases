@@ -245,7 +245,7 @@ UC = {  # slug: (title, blurb, [verdicts in the same order as the English picks]
   "ടോപ് പിക്: ഫയൽ അപ്‌ലോഡ് ചെയ്യൂ, analysis-നും charts-നും ഇത് യഥാർത്ഥ Python run ചെയ്യും.",
   "ഡാറ്റ വിശദീകരിക്കുന്നതിലും formulas എഴുതുന്നതിലും മിടുക്കൻ; അപ്‌ലോഡ് ചെയ്ത ഫയലുകളിൽ analysis-ഉം run ചെയ്യും.",
   "Data analysis-ന് വേണ്ടി മാത്രം ഉണ്ടാക്കിയത്, non-coders-ന് കൂടുതൽ എളുപ്പമുള്ള workflow-ഓടെ.",
-  "ജോലി ഇപ്പോൾ തന്നെ Excel-ലാണെങ്കിൽ മികച്ചത്; Microsoft 365 Copilot പ്ലാൻ വേണം.",
+  "ജോലി ഇപ്പോൾ തന്നെ Excel-ലാണെങ്കിൽ മികച്ചത്. Excel-ലെ Copilot Microsoft 365 Personal, Family, Premium, Pro പ്ലാനുകളിൽ ഉൾപ്പെടുന്നു (AI സബ്‌സ്ക്രിപ്ഷൻ ഉടമയ്ക്ക് മാത്രം), business Copilot പ്ലാനുകളിലും.",
   "Google Sheets-നുള്ളിൽ സ്വാഭാവികമായ ചോയ്സ്."]),
  "best-ai-for-presentations": ("Presentations-ന് മികച്ച AI", "Outline-ൽ നിന്ന് കൊള്ളാവുന്ന ഒരു slide deck-ലേക്ക്, പെട്ടെന്ന്.", [
   "ടോപ് പിക്: prompt കൊടുക്കൂ അല്ലെങ്കിൽ notes paste ചെയ്യൂ, ഒരു മിനിറ്റിനുള്ളിൽ ഭംഗിയുള്ള deck നേടൂ; PowerPoint-ലേക്ക് export ആകും.",

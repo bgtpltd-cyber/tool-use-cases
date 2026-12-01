@@ -245,7 +245,7 @@ UC = {  # slug: (title, blurb, [verdicts in the same order as the English picks]
   "టాప్ పిక్: ఫైల్ అప్‌లోడ్ చేయండి, analysis, charts కోసం ఇది అసలైన Python రన్ చేస్తుంది.",
   "డేటాను వివరించడంలో, formulas రాయడంలో సూపర్; అప్‌లోడ్ చేసిన ఫైల్స్‌పై analysis కూడా రన్ చేయగలదు.",
   "కేవలం data analysis కోసమే తయారైంది, non-coders కి మరింత సులువైన workflow తో.",
-  "పని ఇప్పటికే Excelలో ఉంటే బెస్ట్; Microsoft 365 Copilot ప్లాన్ అవసరం.",
+  "పని ఇప్పటికే Excelలో ఉంటే బెస్ట్. Excel లో Copilot Microsoft 365 Personal, Family, Premium, Proలో ఉంటుంది (AI సబ్‌స్క్రిప్షన్ యజమానికి మాత్రమే), business Copilot ప్లాన్‌లలో కూడా.",
   "Google Sheets లోపల సహజమైన ఎంపిక."]),
  "best-ai-for-presentations": ("Presentations కోసం బెస్ట్ AI", "Outline నుంచి బాగుండే slide deck వరకు, త్వరగా.", [
   "టాప్ పిక్: prompt రాయండి లేదా notes పేస్ట్ చేయండి, ఒక్క నిమిషంలో బాగా కనిపించే deck పొందండి; PowerPointకి export అవుతుంది.",
