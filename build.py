@@ -304,13 +304,15 @@ UC = [
   ("coda","Pick it when your docs are really mini-apps with tables and automations.")]),
 ]
 
-NEW_UPDATED = "2026-11-05"  # shown as "Last updated" on /new/ (all locales)
+NEW_UPDATED = "2026-12-01"  # shown as "Last updated" on /new/ (all locales)
 REVIEWED = "2026-10-22"  # date every pick on every use-case page was last re-verified (full scan, Oct 22, 2026); bump only after a full re-check
-SITE_UPDATED = "2026-11-30"  # sitemap <lastmod> for pages without their own date; bump when you redeploy changed content
+SITE_UPDATED = "2026-12-01"  # sitemap <lastmod> for pages without their own date; bump when you redeploy changed content
 SHOW_SPONSOR_SLOT = False  # no sponsor box above the picks until a real sponsor is booked (the /sponsor/ page still shows the example)
 # Dated launches / major releases for /new/, newest first. Every entry was checked against the linked source on NEW_UPDATED.
 # (key, name, product/official url, iso date, source url, use-case slug, one-line description). Not catalog tools: T and UC stay frozen.
 RELEASES = [
+ ("workspace-mcp-ga", "Google Workspace MCP servers and CLI (GA)", "https://developers.google.com/workspace/guides/configure-mcp-servers", "2026-11-24", "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html", "best-ai-for-agent-frameworks",
+  "Google made Workspace MCP servers and the official Workspace CLI generally available on Nov 24, paired with a new Workspace AI Tools Addendum. Google says AI agents or similar access tools must use those MCP servers or the CLI to access Workspace data, rather than calling Workspace REST APIs directly, and that technical enforcement begins February 1, 2027. Official usage-tier docs also say Scaled-tier billing starts April 1, 2027. On Gmail, send, reply, and forward are listed on /mcp/v1 only, not on the /mcp/v1self fallback."),
  ("copilot-xcode-assistant", "GitHub Copilot in Xcode's coding assistant (public preview)", "https://github.com/features/copilot", "2026-11-04", "https://github.blog/changelog/2026-11-04-github-copilot-is-now-available-in-xcodes-coding-assistant", "best-ai-coding-agents",
   "Use GitHub Copilot directly in Xcode's built-in coding assistant, starting with Xcode 27.3 beta on macOS Tahoe 26.6 or later. Set it up under Xcode > Settings > Intelligence. All Copilot plans are supported, and the separate Copilot for Xcode extension stays available."),
  ("mcp-servers-2-3", "MCP reference servers v2.3.0", "https://github.com/modelcontextprotocol/servers", "2026-11-04", "https://github.com/modelcontextprotocol/servers/releases/tag/v2.3.0", "best-ai-for-agent-frameworks",

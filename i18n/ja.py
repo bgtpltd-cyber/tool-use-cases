@@ -346,6 +346,7 @@ MONTHS = ['1月', '2月', '3月', '4月', '5月', '6月', '7月', '8月', '9月'
 DATE_MD = '{m}{d}日'
 DATE_MDY = '{y}年{m}{d}日'
 RELEASES = {
+ 'workspace-mcp-ga': 'Googleは11月24日、Workspace MCPサーバーと公式Workspace CLIを一般提供し、あわせて新しいWorkspace AI Tools Addendumを公開しました。Googleによると、AIエージェントまたは同様のアクセスツールは、WorkspaceのREST APIを直接呼び出すのではなく、これらのMCPサーバーまたはCLIを使ってWorkspaceデータにアクセスする必要があり、技術的な適用は2027年2月1日に始まります。公式の利用枠ドキュメントでは、Scaledティアの課金も2027年4月1日に始まるとされています。Gmailでは、送信・返信・転送は /mcp/v1 にのみ掲載され、フォールバックの /mcp/v1self にはありません。',
  'copilot-xcode-assistant': 'GitHub CopilotをXcodeの組み込みコーディングアシスタントで直接使えるようになりました。Xcode 27.3 beta以降、macOS Tahoe 26.6以降が必要です。Xcode > Settings > Intelligenceで設定します。すべてのCopilotプランに対応し、別のCopilot for Xcode拡張機能も引き続き利用できます。',
  'mcp-servers-2-3': 'Model Context Protocol公式リファレンスサーバーの新リリース。filesystemサーバーにappend_file、copy_file、--read-onlyモード、--confine-rootsが追加。fetchに--allowed-hostsの許可リストとタイムアウト設定、gitにgit_mergeとgit_remote、timeにget_time_agoが追加されました。',
  'copilot-fusion': 'タスクごとにモデルを選ぶ代わりにCopilot Fusionを選ぶと、Copilotが作業を複数のモデルに振り分けてくれます。GitHubによると、Fusion MaxはArtificial Analysis Coding Agent IndexでOpus 5.5 Max搭載のClaude Codeとの差が2ポイント以内で、タスクあたりの平均APIコストは約半分でした。一般提供中。',

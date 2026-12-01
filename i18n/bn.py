@@ -346,6 +346,7 @@ MONTHS = ['জানুয়ারি', 'ফেব্রুয়ারি', '�
 DATE_MD = '{d} {m}'
 DATE_MDY = '{d} {m}, {y}'
 RELEASES = {
+ 'workspace-mcp-ga': 'Google 24 নভেম্বর Workspace MCP servers ও অফিসিয়াল Workspace CLI generally available করেছে, এবং একটি নতুন Workspace AI Tools Addendum প্রকাশ করেছে। Google বলে, AI agents বা অনুরূপ access tools-কে Workspace ডেটায় যেতে সেই MCP servers বা CLI ব্যবহার করতে হবে, সরাসরি Workspace REST APIs call না করে, আর technical enforcement 1 ফেব্রুয়ারি 2027-এ শুরু হবে। অফিসিয়াল usage-tier docs-এ আরও বলা আছে Scaled-tier billing 1 এপ্রিল 2027-এ শুরু হবে। Gmail-এ send, reply ও forward শুধু /mcp/v1-এ listed, /mcp/v1self fallback-এ নয়।',
  'copilot-xcode-assistant': 'এখন GitHub Copilot সরাসরি Xcode-এর built-in coding assistant-এ ব্যবহার করুন, Xcode 27.3 beta থেকে, macOS Tahoe 26.6 বা নতুন সংস্করণে। Setup করতে Xcode > Settings > Intelligence খুলুন। সব Copilot plan supported, আর আলাদা Copilot for Xcode extension-ও থাকছে।',
  'mcp-servers-2-3': 'Model Context Protocol-এর official reference servers-এর নতুন release। filesystem server-এ append_file, copy_file, --read-only mode ও --confine-roots যোগ হয়েছে; fetch-এ --allowed-hosts allowlist ও configurable timeout; git-এ git_merge ও git_remote; time-এ get_time_ago।',
  'copilot-fusion': 'প্রতিটি task-এর জন্য model বাছাই না করে Copilot Fusion বেছে নিন, Copilot নিজেই কাজটি বিভিন্ন model-এ ভাগ করে দেয়। GitHub-এর মতে Artificial Analysis Coding Agent Index-এ Fusion Max, Opus 5.5 Max সহ Claude Code-এর চেয়ে মাত্র দুই পয়েন্ট পিছিয়ে ছিল, প্রতি task-এ প্রায় অর্ধেক গড় API খরচে। সবার জন্য উপলব্ধ।',
