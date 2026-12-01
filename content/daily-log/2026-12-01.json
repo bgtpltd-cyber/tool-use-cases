@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-01",
+ "items": [
+  {
+   "type": "Deadline",
+   "tool": "Google Workspace",
+   "what": "Workspace MCP servers and the official Workspace CLI went GA on Nov 24. Google says AI agents or similar access tools must use them to access Workspace data, rather than calling Workspace REST APIs directly. Technical enforcement begins Feb 1, 2027.",
+   "source_name": "Google Workspace Updates: MCP servers, CLI and standardized usage tiers now available (Nov 24, 2026)",
+   "source_url": "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html",
+   "checked": "10:28 AM",
+   "test": "List every agent or script that calls Gmail, Drive or Calendar REST APIs directly and move it to the Workspace MCP servers or CLI before Feb 1, 2027. Official usage-tier docs say Scaled-tier billing starts Apr 1, 2027. On Gmail, send, reply and forward are listed on /mcp/v1 only, not on the /mcp/v1self fallback, so point agents that send mail at /mcp/v1.",
+   "use_case": "best-ai-for-agent-frameworks",
+   "deadlines": [
+    {"date": "2027-02-01", "label": "Workspace agents must use MCP servers or CLI (enforcement begins)"},
+    {"date": "2027-04-01", "label": "Workspace Scaled-tier billing starts"}
+   ]
+  },
+  {
+   "type": "Breaking change",
+   "tool": "Claude Code",
+   "what": "v2.1.333 (Nov 30, 2026): --allowedTools and --tools now stop the launch for some lists given as several values. Compaction also no longer re-attaches uploaded files, downloads and saved tool results; Claude reads them again when needed.",
+   "source_name": "anthropics/claude-code release v2.1.333",
+   "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
+   "checked": "10:28 AM",
+   "test": "Check CI and scripts that pass tool lists as separate values and put the list in one value, such as --allowedTools \"Read,Edit,Write\". Run a headless job once on v2.1.333 before rolling it out.",
+   "use_case": "best-ai-coding-agents"
+  },
+  {
+   "type": "Breaking change",
+   "tool": "GitHub Copilot CLI",
+   "what": "v1.0.118 (Dec 1, 2026): Assisted Permissions can skip confirmation for deleting unchanged Git-tracked files and for non-force pushes to eligible non-default branches in the session's repository. /logout no longer signs back in with another credential.",
+   "source_name": "github/copilot-cli release v1.0.118",
+   "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.118",
+   "checked": "10:28 AM",
+   "test": "If you rely on Assisted Permissions to stop pushes or deletions, expect fewer prompts and protect the branches that matter. Separately, setting COPILOT_ALLOW_PROCESS_SPAWN=0 before starting Copilot CLI now stops it launching child processes, including shell commands and Git.",
+   "use_case": "best-ai-coding-agents"
+  }
+ ]
+}
