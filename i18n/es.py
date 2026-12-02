@@ -46,7 +46,7 @@ UI = {
 }
 
 TOOLS = {
- "cursor": "Editor de código pensado para la IA (un fork de VS Code), con chat, ediciones inline y modo agente.",
+ "cursor": "Editor de código pensado para la IA (antes Cursor; un fork de VS Code), con chat, ediciones inline y modo agente.",
  "claude": "El asistente de IA de Anthropic, fuerte en documentos largos, escritura y código.",
  "claude-code": "La herramienta de programación agéntica de Anthropic que funciona en la terminal.",
  "chatgpt": "El asistente de IA de uso general de OpenAI, con chat, imágenes, voz y búsqueda.",
@@ -57,7 +57,7 @@ TOOLS = {
  "replit": "IDE en el navegador con un agente que crea apps a partir de un prompt y las despliega.",
  "bolt": "El creador de apps a partir de prompts de StackBlitz, que funciona en el navegador.",
  "windsurf": "Editor de código con IA de Cognition (antes Windsurf): un IDE completo más un centro de control para agentes de código locales y en la nube.",
- "opencode": "Agente de programación open source (MIT) para la terminal, el escritorio o tu IDE, compatible con más de 75 proveedores de modelos, incluidos modelos locales.",
+ "opencode": "Agente de programación open source (MIT) para la terminal, el escritorio o tu IDE, compatible con más de 200 proveedores de modelos, incluidos modelos locales.",
  "devin": "El agente autónomo de ingeniería de software de Cognition.",
  "gemini": "El asistente de IA de Google, con ventanas de contexto enormes e integración con Google.",
  "perplexity": "Motor de respuestas con IA que busca en la web y cita sus fuentes.",
@@ -128,7 +128,7 @@ TOOLS = {
  "looka": "Creador de logos con IA que genera un logo y un brand kit por un pago único.",
  "intercom-fin": "El agente de soporte con IA de Intercom, que resuelve las dudas de tus clientes a partir de tu contenido de ayuda.",
  "zendesk": "Agentes de IA y funciones de asistencia para agentes de soporte, integrados en el help desk de Zendesk.",
- "helpscout": "Bandeja de entrada compartida y help desk sencillos, con borradores y resúmenes por IA y AI Answers.",
+ "helpscout": "Bandeja de entrada compartida y help desk sencillos, con borradores y resúmenes por IA y Envoy, un agente de IA opcional que responde a los clientes.",
  "firecrawl": "API que rastrea sitios web y devuelve markdown limpio o datos estructurados para LLMs.",
  "browserbase": "Navegadores headless alojados para agentes de IA, más el framework open source Stagehand.",
  "apify": "Plataforma de scraping con miles de scrapers listos para usar ('Actors') y programación de tareas.",
@@ -146,7 +146,7 @@ UC = {  # slug: (title, blurb, [verdicts in the same order as the English picks]
   "Lo mejor cuando quieres una UI pulida en React/Next.js en poco tiempo y piensas hacer deploy en Vercel.",
   "Todo en el navegador, incluido el hosting: bueno para prototipos rápidos y fáciles de compartir.",
   "Parecido a Lovable; excelente para levantar una demo full-stack en una sola pestaña.",
-  "Alternativa a Cursor pensada para manejar varios agentes a la vez; vale la pena probarla si Cursor no te convence."]),
+  "Alternativa a Grok Build pensada para manejar varios agentes a la vez; vale la pena probarla si Grok Build no te convence."]),
  "best-ai-coding-agents": ("Mejores agentes de IA para programar", "Agentes que toman una tarea, editan varios archivos, ejecutan comandos y vuelven con un diff.", [
   "Excelente en cambios que tocan varios archivos, desde la terminal; uno de los favoritos para trabajo agéntico serio.",
   "Modo agente dentro de un editor completo, para que revises cada cambio de forma visual.",
@@ -338,7 +338,7 @@ NEW = {
  "kling": "Un competidor fuerte en generación de video con IA.",
  "deepseek": "Modelos de razonamiento de pesos abiertos que sacudieron los precios del mercado.",
  "mcp": "El protocolo abierto que ya admiten la mayoría de las herramientas de agentes para acceder a herramientas.",
- "windsurf": "Editor agéntico que compite directamente con Cursor.",
+ "windsurf": "Editor agéntico que compite directamente con Grok Build (antes Cursor).",
 }
 
 # Dated releases on /new/ (same keys/order as RELEASES in build.py). Product names stay in English.

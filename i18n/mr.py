@@ -46,7 +46,7 @@ UI = {
 }
 
 TOOLS = {
- "cursor": "AI-first कोड एडिटर (VS Code चा fork), ज्यात chat, inline edits आणि agent mode आहे.",
+ "cursor": "AI-first कोड एडिटर (पूर्वीचं Cursor; VS Code चा fork), ज्यात chat, inline edits आणि agent mode आहे.",
  "claude": "Anthropic चा AI असिस्टंट, मोठी डॉक्युमेंट्स, लेखन आणि कोडमध्ये जबरदस्त.",
  "claude-code": "Anthropic चं terminal मध्ये चालणारं agentic coding टूल.",
  "chatgpt": "OpenAI चा सगळ्या कामांसाठीचा AI असिस्टंट, chat, images, voice आणि search सह.",
@@ -57,7 +57,7 @@ TOOLS = {
  "replit": "ब्राउझरमधला IDE, ज्याचा agent एका prompt वरून ॲप बनवून deploy सुद्धा करतो.",
  "bolt": "StackBlitz चा ब्राउझरमध्ये चालणारा prompt-to-app builder.",
  "windsurf": "Cognition चा AI कोड एडिटर (पूर्वीचं Windsurf): पूर्ण IDE आणि local व cloud coding agents चालवण्यासाठी command center.",
- "opencode": "Terminal, desktop किंवा IDE साठी open-source (MIT) coding agent, जो local models सह 75+ model providers सोबत चालतो.",
+ "opencode": "Terminal, desktop किंवा IDE साठी open-source (MIT) coding agent, जो local models सह 200+ model providers सोबत चालतो.",
  "devin": "Cognition चा autonomous software engineering agent.",
  "gemini": "Google चा AI असिस्टंट, खूप मोठ्या context windows आणि Google integration सह.",
  "perplexity": "AI answer engine, जो वेबवर सर्च करतो आणि sources पण दाखवतो.",
@@ -128,7 +128,7 @@ TOOLS = {
  "looka": "AI logo maker, जो one-time fee मध्ये logo सोबत brand kit पण बनवतो.",
  "intercom-fin": "Intercom चा AI support agent, जो तुमच्या help content वरून ग्राहकांचे प्रश्न सोडवतो.",
  "zendesk": "Zendesk help desk मध्ये बिल्ट-इन AI agents आणि agent-assist फीचर्स.",
- "helpscout": "सोपा shared inbox आणि help desk, AI drafts, summaries आणि AI Answers सह.",
+ "helpscout": "सोपा shared inbox आणि help desk, AI drafts आणि summaries सह, आणि customers ना उत्तर देणारा Envoy नावाचा add-on AI agent.",
  "firecrawl": "API जी वेबसाइट्स crawl करून LLMs साठी स्वच्छ markdown किंवा structured डेटा परत देते.",
  "browserbase": "AI agents साठी hosted headless browsers, सोबत open-source Stagehand framework.",
  "apify": "Scraping प्लॅटफॉर्म, हजारो रेडीमेड scrapers ('Actors') आणि scheduling सह.",
@@ -146,7 +146,7 @@ UC = {  # slug: (title, blurb, [verdicts in the same order as the English picks]
   "पटकन polished React/Next.js UI हवं असेल आणि Vercel वर deploy करायचं असेल तर बेस्ट.",
   "Hosting सकट सगळं ब्राउझरमध्ये — पटकन बनणाऱ्या आणि शेअर करता येणाऱ्या prototypes साठी चांगलं.",
   "Lovable सारखंच; एकाच टॅबमध्ये full-stack demo उभा करायला उत्तम.",
-  "Cursor चा पर्याय, एकाच वेळी अनेक agents चालवण्यासाठी बनवलेला; Cursor जमत नसेल तर एकदा नक्की वापरून पाहा."]),
+  "Grok Build चा पर्याय, एकाच वेळी अनेक agents चालवण्यासाठी बनवलेला; Grok Build जमत नसेल तर एकदा नक्की वापरून पाहा."]),
  "best-ai-coding-agents": ("बेस्ट AI coding agents", "असे agents जे टास्क घेतात, अनेक फाइल्स एडिट करतात, commands चालवतात आणि diff घेऊन परत येतात.", [
   "Terminal मधून multi-file बदलांमध्ये कमाल; मोठ्या agentic कामांसाठी अनेकांचा फेव्हरिट.",
   "पूर्ण एडिटरमध्येच agent mode, त्यामुळे प्रत्येक बदल डोळ्यांनी पाहून रिव्ह्यू करता येतो.",
@@ -338,7 +338,7 @@ NEW = {
  "kling": "AI व्हिडिओ generation मधला तगडा स्पर्धक.",
  "deepseek": "Open-weight reasoning models, ज्यांनी pricing मध्ये खळबळ उडवली.",
  "mcp": "ते open protocol जे आता बहुतेक agent टूल्स tools access साठी सपोर्ट करतात.",
- "windsurf": "Agentic एडिटर, जो थेट Cursor ला टक्कर देतो.",
+ "windsurf": "Agentic एडिटर, जो थेट Grok Build (पूर्वीचं Cursor) ला टक्कर देतो.",
 }
 
 # Dated releases on /new/ (same keys/order as RELEASES in build.py). Product names stay in English.

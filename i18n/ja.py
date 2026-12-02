@@ -46,7 +46,7 @@ UI = {
 }
 
 TOOLS = {
- "cursor": "AIファーストのコードエディタ（VS Codeのfork）。chat、inline edit、agent modeを搭載。",
+ "cursor": "AIファーストのコードエディタ（旧Cursor、VS Codeのfork）。chat、inline edit、agent modeを搭載。",
  "claude": "AnthropicのAIアシスタント。長いドキュメント、文章、コードに強い。",
  "claude-code": "Anthropicの、ターミナルで動くagentic codingツール。",
  "chatgpt": "OpenAIの汎用AIアシスタント。chat、画像、音声、検索に対応。",
@@ -57,7 +57,7 @@ TOOLS = {
  "replit": "ブラウザで使えるIDE。agentがpromptからアプリを作ってdeployまでしてくれる。",
  "bolt": "StackBlitzの、ブラウザで動くprompt-to-appビルダー。",
  "windsurf": "CognitionのAIコードエディタ（旧Windsurf）。本格的なIDEに加え、ローカルとクラウドのコーディングagentをまとめて動かす管理画面を備える。",
- "opencode": "ターミナル、デスクトップ、IDEで使えるオープンソース（MIT）のコーディングagent。ローカルモデルを含む75以上のモデルプロバイダに対応。",
+ "opencode": "ターミナル、デスクトップ、IDEで使えるオープンソース（MIT）のコーディングagent。ローカルモデルを含む200以上のモデルプロバイダに対応。",
  "devin": "Cognitionの自律型ソフトウェアエンジニアリングagent。",
  "gemini": "GoogleのAIアシスタント。巨大なcontext windowとGoogleサービス連携が特徴。",
  "perplexity": "Webを検索して出典つきで答えるAI回答エンジン。",
@@ -128,7 +128,7 @@ TOOLS = {
  "looka": "ロゴとブランドキットを一度の支払いで作れるAIロゴメーカー。",
  "intercom-fin": "IntercomのAIサポートagent。ヘルプコンテンツをもとに顧客の質問を解決する。",
  "zendesk": "Zendeskのヘルプデスクに組み込まれた、AI agentとサポート担当者向けのアシスト機能。",
- "helpscout": "シンプルな共有受信トレイとヘルプデスク。AIによる下書き、要約、AI Answersつき。",
+ "helpscout": "シンプルな共有受信トレイとヘルプデスク。AIによる下書きと要約つき。顧客に回答するアドオンのAIエージェントEnvoyも使えます。",
  "firecrawl": "Webサイトをクロールして、LLM向けのきれいなmarkdownや構造化データを返すAPI。",
  "browserbase": "AI agent向けのホスト型headlessブラウザと、オープンソースのframework Stagehand。",
  "apify": "数千のすぐ使えるスクレイパー（「Actors」）とスケジュール実行を備えたスクレイピング基盤。",
@@ -146,7 +146,7 @@ UC = {  # slug: (title, blurb, [verdicts in the same order as the English picks]
   "React/Next.jsで洗練されたUIを素早く作りたくて、Vercelにdeployするつもりならこれ。",
   "ホスティングまで全部ブラウザで完結。すぐ共有できるプロトタイプに向いています。",
   "Lovableに近いツール。フルスタックのデモを1つのタブで立ち上げるのに最適です。",
-  "Cursorの代替。複数のagentを同時に動かす使い方が中心です。Cursorがしっくりこないなら試す価値あり。"]),
+  "Grok Buildの代替。複数のagentを同時に動かす使い方が中心です。Grok Buildがしっくりこないなら試す価値あり。"]),
  "best-ai-coding-agents": ("おすすめのAI coding agent", "タスクを受け取り、複数のファイルを編集し、コマンドを実行してdiffを返してくれるagent。", [
   "ターミナルから複数ファイルにまたがる変更をこなすのが得意。本格的なagentic作業で人気の1つです。",
   "フル機能のエディタの中で動くagent mode。変更を1つずつ目で見てレビューできます。",
@@ -338,7 +338,7 @@ NEW = {
  "kling": "AI動画生成の有力な競合。",
  "deepseek": "市場の価格を揺るがしたopen weightsの推論モデル。",
  "mcp": "ほとんどのagentツールがツール利用のために対応しているオープンなプロトコル。",
- "windsurf": "Cursorと真っ向から競うagenticなエディタ。",
+ "windsurf": "Grok Build（旧Cursor）と真っ向から競うagenticなエディタ。",
 }
 
 # Dated releases on /new/ (same keys/order as RELEASES in build.py). Product names stay in English.

@@ -22,7 +22,7 @@ INDEXABLE_LOCALES = {"pt-BR", "es"}  # held back until native-speaker review (Oc
 def indexable(L): return L.CODE in INDEXABLE_LOCALES
 
 T = {  # slug: (name, url, what it is)
- "cursor": ("Cursor", "https://cursor.com", "AI-first code editor (VS Code fork) with chat, inline edits and an agent mode."),
+ "cursor": ("Grok Build (formerly Cursor)", "https://grok.com/product/build", "AI-first code editor (formerly Cursor; a VS Code fork) with chat, inline edits and an agent mode."),
  "claude": ("Claude", "https://claude.ai", "Anthropic's AI assistant, strong at long documents, writing and code."),
  "claude-code": ("Claude Code", "https://claude.com/product/claude-code", "Anthropic's terminal-based agentic coding tool."),
  "chatgpt": ("ChatGPT", "https://chatgpt.com", "OpenAI's general-purpose AI assistant with chat, images, voice and search."),
@@ -33,7 +33,7 @@ T = {  # slug: (name, url, what it is)
  "replit": ("Replit Agent", "https://replit.com", "Browser IDE with an agent that builds and deploys apps from a prompt."),
  "bolt": ("Bolt.new", "https://bolt.new", "StackBlitz's in-browser prompt-to-app builder."),
  "windsurf": ("Devin Desktop (formerly Windsurf)", "https://devin.ai/desktop", "Cognition's AI code editor (formerly Windsurf): a full IDE plus a command center for local and cloud coding agents."),
- "opencode": ("OpenCode", "https://opencode.ai", "Open-source (MIT) coding agent for the terminal, desktop or IDE that works with 75+ model providers, including local models."),
+ "opencode": ("OpenCode", "https://opencode.ai", "Open-source (MIT) coding agent for the terminal, desktop or IDE that works with 200+ model providers, including local models."),
  "devin": ("Devin", "https://devin.ai", "Cognition's autonomous software engineering agent."),
  "gemini": ("Gemini", "https://gemini.google.com", "Google's AI assistant with huge context windows and Google integration."),
  "perplexity": ("Perplexity", "https://www.perplexity.ai", "AI answer engine that searches the web and cites sources."),
@@ -69,7 +69,7 @@ T = {  # slug: (name, url, what it is)
  "make": ("Make", "https://www.make.com", "Visual no-code automation builder for multi-step scenarios across thousands of apps."),
  "zapier": ("Zapier", "https://zapier.com", "The most widely connected no-code automation platform, now with AI steps and agents."),
  "framer": ("Framer", "https://www.framer.com", "Website builder for designers with AI page generation, CMS and hosting."),
- "stitch": ("Google Stitch", "https://stitch.withgoogle.com", "Google's prompt-to-UI design tool (formerly Galileo AI) that exports to Figma and code."),
+ "stitch": ("Google Stitch", "https://stitch.google.com", "Google's prompt-to-UI design tool (formerly Galileo AI) that exports to Figma and code."),
  "uizard": ("Uizard", "https://uizard.io", "Beginner-friendly AI UI mockup tool; turns prompts and sketches into app screens."),
  "figma": ("Figma", "https://www.figma.com", "The standard UI design tool, with built-in AI features and Figma Make for prompt-to-prototype."),
  "openai-tts": ("OpenAI Text-to-Speech", "https://developers.openai.com/api/docs/guides/text-to-speech", "OpenAI's speech API: cheap, natural voices you can steer with instructions."),
@@ -104,7 +104,7 @@ T = {  # slug: (name, url, what it is)
  "looka": ("Looka", "https://looka.com", "AI logo maker that generates a logo plus a brand kit for a one-time fee."),
  "intercom-fin": ("Intercom Fin", "https://fin.ai", "Intercom's AI support agent that resolves customer questions from your help content."),
  "zendesk": ("Zendesk AI", "https://www.zendesk.com/service/ai/", "AI agents and agent-assist features built into the Zendesk help desk."),
- "helpscout": ("Help Scout", "https://www.helpscout.com", "Simple shared inbox and help desk with AI drafts, summaries and AI Answers."),
+ "helpscout": ("Help Scout", "https://www.helpscout.com", "Simple shared inbox and help desk with AI drafts and summaries, plus Envoy, an add-on AI agent that answers customers."),
  "firecrawl": ("Firecrawl", "https://www.firecrawl.dev", "API that crawls websites and returns clean markdown or structured data for LLMs."),
  "browserbase": ("Browserbase", "https://www.browserbase.com", "Hosted headless browsers for AI agents, plus the open-source Stagehand framework."),
  "apify": ("Apify", "https://apify.com", "Scraping platform with thousands of ready-made scrapers ('Actors') and scheduling."),
@@ -122,7 +122,7 @@ UC = [
   ("v0","Best when you want a polished React/Next.js UI fast and plan to deploy on Vercel."),
   ("replit","Everything in the browser, including hosting — good for quick shareable prototypes."),
   ("bolt","Similar to Lovable; great for spinning up a full-stack demo in one tab."),
-  ("windsurf","Cursor alternative built around running several agents at once; worth trying if Cursor isn't clicking.")]),
+  ("windsurf","Grok Build alternative built around running several agents at once; worth trying if Grok Build isn't clicking.")]),
  ("best-ai-coding-agents","Best AI coding agents","Agents that take a task, edit multiple files, run commands and come back with a diff.",[
   ("claude-code","Excellent at multi-file changes from the terminal; a favorite for serious agentic work."),
   ("cursor","Agent mode inside a full editor, so you can review every change visually."),
@@ -305,7 +305,7 @@ UC = [
 ]
 
 NEW_UPDATED = "2026-12-01"  # shown as "Last updated" on /new/ (all locales)
-REVIEWED = "2026-10-22"  # date every pick on every use-case page was last re-verified (full scan, Oct 22, 2026); bump only after a full re-check
+REVIEWED = "2026-12-01"  # date every pick on every use-case page was last re-verified (full scan, Dec 1, 2026; previous full scan Oct 22, 2026); bump only after a full re-check
 SITE_UPDATED = "2026-12-01"  # sitemap <lastmod> for pages without their own date; bump when you redeploy changed content
 SHOW_SPONSOR_SLOT = False  # no sponsor box above the picks until a real sponsor is booked (the /sponsor/ page still shows the example)
 # Dated launches / major releases for /new/, newest first. Every entry was checked against the linked source on NEW_UPDATED.
@@ -382,7 +382,7 @@ NEW = [
  ("kling","Strong contender in AI video generation."),
  ("deepseek","Open-weight reasoning models that shook up pricing."),
  ("mcp","The open protocol most agent tools now support for tool access."),
- ("windsurf","Agentic editor competing directly with Cursor."),
+ ("windsurf","Agentic editor competing directly with Grok Build (formerly Cursor)."),
 ]
 
 CSS = """*{box-sizing:border-box}body{margin:0;font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#1d1d1f;background:#fafaf7}
@@ -639,7 +639,7 @@ def upgrade_html(slug):  # English-only (upgrades.py): dated comparison table, r
     d = (U or {}).get('checked', upgrades.CHECKED); dt = f'<time datetime="{d}">{e(date_mdy(d))}</time>'
     rows = "".join(f'<tr><th scope="row"><a href="{url}" rel="noopener" target="_blank">{e(n)}</a>' + (f'<br><small class="muted">{e(role)}</small>' if role else "") +
                    f'</th><td>{e(job)}</td><td>{e(free)}</td><td>{e(entry)}</td><td>{e(nw)}</td></tr>' for n,url,role,job,free,entry,nw in U["rows"])
-    out = (f'<h2 id="compare">Comparison table (Updated Nov 2026)</h2><p class="muted"><small>Free tiers and entry prices verified against each vendor\'s official pricing page or docs on {dt}. '
+    out = (f'<h2 id="compare">Comparison table (Updated {EN_MONTHS[int(d[5:7])-1][:3]} {d[:4]})</h2><p class="muted"><small>Free tiers and entry prices verified against each vendor\'s official pricing page or docs on {dt}. '
            f'Tool names link to the page we checked. Prices are in US dollars and change often.</small></p>'
            f'<div style="overflow-x:auto"><table><thead><tr><th scope="col">Tool</th><th scope="col">Job it\'s best for</th><th scope="col">Free tier</th><th scope="col">Entry price</th><th scope="col">When not to use it</th></tr></thead><tbody>{rows}</tbody></table></div>')
     if U.get("news"):
@@ -678,7 +678,7 @@ def coll(kind,name,desc,path):
 UCT = {u[0]: u[1] for u in UC}
 def ext_link(url, name): return f'<a href="{url}" rel="noopener" target="_blank">{e(name)}</a>'
 newteaser = "".join(f'<li>{ext_link(r[2], r[1])} <small class="muted">({date_md(r[3])})</small> — {e(r[6])}</li>' for r in RELEASES[:5])
-page("index.html","Which AI is best for what? Vibe coding & AI tools (2026)",TAG+" A curated directory of AI tools organized by use case, every pick re-checked Oct 2026.",f"""
+page("index.html","Which AI is best for what? Vibe coding & AI tools (2026)",TAG+" A curated directory of AI tools organized by use case, every pick re-checked Dec 2026.",f"""
 <h1>Which AI tool for which job.</h1><p class="lede">Tool Use Cases is a directory of AI tools organized by the job you're trying to do — for vibe coders, builders, and anyone shipping with AI.</p>
 <input type="search" placeholder="Filter use cases (e.g. video, coding, research)…" data-filter=".f" aria-label="Filter use cases">
 <h2>Use cases</h2><div class="grid">{cards}</div>

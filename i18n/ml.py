@@ -46,7 +46,7 @@ UI = {
 }
 
 TOOLS = {
- "cursor": "AI-first കോഡ് എഡിറ്റർ (VS Code fork), chat, inline edits, agent mode എന്നിവയോടൊപ്പം.",
+ "cursor": "AI-first കോഡ് എഡിറ്റർ (മുമ്പ് Cursor; VS Code fork), chat, inline edits, agent mode എന്നിവയോടൊപ്പം.",
  "claude": "Anthropic-ന്റെ AI അസിസ്റ്റന്റ്, വലിയ ഡോക്യുമെന്റുകൾ, എഴുത്ത്, കോഡ് എന്നിവയിൽ മികച്ചത്.",
  "claude-code": "Anthropic-ന്റെ terminal-ൽ പ്രവർത്തിക്കുന്ന agentic coding ടൂൾ.",
  "chatgpt": "OpenAI-ന്റെ എല്ലാ ജോലിക്കുമുള്ള AI അസിസ്റ്റന്റ്, chat, images, voice, search എന്നിവയോടൊപ്പം.",
@@ -57,7 +57,7 @@ TOOLS = {
  "replit": "ബ്രൗസറിലെ IDE, ഇതിലെ agent ഒരു prompt-ൽ നിന്ന് ആപ്പ് ഉണ്ടാക്കി deploy-യും ചെയ്യും.",
  "bolt": "StackBlitz-ന്റെ ബ്രൗസറിൽ തന്നെ പ്രവർത്തിക്കുന്ന prompt-to-app builder.",
  "windsurf": "Cognition-ന്റെ AI കോഡ് എഡിറ്റർ (മുമ്പ് Windsurf): പൂർണ IDE-യും local, cloud coding agents ഓടിക്കാനുള്ള command center-ഉം.",
- "opencode": "Terminal, desktop അല്ലെങ്കിൽ IDE-യ്ക്കുള്ള open-source (MIT) coding agent; local models ഉൾപ്പെടെ 75+ model providers-നൊപ്പം പ്രവർത്തിക്കും.",
+ "opencode": "Terminal, desktop അല്ലെങ്കിൽ IDE-യ്ക്കുള്ള open-source (MIT) coding agent; local models ഉൾപ്പെടെ 200+ model providers-നൊപ്പം പ്രവർത്തിക്കും.",
  "devin": "Cognition-ന്റെ autonomous software engineering agent.",
  "gemini": "Google-ന്റെ AI അസിസ്റ്റന്റ്, വളരെ വലിയ context windows-ഉം Google integration-ഉം ഉള്ളത്.",
  "perplexity": "വെബിൽ തിരഞ്ഞ് sources-ഉം കാണിക്കുന്ന AI answer engine.",
@@ -128,7 +128,7 @@ TOOLS = {
  "looka": "One-time fee-ക്ക് logo-യോടൊപ്പം brand kit-ഉം ഉണ്ടാക്കുന്ന AI logo maker.",
  "intercom-fin": "Intercom-ന്റെ AI support agent, നിങ്ങളുടെ help content-ൽ നിന്ന് കസ്റ്റമർ ചോദ്യങ്ങൾക്ക് പരിഹാരം നൽകും.",
  "zendesk": "Zendesk help desk-ൽ built-in ആയുള്ള AI agents-ഉം agent-assist ഫീച്ചറുകളും.",
- "helpscout": "ലളിതമായ shared inbox-ഉം help desk-ഉം, AI drafts, summaries, AI Answers എന്നിവയോടൊപ്പം.",
+ "helpscout": "ലളിതമായ shared inbox-ഉം help desk-ഉം, AI drafts, summaries എന്നിവയോടൊപ്പം, customers-ന് മറുപടി നൽകുന്ന Envoy എന്ന add-on AI agent-ഉം.",
  "firecrawl": "വെബ്‌സൈറ്റുകൾ crawl ചെയ്ത് LLMs-ന് clean markdown അല്ലെങ്കിൽ structured ഡാറ്റ തരുന്ന API.",
  "browserbase": "AI agents-നുള്ള hosted headless browsers, കൂടെ open-source Stagehand framework.",
  "apify": "ആയിരക്കണക്കിന് റെഡിമെയ്ഡ് scrapers ('Actors')-ഉം scheduling-ഉം ഉള്ള scraping പ്ലാറ്റ്‌ഫോം.",
@@ -146,7 +146,7 @@ UC = {  # slug: (title, blurb, [verdicts in the same order as the English picks]
   "പെട്ടെന്ന് polished React/Next.js UI വേണം, Vercel-ൽ deploy ചെയ്യാൻ പ്ലാനുണ്ട് എങ്കിൽ ഇതാണ് മികച്ചത്.",
   "Hosting ഉൾപ്പെടെ എല്ലാം ബ്രൗസറിൽ — പെട്ടെന്ന് ഉണ്ടാക്കി share ചെയ്യാവുന്ന prototypes-ന് നല്ലത്.",
   "Lovable പോലെ തന്നെ; ഒറ്റ ടാബിൽ ഒരു full-stack demo ഉണ്ടാക്കാൻ കിടിലൻ.",
-  "Cursor-ന് ബദൽ, ഒരേ സമയം പല agents ഓടിക്കാൻ വേണ്ടി ഉണ്ടാക്കിയത്; Cursor ശരിയാകുന്നില്ലെങ്കിൽ ഒന്ന് ട്രൈ ചെയ്യൂ."]),
+  "Grok Build-ന് ബദൽ, ഒരേ സമയം പല agents ഓടിക്കാൻ വേണ്ടി ഉണ്ടാക്കിയത്; Grok Build ശരിയാകുന്നില്ലെങ്കിൽ ഒന്ന് ട്രൈ ചെയ്യൂ."]),
  "best-ai-coding-agents": ("മികച്ച AI coding agents", "ഒരു task ഏറ്റെടുത്ത്, പല ഫയലുകൾ എഡിറ്റ് ചെയ്ത്, commands run ചെയ്ത്, ഒരു diff-മായി തിരിച്ചുവരുന്ന agents.", [
   "Terminal-ൽ നിന്നുള്ള multi-file മാറ്റങ്ങളിൽ ഗംഭീരം; വലിയ agentic ജോലികൾക്ക് പലരുടെയും ഫേവറിറ്റ്.",
   "മുഴുവൻ എഡിറ്ററിനുള്ളിൽ തന്നെ agent mode, അതുകൊണ്ട് ഓരോ മാറ്റവും കണ്ട് review ചെയ്യാം.",
@@ -338,7 +338,7 @@ NEW = {
  "kling": "AI വീഡിയോ generation-ലെ ശക്തനായ എതിരാളി.",
  "deepseek": "Pricing-നെ തന്നെ ഇളക്കിമറിച്ച open-weight reasoning models.",
  "mcp": "ഇപ്പോൾ മിക്ക agent ടൂളുകളും tools access-ന് support ചെയ്യുന്ന open protocol.",
- "windsurf": "Cursor-നോട് നേരിട്ട് മത്സരിക്കുന്ന agentic എഡിറ്റർ.",
+ "windsurf": "Grok Build (മുമ്പ് Cursor)-നോട് നേരിട്ട് മത്സരിക്കുന്ന agentic എഡിറ്റർ.",
 }
 
 # Dated releases on /new/ (same keys/order as RELEASES in build.py). Product names stay in English.

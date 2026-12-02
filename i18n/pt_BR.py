@@ -52,7 +52,7 @@ UI = {
 }
 
 TOOLS = {
- "cursor": "Editor de código pensado para IA (um fork do VS Code), com chat, edição inline e modo agente.",
+ "cursor": "Editor de código pensado para IA (antigo Cursor; um fork do VS Code), com chat, edição inline e modo agente.",
  "claude": "Assistente de IA da Anthropic, forte em documentos longos, escrita e código.",
  "claude-code": "Ferramenta de programação agêntica da Anthropic que roda no terminal.",
  "chatgpt": "Assistente de IA de uso geral da OpenAI, com chat, imagens, voz e busca.",
@@ -63,7 +63,7 @@ TOOLS = {
  "replit": "IDE no navegador com um agente que cria apps a partir de um prompt e faz o deploy.",
  "bolt": "Construtor de apps a partir de prompts da StackBlitz, que roda no navegador.",
  "windsurf": "Editor de código com IA da Cognition (antigo Windsurf): uma IDE completa mais uma central para rodar agentes de código locais e na nuvem.",
- "opencode": "Agente de programação open source (MIT) para terminal, desktop ou IDE, que funciona com mais de 75 provedores de modelos, inclusive modelos locais.",
+ "opencode": "Agente de programação open source (MIT) para terminal, desktop ou IDE, que funciona com mais de 200 provedores de modelos, inclusive modelos locais.",
  "devin": "Agente autônomo de engenharia de software da Cognition.",
  "gemini": "Assistente de IA do Google, com janelas de contexto enormes e integração com o Google.",
  "perplexity": "Mecanismo de respostas com IA que pesquisa na web e cita as fontes.",
@@ -134,7 +134,7 @@ TOOLS = {
  "looka": "Criador de logos com IA que gera um logo e um brand kit por um pagamento único.",
  "intercom-fin": "Agente de suporte com IA da Intercom que resolve as dúvidas dos clientes usando o seu conteúdo de ajuda.",
  "zendesk": "Agentes de IA e recursos de apoio aos atendentes integrados ao help desk da Zendesk.",
- "helpscout": "Caixa de entrada compartilhada e help desk simples, com rascunhos e resumos por IA e o AI Answers.",
+ "helpscout": "Caixa de entrada compartilhada e help desk simples, com rascunhos e resumos por IA e o Envoy, um agente de IA opcional que responde aos clientes.",
  "firecrawl": "API que rastreia sites e devolve markdown limpo ou dados estruturados para LLMs.",
  "browserbase": "Navegadores headless hospedados para agentes de IA, mais o framework open source Stagehand.",
  "apify": "Plataforma de scraping com milhares de scrapers prontos ('Actors') e agendamento.",
@@ -152,7 +152,7 @@ UC = {  # slug: (title, blurb, [verdicts in the same order as the English picks]
   "Melhor quando você quer uma UI caprichada em React/Next.js rapidamente e pretende fazer o deploy na Vercel.",
   "Tudo no navegador, inclusive a hospedagem — bom para protótipos rápidos e fáceis de compartilhar.",
   "Parecido com o Lovable; ótimo para subir uma demo full-stack em uma aba só.",
-  "Alternativa ao Cursor pensada para rodar vários agentes ao mesmo tempo; vale testar se você não se deu bem com o Cursor."]),
+  "Alternativa ao Grok Build pensada para rodar vários agentes ao mesmo tempo; vale testar se você não se deu bem com o Grok Build."]),
  "best-ai-coding-agents": ("Melhores agentes de IA para programação", "Agentes que pegam uma tarefa, editam vários arquivos, rodam comandos e voltam com um diff.", [
   "Excelente em mudanças que envolvem vários arquivos, direto do terminal; um dos favoritos para trabalho agêntico sério.",
   "Modo agente dentro de um editor completo, para você revisar cada mudança visualmente.",
@@ -344,7 +344,7 @@ NEW = {
  "kling": "Concorrente forte em geração de vídeo com IA.",
  "deepseek": "Modelos de raciocínio com pesos abertos que mexeram com os preços do mercado.",
  "mcp": "O protocolo aberto que a maioria das ferramentas de agentes já suporta para acesso a ferramentas.",
- "windsurf": "Editor agêntico que concorre diretamente com o Cursor.",
+ "windsurf": "Editor agêntico que concorre diretamente com o Grok Build (antigo Cursor).",
 }
 
 # Dated releases on /new/ (same keys/order as RELEASES in build.py). Product names stay in English.

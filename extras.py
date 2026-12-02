@@ -4,10 +4,10 @@ GUIDES: 'how to choose' blocks for selected pages, built only from the picks' ve
 PRICES_CHECKED = "2026-10-22"  # default check date for PRICES entries not listed in PRICE_DATES
 # tool: (en, pt-BR, es, official pricing source)
 PRICES = {
- "cursor": ("Free plan with limited agent use. Plus $8/mo runs only Cursor's own models (Grok, Composer); Premium $30/mo adds cloud agents and Claude/GPT models billed at API list price. Sold as part of The X Subscription since Oct 2026.",
-            "Plano grátis com uso limitado do agente. O Plus (US$ 8/mês) roda só os modelos do próprio Cursor (Grok, Composer); o Premium (US$ 30/mês) adiciona agentes na nuvem e modelos Claude/GPT cobrados pelo preço de tabela da API. Vendido como parte da The X Subscription desde out. de 2026.",
-            "Plan gratuito con uso limitado del agente. Plus (8 US$/mes) solo usa los modelos propios de Cursor (Grok, Composer); Premium (30 US$/mes) añade agentes en la nube y modelos Claude/GPT cobrados a precio de lista de la API. Se vende dentro de The X Subscription desde oct. de 2026.",
-            "https://cursor.com/pricing"),
+ "cursor": ("Cursor was renamed Grok Build on Nov 30, 2026; plans are unchanged. Free plan with limited agent use. Plus $8/mo runs only Grok Build's own models (Grok, Composer); Premium $30/mo adds cloud agents and Claude/GPT models billed at API list price. Sold as part of The X Subscription.",
+            "O Cursor passou a se chamar Grok Build em 30 de nov. de 2026; os planos não mudaram. Plano grátis com uso limitado do agente. O Plus (US$ 8/mês) roda só os modelos do próprio Grok Build (Grok, Composer); o Premium (US$ 30/mês) adiciona agentes na nuvem e modelos Claude/GPT cobrados pelo preço de tabela da API. Vendido como parte da The X Subscription.",
+            "Cursor pasó a llamarse Grok Build el 30 de nov. de 2026; los planes no cambiaron. Plan gratuito con uso limitado del agente. Plus (8 US$/mes) solo usa los modelos propios de Grok Build (Grok, Composer); Premium (30 US$/mes) añade agentes en la nube y modelos Claude/GPT cobrados a precio de lista de la API. Se vende dentro de The X Subscription.",
+            "https://grok.com/pricing"),
  "lovable": ("Free plan: 5 build credits a day (up to 30 a month). Paid plans add a monthly credit balance.",
              "Plano grátis: 5 créditos de construção por dia (até 30 por mês). Os planos pagos somam um saldo mensal de créditos.",
              "Plan gratuito: 5 créditos de construcción al día (hasta 30 al mes). Los planes de pago añaden un saldo mensual de créditos.",
@@ -20,9 +20,9 @@ PRICES = {
             "A página de preços não lista plano grátis. Core: US$ 20/mês (US$ 18/mês no anual) com US$ 20 em créditos de modelos; Pro: US$ 100/mês.",
             "La página de precios no muestra plan gratuito. Core: 20 US$/mes (18 US$/mes en anual) con 20 US$ de crédito para modelos; Pro: 100 US$/mes.",
             "https://replit.com/pricing"),
- "bolt": ("Free plan: 1M tokens a month, with Bolt branding on sites. Pro $18/mo billed yearly (10M tokens, your own domain).",
-          "Plano grátis: 1 milhão de tokens por mês, com a marca Bolt nos sites. Pro: US$ 18/mês no plano anual (10 milhões de tokens, domínio próprio).",
-          "Plan gratuito: 1 millón de tokens al mes, con la marca Bolt en los sitios. Pro: 18 US$/mes en plan anual (10 millones de tokens, dominio propio).",
+ "bolt": ("Free plan: 1M tokens a month, with Bolt branding on sites. Pro $25/mo billed monthly, up to 28% less billed yearly (10M tokens, your own domain).",
+          "Plano grátis: 1 milhão de tokens por mês, com a marca Bolt nos sites. Pro: US$ 25/mês no plano mensal, até 28% menos no anual (10 milhões de tokens, domínio próprio).",
+          "Plan gratuito: 1 millón de tokens al mes, con la marca Bolt en los sitios. Pro: 25 US$/mes en pago mensual, hasta un 28% menos en anual (10 millones de tokens, dominio propio).",
           "https://bolt.new/pricing"),
  "windsurf": ("Free plan with a light quota. Pro $20/mo includes frontier models from OpenAI, Anthropic and Google; Max $200/mo.",
               "Plano grátis com cota leve. O Pro (US$ 20/mês) inclui modelos de ponta da OpenAI, Anthropic e Google; o Max custa US$ 200/mês.",
@@ -92,13 +92,13 @@ PRICES = {
          "A geração de vídeo não está no plano grátis do Gemini. Nos EUA, os planos pagos do Google AI que a incluem começam em US$ 4,99/mês.",
          "La generación de vídeo no está en el plan gratuito de Gemini. En EE. UU., los planes de pago de Google AI que la incluyen empiezan en 4,99 US$/mes.",
          "https://gemini.google/subscriptions/"),
- "opus": ("Free trial, no card needed. Starter $15/mo; Pro $29/mo.",
-          "Teste grátis, sem cartão. Starter: US$ 15/mês; Pro: US$ 29/mês.",
-          "Prueba gratuita, sin tarjeta. Starter: 15 US$/mes; Pro: 29 US$/mes.",
+ "opus": ("Free plan: 60 credits a month, with a watermark. Starter $15/mo (monthly only); Pro $29/mo, or $14.50/mo billed yearly.",
+          "Plano grátis: 60 créditos por mês, com marca d'água. Starter: US$ 15/mês (só mensal); Pro: US$ 29/mês, ou US$ 14,50/mês no anual.",
+          "Plan gratuito: 60 créditos al mes, con marca de agua. Starter: 15 US$/mes (solo mensual); Pro: 29 US$/mes, o 14,50 US$/mes en anual.",
           "https://www.opus.pro/pricing"),
- "capcut": ("Free plan with the basics. Auto-captions need a paid Pro plan.",
-            "Plano grátis com o básico. As legendas automáticas exigem o plano pago Pro.",
-            "Plan gratuito con lo básico. Los subtítulos automáticos requieren el plan de pago Pro.",
+ "capcut": ("Free plan with the basics. Auto-captions need Pro ($19.99/mo).",
+            "Plano grátis com o básico. As legendas automáticas exigem o Pro (US$ 19,99/mês).",
+            "Plan gratuito con lo básico. Los subtítulos automáticos requieren Pro (19,99 US$/mes).",
             "https://www.capcut.com/pricing"),
  "heygen": ("Free plan for trying it out. Creator from $29/mo; Pro from $49/mo.",
             "Plano grátis para testar. Creator a partir de US$ 29/mês; Pro a partir de US$ 49/mês.",
@@ -133,13 +133,13 @@ PRICES = {
    "Plano Basic grátis, com uso limitado do Research Agent e dos relatórios. Plus a partir de US$ 11 por usuário/mês no anual.",
    "Plan Basic gratuito, con uso limitado del Research Agent y de los informes. Plus desde 11 US$ por usuario/mes en anual.",
    "https://elicit.com/pricing"),
- "perplexity": ("Free plan with limited Pro Search and Research. Pro $20/mo ($17/mo billed yearly / $200 a year); Max $200/mo ($167/mo billed yearly / $2,000 a year).",
-   "Plano grátis com Pro Search e Research limitados. Pro: US$ 20/mês (US$ 17/mês no anual / US$ 200 por ano); Max: US$ 200/mês (US$ 167/mês no anual / US$ 2.000 por ano).",
-   "Plan gratuito con Pro Search e Research limitados. Pro: 20 US$/mes (17 US$/mes en anual / 200 US$ al año); Max: 200 US$/mes (167 US$/mes en anual / 2.000 US$ al año).",
+ "perplexity": ("Free plan with limited Pro Search and Research. Pro $20/mo ($17/mo billed yearly / $200 a year); Max $200/mo ($167/mo billed yearly / $2,000 a year). Not re-verified on Dec 1, 2026: the pricing page blocks automated checks.",
+   "Plano grátis com Pro Search e Research limitados. Pro: US$ 20/mês (US$ 17/mês no anual / US$ 200 por ano); Max: US$ 200/mês (US$ 167/mês no anual / US$ 2.000 por ano). Não reconferido em 1º de dez. de 2026: a página de preços bloqueia verificações automáticas.",
+   "Plan gratuito con Pro Search e Research limitados. Pro: 20 US$/mes (17 US$/mes en anual / 200 US$ al año); Max: 200 US$/mes (167 US$/mes en anual / 2.000 US$ al año). No se volvió a comprobar el 1 de dic. de 2026: la página de precios bloquea las comprobaciones automáticas.",
    "https://www.perplexity.ai/hub/pricing"),
- "grok": ("Paid plans are one subscription shared with X and Cursor: Plus $8/mo, Premium $30/mo, Super $100/mo, Ultra $200/mo (monthly billing; yearly is cheaper).",
-   "Os planos pagos são uma assinatura só, compartilhada com o X e o Cursor: Plus US$ 8/mês, Premium US$ 30/mês, Super US$ 100/mês, Ultra US$ 200/mês (no mensal; o anual sai mais barato).",
-   "Los planes de pago son una sola suscripción compartida con X y Cursor: Plus 8 US$/mes, Premium 30 US$/mes, Super 100 US$/mes, Ultra 200 US$/mes (pago mensual; el anual sale más barato).",
+ "grok": ("Paid plans are one subscription shared with X and Grok Build (formerly Cursor): Plus $8/mo, Premium $30/mo, Super $100/mo, Ultra $200/mo (monthly billing; yearly is cheaper).",
+   "Os planos pagos são uma assinatura só, compartilhada com o X e o Grok Build (antigo Cursor): Plus US$ 8/mês, Premium US$ 30/mês, Super US$ 100/mês, Ultra US$ 200/mês (no mensal; o anual sai mais barato).",
+   "Los planes de pago son una sola suscripción compartida con X y Grok Build (antes Cursor): Plus 8 US$/mes, Premium 30 US$/mes, Super 100 US$/mes, Ultra 200 US$/mes (pago mensual; el anual sale más barato).",
    "https://grok.com/plans"),
  "n8n": ("The self-hosted Community Edition is free. n8n Cloud: Starter €20/mo and Pro €50/mo billed yearly, with a free trial and no card needed.",
    "A Community Edition, auto-hospedada, é grátis. n8n Cloud: Starter € 20/mês e Pro € 50/mês no anual, com teste grátis sem cartão.",
@@ -189,9 +189,9 @@ PRICES = {
    "Plano grátis. Pro: US$ 20/mês no anual; Max: US$ 90/mês no anual.",
    "Plan gratuito. Pro: 20 US$/mes en anual; Max: 90 US$/mes en anual.",
    "https://www.tripo3d.ai/pricing"),
- "rodin": ("Free to generate; you pay $1.50 per credit only when you keep a result. Subscription $30/mo ($24/mo billed yearly).",
-   "Gerar é grátis; você paga US$ 1,50 por crédito só quando fica com o resultado. Assinatura: US$ 30/mês (US$ 24/mês no anual).",
-   "Generar es gratis; pagas 1,50 US$ por crédito solo cuando te quedas con el resultado. Suscripción: 30 US$/mes (24 US$/mes en anual).",
+ "rodin": ("Free previews on some models; pay by result at $1.50 per credit only when you keep one. Creator plan $30/mo ($24/mo billed yearly).",
+   "Prévias grátis em alguns modelos; você paga US$ 1,50 por crédito só quando fica com o resultado. Plano Creator: US$ 30/mês (US$ 24/mês no anual).",
+   "Vistas previas gratis en algunos modelos; pagas 1,50 US$ por crédito solo cuando te quedas con el resultado. Plan Creator: 30 US$/mes (24 US$/mes en anual).",
    "https://hyper3d.ai/pricing"),
  "fireflies": ("Free forever plan. Pro $10 per seat/mo billed yearly ($18 monthly); Business $19 per seat/mo billed yearly.",
    "Plano grátis para sempre. Pro: US$ 10 por assento/mês no anual (US$ 18 no mensal); Business: US$ 19 por assento/mês no anual.",
@@ -249,13 +249,13 @@ PRICES = {
    "Teste grátis de 30 dias com US$ 5 em créditos, sem cartão, e depois um plano Free com US$ 1 de uso por mês. Hobby: US$ 5/mês com US$ 5 de uso incluídos; Pro: US$ 20/mês por workspace com US$ 20 de uso incluídos.",
    "Prueba gratuita de 30 días con 5 US$ en créditos, sin tarjeta, y después un plan Free con 1 US$ de uso al mes. Hobby: 5 US$/mes con 5 US$ de uso incluidos; Pro: 20 US$/mes por workspace con 20 US$ de uso incluidos.",
    "https://railway.com/pricing"),
- "looka": ("Making and browsing logos is free. Logo files from $35 one-time (one PNG); Premium package $72; Brand Kit $96/yr.",
-   "Criar e explorar logos é grátis. Arquivos do logo a partir de US$ 35 em pagamento único (um PNG); pacote Premium US$ 72; Brand Kit US$ 96/ano.",
-   "Crear y explorar logos es gratis. Archivos del logo desde 35 US$ en pago único (un PNG); paquete Premium 72 US$; Brand Kit 96 US$/año.",
+ "looka": ("Making and browsing logos is free. Logo files from $35 one-time (one PNG); Premium package $72; Brand Kit $96/yr. Prices not re-verified on Dec 1, 2026: the pricing page did not show them to our automated check.",
+   "Criar e explorar logos é grátis. Arquivos do logo a partir de US$ 35 em pagamento único (um PNG); pacote Premium US$ 72; Brand Kit US$ 96/ano. Preços não reconferidos em 1º de dez. de 2026: a página de preços não os mostrou à nossa verificação automática.",
+   "Crear y explorar logos es gratis. Archivos del logo desde 35 US$ en pago único (un PNG); paquete Premium 72 US$; Brand Kit 96 US$/año. Precios no comprobados de nuevo el 1 de dic. de 2026: la página de precios no los mostró a nuestra comprobación automática.",
    "https://looka.com/pricing/"),
- "helpscout": ("Free plan: 5 users, 1 inbox and 1 Docs site.",
-   "Plano grátis: 5 usuários, 1 caixa de entrada e 1 site de Docs.",
-   "Plan gratuito: 5 usuarios, 1 bandeja de entrada y 1 sitio de Docs.",
+ "helpscout": ("Free plan: up to 5 users, 1 inbox and 1 Docs site, with no AI tools. Standard $25 per user/mo billed yearly ($30 monthly); unlimited AI Drafts start on Plus; Envoy AI agent add-on $0.75 per resolution.",
+   "Plano grátis: até 5 usuários, 1 caixa de entrada e 1 site de Docs, sem ferramentas de IA. Standard: US$ 25 por usuário/mês no anual (US$ 30 no mensal); AI Drafts ilimitados a partir do Plus; o agente de IA Envoy é um add-on de US$ 0,75 por resolução.",
+   "Plan gratuito: hasta 5 usuarios, 1 bandeja de entrada y 1 sitio de Docs, sin herramientas de IA. Standard: 25 US$ por usuario/mes en anual (30 US$ en mensual); AI Drafts ilimitados desde Plus; el agente de IA Envoy es un complemento de 0,75 US$ por resolución.",
    "https://www.helpscout.com/pricing/"),
  "firecrawl": ("Free plan: 1,000 credits a month, no card needed. Hobby $19/mo ($16/mo billed yearly) for 5,000 credits.",
    "Plano grátis: 1.000 créditos por mês, sem cartão. Hobby: US$ 19/mês (US$ 16/mês no anual) por 5.000 créditos.",
@@ -312,6 +312,7 @@ PRICE_DATES.update({k: "2026-11-26" for k in ['claude', 'chatgpt', 'grammarly', 
 PRICE_DATES.update({k: "2026-11-27" for k in ['lavender']})  # checked Nov 27, 2026 on lavender.ai/coach (pricing section; lavender.ai/pricing returns 404): Basic Free $0 with 5 analyzed + 5 personalized emails/month (Gmail + Outlook 365); Starter $27/mo billed annually or $29 monthly; Individual Pro (includes integrations) $45/mo billed annually or $49 monthly; Team $89/seat/mo billed annually or $99 monthly (demo only, not quoted on the page line)
 PRICE_DATES.update({k: "2026-11-30" for k in ['surfer', 'clearscope']})  # checked Nov 30, 2026: surfer.ai/pricing/ (Discovery 49 USD/mo billed yearly with 120 documents; other plans showed Cyber Week first-year prices, so only Discovery is quoted) and clearscope.io/pricing (14-day free trial; Essentials $129/mo; Business $399/mo, unchanged)
 PRICE_DATES.update({k: "2026-12-01" for k in ['excel-copilot', 'julius']})  # checked Dec 1, 2026: microsoft.com/en-us/microsoft-365/copilot/pricing/individuals (Excel listed as "Included" under Productivity Apps with Copilot Built-In for Personal $9.99/mo or $99.99/yr, Family $12.99/mo or $129.99/yr, Premium $19.99/mo or $199.99/yr, Pro $99.99/mo monthly only; AI for account holder only; first-month/first-year promo prices left out) and microsoft.com/en-us/copilot/pricing/business (Business Standard with Copilot $23.50, Business Premium with Copilot $32.00 per user/mo paid yearly); julius.ai/pricing (Free with daily credits; Plus $20/mo or $16/mo billed yearly with 2,000 credits/mo; Pro $45/mo or $37/mo billed yearly; unchanged)
+PRICE_DATES.update({k: "2026-12-01" for k in PRICES if k not in ('perplexity', 'looka', 'gamma')})  # full re-check Dec 1, 2026 on each official pricing page, docs or repo. Changes: Cursor renamed Grok Build on Nov 30, 2026 (grok.com/news/cursor-is-now-grok-build; cursor.com/pricing redirects to grok.com/pricing, plans unchanged); Bolt Pro shown as $25/mo billed monthly with "save up to 28%" yearly; Opus Clip now has a Free plan (60 credits/mo, watermark), Starter $15/mo monthly only, Pro $29/mo or $14.50/mo yearly; Help Scout Free has no AI tools, Standard $25/user/mo yearly ($30 monthly), AI Drafts on Plus, Envoy add-on $0.75/resolution; Rodin plan is now called Creator ($30/mo, $24/mo yearly); CapCut Pro $19.99/mo (capcut.com). Surfer: the Cyber Week banner (30% off annual plans) was still up on Dec 1, 2026; Discovery 49 USD/mo billed yearly with 120 documents carries no promo and is unchanged, so only Discovery is quoted. Not re-dated: perplexity (perplexity.ai pricing pages and help center return 403 to automated checks; line kept and marked not re-verified), looka (prices not rendered to automated checks; line kept and marked not re-verified), gamma (gamma.app/pricing returned 403/timeout; help.gamma.app confirms Free 400 credits and no trial; Plus/Pro prices unchanged per the indexed official page, so its Nov 25 date stays)
 def price_date(t): return PRICE_DATES.get(t, PRICES_CHECKED)
 LABELS = {"en": ("Price", "Prices checked", "on each tool's official pricing page. They change often, so the official page wins.", "How to choose"),
           "pt-BR": ("Preço", "Preços conferidos em", "na página oficial de preços de cada ferramenta. Eles mudam com frequência; vale sempre a página oficial.", "Como escolher"),
@@ -326,7 +327,7 @@ GUIDES = {
 <li><b>Comfortable in a code editor, or the project will outgrow a builder:</b> @T(cursor) or @T(windsurf).</li>
 </ul>
 <p><b>Lovable vs Bolt vs v0:</b> Lovable and Bolt both turn a prompt into a full-stack app in the browser, with auth and a database. v0 is strongest on the UI layer and fits best if you already deploy on Vercel.</p>
-<p><b>Cursor vs Devin Desktop:</b> both are full AI code editors. Since Oct 2026 Cursor's $8 Plus plan runs only Cursor's own models, and Claude or GPT cost extra at API rates from the $30 Premium plan up. Devin Desktop's $20 Pro plan includes frontier models from OpenAI, Anthropic and Google. If you want Claude or GPT inside your editor on a flat fee, compare the two before you subscribe.</p>
+<p><b>Grok Build (formerly Cursor) vs Devin Desktop:</b> both are full AI code editors. Cursor was renamed Grok Build on Nov 30, 2026. Its $8 Plus plan runs only Grok Build's own models, and Claude or GPT cost extra at API rates from the $30 Premium plan up. Devin Desktop's $20 Pro plan includes frontier models from OpenAI, Anthropic and Google. If you want Claude or GPT inside your editor on a flat fee, compare the two before you subscribe.</p>
 <p><b>Also worth a look:</b> <a href="https://base44.com" rel="noopener" target="_blank">Base44</a>, another prompt-to-app builder with a free plan (paid from $16/mo billed yearly).</p>
 <p><b>Google's free options (checked Oct 23, 2026):</b> <a href="https://aistudio.google.com/vibe-code" rel="noopener" target="_blank">Google AI Studio</a>'s Build mode turns a prompt into a web app in the browser and can deploy it to Google Cloud Run; Google says AI Studio is free to use, with paid tiers for heavy traffic. <a href="https://antigravity.google" rel="noopener" target="_blank">Google Antigravity</a> is Google's agent-first code editor, with a $0 individual plan that has weekly rate limits. Want to design the screens first? @T(stitch) is our prompt-to-UI pick on <a href="@R/use-cases/best-ai-for-ui-design/index.html">Best AI for UI design</a>. Skip Firebase Studio for new projects: it <a href="https://firebase.google.com/docs/studio/migrating-project" rel="noopener" target="_blank">closed to new sign-ups on June 22, 2026 and shuts down on March 22, 2027</a>.</p>""",
   "pt-BR": """<ul>
@@ -336,7 +337,7 @@ GUIDES = {
 <li><b>Já se vira num editor de código, ou o projeto vai crescer além de um builder:</b> @T(cursor) ou @T(windsurf).</li>
 </ul>
 <p><b>Lovable vs Bolt vs v0:</b> Lovable e Bolt transformam um prompt em um app full-stack no navegador, com autenticação e banco de dados. O v0 se destaca na interface e encaixa melhor se você já faz deploy na Vercel.</p>
-<p><b>Cursor vs Devin Desktop:</b> os dois são editores de código completos com IA. Desde out. de 2026, o plano Plus do Cursor (US$ 8) roda só os modelos do próprio Cursor, e Claude ou GPT são cobrados à parte, pelo preço da API, a partir do Premium (US$ 30). O Pro do Devin Desktop (US$ 20) inclui modelos de ponta da OpenAI, Anthropic e Google. Se você quer Claude ou GPT no editor por um valor fixo, compare os dois antes de assinar.</p>
+<p><b>Grok Build (antigo Cursor) vs Devin Desktop:</b> os dois são editores de código completos com IA. O Cursor passou a se chamar Grok Build em 30 de nov. de 2026. O plano Plus (US$ 8) roda só os modelos do próprio Grok Build, e Claude ou GPT são cobrados à parte, pelo preço da API, a partir do Premium (US$ 30). O Pro do Devin Desktop (US$ 20) inclui modelos de ponta da OpenAI, Anthropic e Google. Se você quer Claude ou GPT no editor por um valor fixo, compare os dois antes de assinar.</p>
 <p><b>Vale olhar também:</b> o <a href="https://base44.com" rel="noopener" target="_blank">Base44</a>, outro builder de apps a partir de prompts, com plano grátis (pago a partir de US$ 16/mês no anual).</p>
 <p><b>Opções grátis do Google (conferidas em 23 de out. de 2026):</b> o modo Build do <a href="https://aistudio.google.com/vibe-code" rel="noopener" target="_blank">Google AI Studio</a> transforma um prompt em um web app no navegador e pode fazer o deploy no Google Cloud Run; o Google diz que o AI Studio é grátis, com planos pagos para tráfego alto. O <a href="https://antigravity.google" rel="noopener" target="_blank">Google Antigravity</a> é o editor de código do Google centrado em agentes, com plano individual de US$ 0 e limites semanais de uso. Quer desenhar as telas antes? O @T(stitch) é a nossa escolha para ir do prompt à interface em <a href="@R/pt/use-cases/best-ai-for-ui-design/index.html">Melhor IA para design de UI</a>. Evite o Firebase Studio em projetos novos: ele <a href="https://firebase.google.com/docs/studio/migrating-project" rel="noopener" target="_blank">fechou para novos cadastros em 22 de junho de 2026 e será desligado em 22 de março de 2027</a>.</p>""",
   "es": """<ul>
@@ -346,11 +347,11 @@ GUIDES = {
 <li><b>Te manejas en un editor de código, o el proyecto va a crecer más allá de un builder:</b> @T(cursor) o @T(windsurf).</li>
 </ul>
 <p><b>Lovable vs Bolt vs v0:</b> Lovable y Bolt convierten un prompt en una app full-stack en el navegador, con autenticación y base de datos. v0 destaca en la interfaz y encaja mejor si ya despliegas en Vercel.</p>
-<p><b>Cursor vs Devin Desktop:</b> los dos son editores de código completos con IA. Desde oct. de 2026, el plan Plus de Cursor (8 US$) solo usa los modelos propios de Cursor, y Claude o GPT se cobran aparte, a precio de API, desde Premium (30 US$). El Pro de Devin Desktop (20 US$) incluye modelos punteros de OpenAI, Anthropic y Google. Si quieres Claude o GPT en el editor por una tarifa fija, compara los dos antes de suscribirte.</p>
+<p><b>Grok Build (antes Cursor) vs Devin Desktop:</b> los dos son editores de código completos con IA. Cursor pasó a llamarse Grok Build el 30 de nov. de 2026. Su plan Plus (8 US$) solo usa los modelos propios de Grok Build, y Claude o GPT se cobran aparte, a precio de API, desde Premium (30 US$). El Pro de Devin Desktop (20 US$) incluye modelos punteros de OpenAI, Anthropic y Google. Si quieres Claude o GPT en el editor por una tarifa fija, compara los dos antes de suscribirte.</p>
 <p><b>También vale la pena:</b> <a href="https://base44.com" rel="noopener" target="_blank">Base44</a>, otro creador de apps a partir de prompts, con plan gratuito (de pago desde 16 US$/mes en anual).</p>
 <p><b>Opciones gratuitas de Google (comprobadas el 23 de oct. de 2026):</b> el modo Build de <a href="https://aistudio.google.com/vibe-code" rel="noopener" target="_blank">Google AI Studio</a> convierte un prompt en una web app en el navegador y puede desplegarla en Google Cloud Run; Google dice que AI Studio es gratis, con planes de pago para mucho tráfico. <a href="https://antigravity.google" rel="noopener" target="_blank">Google Antigravity</a> es el editor de código de Google centrado en agentes, con un plan individual de 0 US$ y límites de uso semanales. ¿Quieres diseñar las pantallas primero? @T(stitch) es nuestra opción para pasar del prompt a la interfaz en <a href="@R/es/use-cases/best-ai-for-ui-design/index.html">Mejor IA para diseño de UI</a>. Evita Firebase Studio para proyectos nuevos: <a href="https://firebase.google.com/docs/studio/migrating-project" rel="noopener" target="_blank">cerró a nuevos registros el 22 de junio de 2026 y se apagará el 22 de marzo de 2027</a>.</p>"""},
  "best-ai-coding-agents": {
-  "en": """<p><b>Cursor vs Claude Code vs Codex:</b> pick by where you want to work.</p><ul>
+  "en": """<p><b>Grok Build (formerly Cursor) vs Claude Code vs Codex:</b> pick by where you want to work.</p><ul>
 <li><b>In the terminal, on multi-file changes:</b> @T(claude-code). It needs Claude Pro ($20/mo) or Max; it isn't on the free plan.</li>
 <li><b>In an editor where you review each change:</b> @T(cursor). Cloud agents start on the $30 Premium plan, and Claude or GPT models are billed at API list price.</li>
 <li><b>Hand off several tasks in parallel and review PRs:</b> @T(codex). You can try it on ChatGPT's free plan, and ChatGPT Plus ($20/mo) covers regular use.</li>
@@ -360,8 +361,8 @@ GUIDES = {
 </ul>
 <p><b>Also worth a look:</b> <a href="https://cline.bot" rel="noopener" target="_blank">Cline</a>, an open-source coding agent you can run in your editor or terminal.</p>
 <p><b>Free from Google (checked Oct 23, 2026):</b> <a href="https://antigravity.google" rel="noopener" target="_blank">Google Antigravity</a>, an agent-first editor and CLI with a $0 individual plan (weekly rate limits).</p>
-<p><b>Jules is shutting down (checked Oct 31, 2026):</b> Google is winding down <a href="https://jules.google" rel="noopener" target="_blank">Jules</a>. Sessions can continue until Nov 11, 2026; after that it is read-only until it shuts down on Dec 31, 2026, so don't start new work there.</p>""",
-  "pt-BR": """<p><b>Cursor vs Claude Code vs Codex:</b> escolha pelo lugar onde você quer trabalhar.</p><ul>
+<p><b>Jules is shutting down (checked Dec 1, 2026):</b> Google is winding down <a href="https://jules.google" rel="noopener" target="_blank">Jules</a>. It has been read-only since Nov 11, 2026 and shuts down on Dec 31, 2026, so don't start new work there.</p>""",
+  "pt-BR": """<p><b>Grok Build (antigo Cursor) vs Claude Code vs Codex:</b> escolha pelo lugar onde você quer trabalhar.</p><ul>
 <li><b>No terminal, em mudanças em vários arquivos:</b> @T(claude-code). Exige Claude Pro (US$ 20/mês) ou Max; não está no plano grátis.</li>
 <li><b>Num editor, revisando cada mudança:</b> @T(cursor). Os agentes na nuvem começam no Premium (US$ 30), e os modelos Claude ou GPT são cobrados pelo preço de tabela da API.</li>
 <li><b>Delegar várias tarefas em paralelo e revisar PRs:</b> @T(codex). Dá para testar no plano grátis do ChatGPT, e o ChatGPT Plus (US$ 20/mês) cobre o uso frequente.</li>
@@ -371,8 +372,8 @@ GUIDES = {
 </ul>
 <p><b>Vale olhar também:</b> o <a href="https://cline.bot" rel="noopener" target="_blank">Cline</a>, um agente de código open source que roda no editor ou no terminal.</p>
 <p><b>Grátis, do Google (conferido em 23 de out. de 2026):</b> o <a href="https://antigravity.google" rel="noopener" target="_blank">Google Antigravity</a>, editor e CLI centrado em agentes com plano individual de US$ 0 (limites semanais).</p>
-<p><b>O Jules vai ser desativado (conferido em 31 de out. de 2026):</b> o Google está encerrando o <a href="https://jules.google" rel="noopener" target="_blank">Jules</a>. Dá para continuar as sessões até 11 de nov. de 2026; depois disso, ele fica só para leitura até ser desativado em 31 de dez. de 2026. Por isso, não comece trabalhos novos nele.</p>""",
-  "es": """<p><b>Cursor vs Claude Code vs Codex:</b> elige según dónde quieras trabajar.</p><ul>
+<p><b>O Jules vai ser desativado (conferido em 1º de dez. de 2026):</b> o Google está encerrando o <a href="https://jules.google" rel="noopener" target="_blank">Jules</a>. Ele está só para leitura desde 11 de nov. de 2026 e será desativado em 31 de dez. de 2026. Por isso, não comece trabalhos novos nele.</p>""",
+  "es": """<p><b>Grok Build (antes Cursor) vs Claude Code vs Codex:</b> elige según dónde quieras trabajar.</p><ul>
 <li><b>En la terminal, con cambios en varios archivos:</b> @T(claude-code). Requiere Claude Pro (20 US$/mes) o Max; no está en el plan gratuito.</li>
 <li><b>En un editor, revisando cada cambio:</b> @T(cursor). Los agentes en la nube empiezan en Premium (30 US$), y los modelos Claude o GPT se cobran a precio de lista de la API.</li>
 <li><b>Delegar varias tareas en paralelo y revisar PRs:</b> @T(codex). Puedes probarlo en el plan gratuito de ChatGPT, y ChatGPT Plus (20 US$/mes) cubre el uso habitual.</li>
@@ -382,7 +383,7 @@ GUIDES = {
 </ul>
 <p><b>También vale la pena:</b> <a href="https://cline.bot" rel="noopener" target="_blank">Cline</a>, un agente de código abierto que funciona en el editor o en la terminal.</p>
 <p><b>Gratis, de Google (comprobado el 23 de oct. de 2026):</b> <a href="https://antigravity.google" rel="noopener" target="_blank">Google Antigravity</a>, un editor y CLI centrado en agentes con plan individual de 0 US$ (límites semanales).</p>
-<p><b>Jules va a cerrar (comprobado el 31 de oct. de 2026):</b> Google está cerrando <a href="https://jules.google" rel="noopener" target="_blank">Jules</a>. Puedes seguir con tus sesiones hasta el 11 de nov. de 2026; después pasa a modo de solo lectura hasta que cierre el 31 de dic. de 2026. Por eso, no empieces trabajo nuevo ahí.</p>"""},
+<p><b>Jules va a cerrar (comprobado el 1 de dic. de 2026):</b> Google está cerrando <a href="https://jules.google" rel="noopener" target="_blank">Jules</a>. Está en modo de solo lectura desde el 11 de nov. de 2026 y cierra el 31 de dic. de 2026. Por eso, no empieces trabajo nuevo ahí.</p>"""},
  "best-ai-for-fixing-broken-code": {
   "en": """<ul>
 <li><b>One error and a few files:</b> paste them into @T(claude) or @T(chatgpt). Both have free plans.</li>
@@ -432,7 +433,7 @@ GUIDES = {
 <li><b>Talking-head videos:</b> @T(descript) lets you edit the transcript like a doc. It has a free plan.</li>
 <li><b>Generated b-roll:</b> @T(runway) has a free plan to try it. @T(veo) needs a paid Google AI plan (from $4.99/mo in the US).</li>
 <li><b>Voiceover or dubbing:</b> @T(elevenlabs) (free plan: 10k credits a month).</li>
-<li><b>Shorts from long videos:</b> @T(opus) (free trial, then from $15/mo).</li>
+<li><b>Shorts from long videos:</b> @T(opus) (free plan with a watermark; paid from $15/mo).</li>
 <li><b>Everyday edits on a $0 budget:</b> @T(capcut). Auto-captions need Pro.</li>
 <li><b>No camera at all:</b> @T(heygen) avatars (free plan; Creator from $29/mo).</li>
 </ul>""",
@@ -440,7 +441,7 @@ GUIDES = {
 <li><b>Vídeos de pessoa falando para a câmera:</b> o @T(descript) deixa você editar a transcrição como um documento. Tem plano grátis.</li>
 <li><b>B-roll gerado por IA:</b> o @T(runway) tem plano grátis para testar. O @T(veo) exige um plano pago do Google AI (a partir de US$ 4,99/mês nos EUA).</li>
 <li><b>Narração ou dublagem:</b> @T(elevenlabs) (plano grátis: 10 mil créditos por mês).</li>
-<li><b>Shorts a partir de vídeos longos:</b> @T(opus) (teste grátis, depois a partir de US$ 15/mês).</li>
+<li><b>Shorts a partir de vídeos longos:</b> @T(opus) (plano grátis com marca d'água; pago a partir de US$ 15/mês).</li>
 <li><b>Edição do dia a dia sem gastar:</b> @T(capcut). As legendas automáticas exigem o Pro.</li>
 <li><b>Sem aparecer na câmera:</b> avatares do @T(heygen) (plano grátis; Creator a partir de US$ 29/mês).</li>
 </ul>""",
@@ -448,7 +449,7 @@ GUIDES = {
 <li><b>Vídeos de alguien hablando a cámara:</b> @T(descript) te deja editar la transcripción como un documento. Tiene plan gratuito.</li>
 <li><b>B-roll generado con IA:</b> @T(runway) tiene plan gratuito para probar. @T(veo) requiere un plan de pago de Google AI (desde 4,99 US$/mes en EE. UU.).</li>
 <li><b>Locución o doblaje:</b> @T(elevenlabs) (plan gratuito: 10.000 créditos al mes).</li>
-<li><b>Shorts a partir de vídeos largos:</b> @T(opus) (prueba gratuita y luego desde 15 US$/mes).</li>
+<li><b>Shorts a partir de vídeos largos:</b> @T(opus) (plan gratuito con marca de agua; de pago desde 15 US$/mes).</li>
 <li><b>Edición diaria sin gastar:</b> @T(capcut). Los subtítulos automáticos requieren Pro.</li>
 <li><b>Sin salir en cámara:</b> avatares de @T(heygen) (plan gratuito; Creator desde 29 US$/mes).</li>
 </ul>"""},
@@ -523,7 +524,7 @@ GUIDES = {
 <p><small>Ollama y OpenCode son de código abierto con licencia MIT, y ComfyUI con GPL-3.0; ejecutarlos solo cuesta tu hardware. Licencias comprobadas en el repositorio oficial de cada proyecto en GitHub, y la configuración con Ollama en la documentación de Ollama y OpenCode, el 10 de nov. de 2026.</small></p>"""},
  "best-ai-for-scraping": {
   "en": """<ul>
-<li><b>You need clean page text for an LLM or a RAG pipeline:</b> @T(firecrawl). It returns clean Markdown or structured data, and its docs list a keyless MCP server URL for Search, Scrape and Parse that Claude Code, Codex CLI, Cursor and OpenCode can add.</li>
+<li><b>You need clean page text for an LLM or a RAG pipeline:</b> @T(firecrawl). It returns clean Markdown or structured data, and its docs list a keyless MCP server URL for Search, Scrape and Parse that Claude Code, Codex CLI, Grok Build (formerly Cursor) and OpenCode can add.</li>
 <li><b>A common site (maps, social, e-commerce):</b> check the Apify Store first. @T(apify) listed 117,381 Actors on Nov 11, 2026, so a ready-made scraper may already exist.</li>
 <li><b>The page needs a login, clicks or a real browser:</b> @T(browserbase) with its open-source Stagehand framework.</li>
 <li><b>An unusual one-off site:</b> have @T(claude-code) or @T(cursor) write and debug a small scraper against the real page.</li>
@@ -531,7 +532,7 @@ GUIDES = {
 </ul>
 <p><small>Firecrawl is open source under AGPL-3.0 and Stagehand under MIT (official GitHub repositories); the MCP setup is from the Firecrawl docs and the Actor count from the Apify Store. All checked Nov 11, 2026.</small></p>""",
   "pt-BR": """<ul>
-<li><b>Você precisa de texto limpo das páginas para um LLM ou um pipeline de RAG:</b> @T(firecrawl). Ele devolve Markdown limpo ou dados estruturados, e a documentação traz a URL de um servidor MCP sem chave para Search, Scrape e Parse, que Claude Code, Codex CLI, Cursor e OpenCode podem adicionar.</li>
+<li><b>Você precisa de texto limpo das páginas para um LLM ou um pipeline de RAG:</b> @T(firecrawl). Ele devolve Markdown limpo ou dados estruturados, e a documentação traz a URL de um servidor MCP sem chave para Search, Scrape e Parse, que Claude Code, Codex CLI, Grok Build (antigo Cursor) e OpenCode podem adicionar.</li>
 <li><b>Um site comum (mapas, redes sociais, e-commerce):</b> veja primeiro a Apify Store. A @T(apify) listava 117.381 Actors em 11 de nov. de 2026, então talvez já exista um scraper pronto.</li>
 <li><b>A página exige login, cliques ou um navegador de verdade:</b> @T(browserbase) com o framework open source Stagehand.</li>
 <li><b>Um site incomum, de uso único:</b> peça ao @T(claude-code) ou ao @T(cursor) para escrever e depurar um pequeno scraper na página real.</li>
@@ -539,7 +540,7 @@ GUIDES = {
 </ul>
 <p><small>O Firecrawl é open source sob a AGPL-3.0 e o Stagehand sob a MIT (repositórios oficiais no GitHub); a configuração MCP vem da documentação do Firecrawl e o número de Actors da Apify Store. Tudo conferido em 11 de nov. de 2026.</small></p>""",
   "es": """<ul>
-<li><b>Necesitas texto limpio de las páginas para un LLM o un pipeline de RAG:</b> @T(firecrawl). Devuelve Markdown limpio o datos estructurados, y su documentación indica la URL de un servidor MCP sin clave para Search, Scrape y Parse que Claude Code, Codex CLI, Cursor y OpenCode pueden añadir.</li>
+<li><b>Necesitas texto limpio de las páginas para un LLM o un pipeline de RAG:</b> @T(firecrawl). Devuelve Markdown limpio o datos estructurados, y su documentación indica la URL de un servidor MCP sin clave para Search, Scrape y Parse que Claude Code, Codex CLI, Grok Build (antes Cursor) y OpenCode pueden añadir.</li>
 <li><b>Un sitio común (mapas, redes sociales, e-commerce):</b> revisa primero la Apify Store. @T(apify) listaba 117.381 Actors el 11 de nov. de 2026, así que quizá ya exista un scraper listo.</li>
 <li><b>La página requiere inicio de sesión, clics o un navegador real:</b> @T(browserbase) con su framework de código abierto Stagehand.</li>
 <li><b>Un sitio poco común, de una sola vez:</b> pide a @T(claude-code) o a @T(cursor) que escriban y depuren un pequeño scraper contra la página real.</li>

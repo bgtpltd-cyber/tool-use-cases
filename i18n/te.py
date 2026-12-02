@@ -46,7 +46,7 @@ UI = {
 }
 
 TOOLS = {
- "cursor": "AI-first కోడ్ ఎడిటర్ (VS Code fork), chat, inline edits, agent mode తో.",
+ "cursor": "AI-first కోడ్ ఎడిటర్ (గతంలో Cursor; VS Code fork), chat, inline edits, agent mode తో.",
  "claude": "Anthropic AI అసిస్టెంట్, పెద్ద డాక్యుమెంట్లు, రాయడం, కోడ్‌లో చాలా బలంగా ఉంటుంది.",
  "claude-code": "Anthropic నుంచి terminalలో నడిచే agentic coding టూల్.",
  "chatgpt": "OpenAI ఆల్-పర్పస్ AI అసిస్టెంట్, chat, images, voice, search తో.",
@@ -57,7 +57,7 @@ TOOLS = {
  "replit": "బ్రౌజర్‌లో IDE, దీని agent ఒక prompt నుంచి యాప్ తయారుచేసి deploy కూడా చేస్తుంది.",
  "bolt": "StackBlitz నుంచి బ్రౌజర్‌లోనే నడిచే prompt-to-app builder.",
  "windsurf": "Cognition AI కోడ్ ఎడిటర్ (గతంలో Windsurf): పూర్తి IDE, దానితో పాటు local, cloud coding agents రన్ చేసే command center.",
- "opencode": "Terminal, desktop లేదా IDE కోసం open-source (MIT) coding agent; local models సహా 75+ model providers తో పనిచేస్తుంది.",
+ "opencode": "Terminal, desktop లేదా IDE కోసం open-source (MIT) coding agent; local models సహా 200+ model providers తో పనిచేస్తుంది.",
  "devin": "Cognition నుంచి autonomous software engineering agent.",
  "gemini": "Google AI అసిస్టెంట్, చాలా పెద్ద context windows, Google integration తో.",
  "perplexity": "వెబ్‌లో సెర్చ్ చేసి sources కూడా చూపించే AI answer engine.",
@@ -128,7 +128,7 @@ TOOLS = {
  "looka": "One-time feeకి logoతో పాటు brand kit కూడా తయారు చేసే AI logo maker.",
  "intercom-fin": "Intercom AI support agent, మీ help content నుంచి కస్టమర్ల ప్రశ్నలు పరిష్కరిస్తుంది.",
  "zendesk": "Zendesk help deskలో బిల్ట్-ఇన్‌గా ఉండే AI agents, agent-assist ఫీచర్లు.",
- "helpscout": "సింపుల్ shared inbox, help desk, AI drafts, summaries, AI Answers తో.",
+ "helpscout": "సింపుల్ shared inbox, help desk, AI drafts, summaries తో, ఇంకా customers కి జవాబిచ్చే Envoy అనే add-on AI agent తో.",
  "firecrawl": "వెబ్‌సైట్లను crawl చేసి LLMs కోసం క్లీన్ markdown లేదా structured డేటా ఇచ్చే API.",
  "browserbase": "AI agents కోసం hosted headless browsers, దానితో పాటు open-source Stagehand framework.",
  "apify": "వేలకొద్దీ రెడీమేడ్ scrapers ('Actors'), scheduling ఉన్న scraping ప్లాట్‌ఫామ్.",
@@ -146,7 +146,7 @@ UC = {  # slug: (title, blurb, [verdicts in the same order as the English picks]
   "త్వరగా polished React/Next.js UI కావాలి, Vercelలో deploy చేయాలనుకుంటే ఇదే బెస్ట్.",
   "Hosting తో సహా అంతా బ్రౌజర్‌లోనే — త్వరగా తయారయ్యే, షేర్ చేయగలిగే prototypes కి బాగుంటుంది.",
   "Lovable లాంటిదే; ఒకే ట్యాబ్‌లో full-stack demo రెడీ చేయడానికి సూపర్.",
-  "Cursorకి ప్రత్యామ్నాయం, ఒకేసారి చాలా agents రన్ చేయడానికి తయారైంది; Cursor నచ్చకపోతే ఒకసారి ట్రై చేయండి."]),
+  "Grok Buildకి ప్రత్యామ్నాయం, ఒకేసారి చాలా agents రన్ చేయడానికి తయారైంది; Grok Build నచ్చకపోతే ఒకసారి ట్రై చేయండి."]),
  "best-ai-coding-agents": ("బెస్ట్ AI coding agents", "టాస్క్ తీసుకుని, చాలా ఫైల్స్ ఎడిట్ చేసి, commands రన్ చేసి, diff తో తిరిగొచ్చే agents.", [
   "Terminal నుంచి multi-file మార్పుల్లో అదిరిపోతుంది; పెద్ద agentic పనులకు చాలామందికి ఫేవరెట్.",
   "పూర్తి ఎడిటర్ లోపలే agent mode, కాబట్టి ప్రతి మార్పును కళ్లతో చూసి రివ్యూ చేయొచ్చు.",
@@ -338,7 +338,7 @@ NEW = {
  "kling": "AI వీడియో generation లో బలమైన పోటీదారు.",
  "deepseek": "Pricing ని కుదిపేసిన open-weight reasoning models.",
  "mcp": "ఇప్పుడు చాలా agent టూల్స్ tools access కోసం సపోర్ట్ చేసే open protocol.",
- "windsurf": "Cursor కి నేరుగా పోటీ ఇచ్చే agentic ఎడిటర్.",
+ "windsurf": "Grok Build (గతంలో Cursor) కి నేరుగా పోటీ ఇచ్చే agentic ఎడిటర్.",
 }
 
 # Dated releases on /new/ (same keys/order as RELEASES in build.py). Product names stay in English.

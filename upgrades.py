@@ -4,20 +4,20 @@
 # HARD RULE: no hands-on test results, benchmarks, quotes or numbers we did not verify. No affiliate links.
 # Localized pages (pt-BR, es, Indian languages, ja) do not use this file; they keep their translated content.
 
-CHECKED = "2026-11-06"  # date every row, FAQ fact and news item below was verified
+CHECKED = "2026-12-01"  # date every row and FAQ fact below was last verified (full re-check Dec 1, 2026); news items carry their own dates and sources
 
 # rows: (tool name, official pricing/source URL we checked, role or "", best for, free tier, entry price, when not to use it)
 # news: (iso date, tool, plain-text fact, source name, source URL)
 UPGRADES = {}
 
 UPGRADES["best-ai-for-vibe-coding"] = {
- "quick": "Cursor is our top pick if you can work in a code editor or expect the project to grow. "
+ "quick": "Grok Build (formerly Cursor) is our top pick if you can work in a code editor or expect the project to grow. "
           "If you have never coded, start with Lovable or Bolt.new: both build a web app from a plain-English description in the browser, and both have free plans.",
  "rows": [
-  ("Cursor", "https://cursor.com/pricing", "Top pick",
+  ("Grok Build (formerly Cursor)", "https://grok.com/pricing", "Top pick",
    "Building and growing a real codebase in an AI code editor",
    "Yes: limited agent and chat requests",
-   "Plus $8/mo (Grok models only). Premium $30/mo adds cloud agents; third-party models such as Claude and GPT are billed separately at API list price.",
+   "Plus $8/mo (Grok Build's own models only). Premium $30/mo adds cloud agents; third-party models such as Claude and GPT are billed separately at API list price.",
    "You have never used a code editor and want a hosted app without touching files."),
   ("Lovable", "https://docs.lovable.dev/introduction/subscription-plans", "Runner-up",
    "A full web app with login and a database from a description, without coding",
@@ -44,17 +44,20 @@ UPGRADES["best-ai-for-vibe-coding"] = {
   ("What is vibe coding?",
    "Building software mostly by describing what you want in plain language and letting an AI tool write, run and fix the code, while you test the result and ask for changes."),
   ("What is the best AI tool for vibe coding?",
-   "Cursor, if you can work in a code editor or expect the project to grow. If you have never coded, start with Lovable or Bolt.new, which build a web app from a description in the browser."),
+   "Grok Build (formerly Cursor), if you can work in a code editor or expect the project to grow. If you have never coded, start with Lovable or Bolt.new, which build a web app from a description in the browser."),
   ("Can I vibe code for free?",
-   "Yes, to try an idea. As of Nov 4, 2026, Cursor, Lovable, Bolt.new and v0 all have free plans with limits: Bolt.new's includes 1M tokens a month, Lovable's gives 5 build credits a day (up to 30 a month), and v0's allows 7 messages a day. Replit's pricing page lists no free plan."),
+   "Yes, to try an idea. As of Dec 1, 2026, Grok Build (formerly Cursor), Lovable, Bolt.new and v0 all have free plans with limits: Bolt.new's includes 1M tokens a month, Lovable's gives 5 build credits a day (up to 30 a month), and v0's allows 7 messages a day. Replit's pricing page lists no free plan."),
   ("Lovable or Bolt.new: which should I use?",
    "Both build full web apps from a description, and both have free plans. Lovable Pro starts at $25/mo for 100 credits; Bolt.new Pro is $25/mo billed monthly with 10M tokens and your own domain. We have not run a head-to-head test, so try the same idea on both free plans and keep the one whose result you would rather keep editing."),
-  ("When should I move from an app builder to Cursor?",
-   "When you want to own and edit the code directly, work in an existing repository, or the project has outgrown what you can manage by chat. Cursor has a free plan; Plus ($8/mo) runs Grok models only, and Premium ($30/mo) adds cloud agents and third-party models billed at API list price."),
+  ("When should I move from an app builder to Grok Build (formerly Cursor)?",
+   "When you want to own and edit the code directly, work in an existing repository, or the project has outgrown what you can manage by chat. Grok Build has a free plan; Plus ($8/mo) runs only its own models (Grok and Composer), and Premium ($30/mo) adds cloud agents and third-party models billed at API list price."),
   ("Are these picks paid placements?",
    "No. Picks are editorial and not paid, and there are no affiliate links."),
  ],
  "news": [
+  ("2026-11-30", "Grok Build (formerly Cursor)",
+   "Cursor is now called Grok Build. The IDE, agent sessions and third-party models work as before, and cursor.com/pricing now redirects to grok.com/pricing with the same plans. Starting Dec 7, 2026, tag @Build instead of @Cursor in Slack, GitHub, Linear, Jira and other apps.",
+   "Grok news", "https://grok.com/news/cursor-is-now-grok-build"),
   ("2026-10-30", "Bolt.new",
    "Database tables created after Oct 30 are private by default, so your app needs explicit permissions to read or write them. Existing databases are not affected.",
    "Bolt release notes", "https://support.bolt.new/release-notes"),
@@ -69,17 +72,17 @@ UPGRADES["best-ai-for-vibe-coding"] = {
 
 UPGRADES["best-ai-coding-agents"] = {
  "quick": "Claude Code is our top pick for multi-file changes from the terminal; it needs a paid Claude plan (Pro is $20/mo). "
-          "If you would rather review each change in an editor, use Cursor. If you want to pay nothing, OpenCode is free and open source.",
+          "If you would rather review each change in an editor, use Grok Build (formerly Cursor). If you want to pay nothing, OpenCode is free and open source.",
  "rows": [
   ("Claude Code", "https://claude.com/pricing", "Top pick",
    "Multi-file changes driven from the terminal",
    "No: not included in Claude's free plan",
    "Claude Pro $20/mo ($17/mo billed yearly); Max from $100/mo",
    "You need to stay at $0, or you would rather review each edit inside an editor."),
-  ("Cursor", "https://cursor.com/pricing", "Runner-up",
+  ("Grok Build (formerly Cursor)", "https://grok.com/pricing", "Runner-up",
    "Agent work inside an editor, reviewing each change as it lands",
    "Yes: limited agent and chat requests",
-   "Plus $8/mo (Grok models only). Premium $30/mo adds cloud agents; third-party models such as Claude and GPT are billed separately at API list price.",
+   "Plus $8/mo (Grok Build's own models only). Premium $30/mo adds cloud agents; third-party models such as Claude and GPT are billed separately at API list price.",
    "You want Claude or GPT models without usage charges on top of a plan."),
   ("OpenCode", "https://opencode.ai", "Free option",
    "A free, open-source agent for the terminal, desktop or IDE, with the model of your choice",
@@ -101,19 +104,22 @@ UPGRADES["best-ai-coding-agents"] = {
   ("What is an AI coding agent?",
    "A tool that takes a task, plans the steps, edits several files, runs commands such as tests, and comes back with a diff or pull request for you to review, instead of only suggesting code as you type."),
   ("What is the best AI coding agent?",
-   "Claude Code is our top pick for multi-file changes from the terminal. If you prefer to review each change in an editor, use Cursor. If you want to pay nothing, use OpenCode."),
+   "Claude Code is our top pick for multi-file changes from the terminal. If you prefer to review each change in an editor, use Grok Build (formerly Cursor). If you want to pay nothing, use OpenCode."),
   ("Is Claude Code free?",
-   "No. As of Nov 6, 2026, Claude Code is not included in Claude's free plan. It comes with Claude Pro ($20/mo, or $17/mo billed yearly) and with Max (from $100/mo)."),
+   "No. As of Dec 1, 2026, Claude Code is not included in Claude's free plan. It comes with Claude Pro ($20/mo, or $17/mo billed yearly) and with Max (from $100/mo)."),
   ("Is there a free AI coding agent?",
-   "Yes. OpenCode is free and open source (MIT) and includes free models. GitHub Copilot's free plan includes agent mode and the CLI with limited use, Cursor's free plan includes limited agent requests, and ChatGPT Free includes Codex in the desktop app, subject to rollout."),
-  ("Claude Code, Cursor or Codex: which should I use?",
-   "Pick by where you want to work. Claude Code runs in the terminal and is our pick for multi-file changes. Cursor is an editor where you review each change. Codex is built for handing off several tasks in parallel and reviewing the results. These are editorial judgments checked against each tool's docs and pricing, not benchmark results."),
+   "Yes. OpenCode is free and open source (MIT) and includes free models. GitHub Copilot's free plan includes agent mode and the CLI with limited use, the free plan of Grok Build (formerly Cursor) includes limited agent requests, and ChatGPT Free includes Codex in the desktop app, subject to rollout."),
+  ("Claude Code, Grok Build (formerly Cursor) or Codex: which should I use?",
+   "Pick by where you want to work. Claude Code runs in the terminal and is our pick for multi-file changes. Grok Build (formerly Cursor) is an editor where you review each change. Codex is built for handing off several tasks in parallel and reviewing the results. These are editorial judgments checked against each tool's docs and pricing, not benchmark results."),
   ("Which GitHub Copilot models are retired on Dec 14, 2026?",
    "GitHub announced on Nov 13, 2026 that Claude Fable 5, Claude Haiku 4.5, Gemini 3.8 Flash, Gemini 4 Argon, Grok 4.6 and Kimi K3 will be deprecated across Copilot Chat, inline edits, agent mode and code completions on Dec 14, 2026. Switch to the suggested replacements, such as Claude Fable 5.2, Claude Haiku 5.5, Gemini 4 Hydrogen, Gemini 4 Carbon or Grok 4.7, before then. Claude Haiku 4.5 stays available to individual subscribers on annual plans."),
-  ("What changes for Claude Code users on Nov 30, 2026?",
-   "Fast mode for Claude Opus 4.8 is removed on Nov 30, 2026. After that, fast-mode requests on Opus 4.8 return an error instead of falling back to standard speed. Anthropic says to move to Claude Opus 5.5 to keep using fast mode."),
+  ("What changed for Claude Code users on Nov 30, 2026?",
+   "Anthropic set Nov 30, 2026 as the removal date for fast mode on Claude Opus 4.8. After removal, fast-mode requests on Opus 4.8 return an error instead of falling back to standard speed. Anthropic says to move to Claude Opus 5.5 to keep using fast mode."),
  ],
  "news": [
+  ("2026-11-30", "Grok Build (formerly Cursor)",
+   "Cursor is now called Grok Build. The IDE, agent sessions and third-party models work as before, and cursor.com/pricing now redirects to grok.com/pricing with the same plans. Starting Dec 7, 2026, tag @Build instead of @Cursor in Slack, GitHub, Linear, Jira and other apps.",
+   "Grok news", "https://grok.com/news/cursor-is-now-grok-build"),
   ("2026-11-16", "GitHub Copilot",
    "Claude Opus 4.8, Claude Opus 5 and GPT-5.6 Terra are now deprecated across most Copilot experiences, including Chat, inline edits, agent mode and code completions. Suggested alternatives are Claude Opus 5.5, and GPT-6.1 Sol or GPT-6 Luna. Claude Opus 4.8 stays available to individual subscribers on annual plans.",
    "GitHub changelog", "https://github.blog/changelog/2026-11-16-github-copilot-models-deprecated-on-november-16-2026"),
@@ -152,19 +158,18 @@ UPGRADES["best-ai-coding-agents"] = {
 }
 
 UPGRADES["best-ai-for-game-prototyping"] = {
- "checked": "2026-11-11",  # per-page override: this page was re-verified Nov 11, 2026
  "quick": "Rosebud is our top pick for getting a playable browser game from a prompt, and its free plan starts you with 10,000 credits. "
-          "Use Cursor if you are working in a real engine such as Godot, Unity or Phaser, or GDevelop if you want a free, open-source no-code engine.",
+          "Use Grok Build (formerly Cursor) if you are working in a real engine such as Godot, Unity or Phaser, or GDevelop if you want a free, open-source no-code engine.",
  "rows": [
   ("Rosebud", "https://rosebud.ai/pricing", "Top pick",
    "A playable browser game from a text prompt",
    "Yes: starts with 10,000 credits, no card needed; credits refill weekly in eligible regions",
    "Indie Dev $15/mo. Commercial rights start on 10x Dev ($30/mo); code download and Windows export start on Pro ($50/mo).",
    "You plan to sell the game but won't pay $30/mo or more: commercial rights start on 10x Dev."),
-  ("Cursor", "https://cursor.com/pricing", "Runner-up",
+  ("Grok Build (formerly Cursor)", "https://grok.com/pricing", "Runner-up",
    "Writing and fixing scripts for a real engine (Godot, Unity, Phaser)",
    "Yes: limited agent and chat requests",
-   "Plus $8/mo (Grok models only). Premium $30/mo adds cloud agents; third-party models such as Claude and GPT are billed separately at API list price.",
+   "Plus $8/mo (Grok Build's own models only). Premium $30/mo adds cloud agents; third-party models such as Claude and GPT are billed separately at API list price.",
    "You don't want to read or write code at all."),
   ("GDevelop", "https://gdevelop.io/pricing", "Free option",
    "A free, open-source no-code game engine with AI help",
@@ -184,15 +189,15 @@ UPGRADES["best-ai-for-game-prototyping"] = {
  ],
  "faq": [
   ("What is the best AI for game prototyping?",
-   "Rosebud, if you want a playable browser game from a prompt. If you are working in a real engine such as Godot, Unity or Phaser, use Cursor to write the scripts while you play-test. For art and sound, add Scenario, Meshy, Suno or ElevenLabs as needed."),
+   "Rosebud, if you want a playable browser game from a prompt. If you are working in a real engine such as Godot, Unity or Phaser, use Grok Build (formerly Cursor) to write the scripts while you play-test. For art and sound, add Scenario, Meshy, Suno or ElevenLabs as needed."),
   ("Can I make a game prototype with AI for free?",
-   "Yes. As of Nov 11, 2026, Rosebud's free plan starts you with 10,000 credits and no card, GDevelop's open-source engine is free with 40 AI credits a month, and Cursor, Meshy and Scenario all have free plans with limits."),
+   "Yes. As of Dec 1, 2026, Rosebud's free plan starts you with 10,000 credits and no card, GDevelop's open-source engine is free with 40 AI credits a month, and Grok Build (formerly Cursor), Meshy and Scenario all have free plans with limits."),
   ("Can I sell a game I make with these free plans?",
    "Check each license first. Rosebud includes commercial rights from the 10x Dev plan ($30/mo). Scenario's free-plan outputs are for personal and evaluation use only. Meshy's free-plan models are CC BY 4.0, which allows commercial use with attribution. GDevelop's engine is open source (MIT), and its pricing page says an account used for a company with more than $50,000 a year in revenue must be on the Pro plan."),
   ("Rosebud or GDevelop: which should I start with?",
    "Rosebud builds a browser game from a text prompt and is the fastest way to see an idea running. GDevelop is a free, open-source no-code engine with AI help, better if you want to keep building the game yourself. Both have free plans, so you can try the same idea in each."),
   ("Do I need to know how to code?",
-   "No for Rosebud or GDevelop. Yes, at least a little, for Cursor, which writes code for engines such as Godot, Unity or Phaser that you then run and test yourself."),
+   "No for Rosebud or GDevelop. Yes, at least a little, for Grok Build (formerly Cursor), which writes code for engines such as Godot, Unity or Phaser that you then run and test yourself."),
   ("Are these picks paid placements?",
    "No. Picks are editorial and not paid, and there are no affiliate links."),
  ],

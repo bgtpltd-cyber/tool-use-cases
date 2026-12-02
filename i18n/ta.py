@@ -46,7 +46,7 @@ UI = {
 }
 
 TOOLS = {
- "cursor": "AI-first code editor (VS Code fork), chat, inline edits, agent mode உடன்.",
+ "cursor": "AI-first code editor (முன்பு Cursor; VS Code fork), chat, inline edits, agent mode உடன்.",
  "claude": "Anthropic-இன் AI assistant, நீளமான documents, எழுதுவது, code ஆகியவற்றில் வலுவானது.",
  "claude-code": "Anthropic-இன் terminal-இல் இயங்கும் agentic coding tool.",
  "chatgpt": "OpenAI-இன் எல்லா வேலைக்குமான AI assistant, chat, images, voice, search உடன்.",
@@ -57,7 +57,7 @@ TOOLS = {
  "replit": "Browser-இல் IDE, அதன் agent ஒரு prompt-இலிருந்து app உருவாக்கி deploy-உம் செய்யும்.",
  "bolt": "StackBlitz-இன் browser-இலேயே இயங்கும் prompt-to-app builder.",
  "windsurf": "Cognition-இன் AI code editor (முன்பு Windsurf): முழு IDE, கூடவே local, cloud coding agents-ஐ இயக்க ஒரு command center.",
- "opencode": "Terminal, desktop அல்லது IDE-க்கான open-source (MIT) coding agent; local models உட்பட 75+ model providers-உடன் வேலை செய்யும்.",
+ "opencode": "Terminal, desktop அல்லது IDE-க்கான open-source (MIT) coding agent; local models உட்பட 200+ model providers-உடன் வேலை செய்யும்.",
  "devin": "Cognition-இன் autonomous software engineering agent.",
  "gemini": "Google-இன் AI assistant, மிகப் பெரிய context windows, Google integration உடன்.",
  "perplexity": "Web-இல் தேடி sources-ஐயும் காட்டும் AI answer engine.",
@@ -128,7 +128,7 @@ TOOLS = {
  "looka": "One-time fee-க்கு logo-வுடன் brand kit-ஐயும் உருவாக்கும் AI logo maker.",
  "intercom-fin": "Intercom-இன் AI support agent, உங்கள் help content-இலிருந்து வாடிக்கையாளர் கேள்விகளுக்குத் தீர்வு தரும்.",
  "zendesk": "Zendesk help desk-இல் built-in AI agents, agent-assist features.",
- "helpscout": "எளிய shared inbox, help desk, AI drafts, summaries, AI Answers உடன்.",
+ "helpscout": "எளிய shared inbox, help desk, AI drafts, summaries உடன், customers-க்கு பதில் தரும் Envoy என்ற add-on AI agent-உம் உண்டு.",
  "firecrawl": "Websites-ஐ crawl செய்து LLMs-க்கு clean markdown அல்லது structured data தரும் API.",
  "browserbase": "AI agents-க்கான hosted headless browsers, கூடவே open-source Stagehand framework.",
  "apify": "ஆயிரக்கணக்கான ready-made scrapers ('Actors'), scheduling உள்ள scraping platform.",
@@ -146,7 +146,7 @@ UC = {  # slug: (title, blurb, [verdicts in the same order as the English picks]
   "சீக்கிரமாக polished React/Next.js UI வேண்டும், Vercel-இல் deploy செய்யத் திட்டம் இருந்தால் இதுவே சிறந்தது.",
   "Hosting உட்பட எல்லாமே browser-இல் — சீக்கிரம் உருவாக்கி share செய்யக்கூடிய prototypes-க்கு நல்லது.",
   "Lovable மாதிரியே; ஒரே tab-இல் full-stack demo ஒன்றை உருவாக்க அருமை.",
-  "Cursor-க்கு மாற்று, ஒரே நேரத்தில் பல agents-ஐ இயக்குவதற்காக உருவானது; Cursor பிடிக்கவில்லை என்றால் try செய்யுங்கள்."]),
+  "Grok Build-க்கு மாற்று, ஒரே நேரத்தில் பல agents-ஐ இயக்குவதற்காக உருவானது; Grok Build பிடிக்கவில்லை என்றால் try செய்யுங்கள்."]),
  "best-ai-coding-agents": ("சிறந்த AI coding agents", "Task-ஐ எடுத்து, பல files-ஐ edit செய்து, commands run செய்து, ஒரு diff-உடன் திரும்பும் agents.", [
   "Terminal-இலிருந்து multi-file மாற்றங்களில் அசத்தல்; பெரிய agentic வேலைகளுக்குப் பலரின் favourite.",
   "முழு editor-க்குள்ளேயே agent mode, அதனால் ஒவ்வொரு மாற்றத்தையும் கண்ணால் பார்த்து review செய்யலாம்.",
@@ -338,7 +338,7 @@ NEW = {
  "kling": "AI video generation-இல் வலுவான போட்டியாளர்.",
  "deepseek": "Pricing-ஐயே அசைத்துப் பார்த்த open-weight reasoning models.",
  "mcp": "இப்போது பெரும்பாலான agent tools, tools access-க்கு support செய்யும் open protocol.",
- "windsurf": "Cursor-உடன் நேரடியாகப் போட்டியிடும் agentic editor.",
+ "windsurf": "Grok Build (முன்பு Cursor)-உடன் நேரடியாகப் போட்டியிடும் agentic editor.",
 }
 
 # Dated releases on /new/ (same keys/order as RELEASES in build.py). Product names stay in English.
