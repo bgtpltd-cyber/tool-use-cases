@@ -1,0 +1,45 @@
+{
+ "date": "2026-12-02",
+ "items": [
+  {
+   "type": "Breaking change",
+   "tool": "OpenAI Agents SDK",
+   "what": "v0.26.2 (Dec 1, 2026): security fix so a tool call you rejected can no longer run after you change that tool's approval default. Saved runs now use checkpoint schema 1.26, which v0.26.1 rejects.",
+   "source_name": "openai/openai-agents-python release v0.26.2",
+   "source_url": "https://github.com/openai/openai-agents-python/releases/tag/v0.26.2",
+   "checked": "10:22 AM",
+   "test": "Upgrade if your agents pause for tool approvals. Upgrade every worker that resumes saved runs before the first v0.26.2 save, and keep a v0.26.2 worker available if you roll back, because v0.26.1 cannot resume those runs.",
+   "use_case": "best-ai-for-agent-frameworks"
+  },
+  {
+   "type": "Breaking change",
+   "tool": "Gemini CLI",
+   "what": "v0.72.0 (Dec 1, 2026): the A2A server now requires a bearer token from GEMINI_IPC_SECRET or CODER_AGENT_AUTH_TOKEN. Requests without it get 401, every request gets 500 if neither is set, and non-loopback Host headers get 403.",
+   "source_name": "google-gemini/gemini-cli release v0.72.0 and PR #30420",
+   "source_url": "https://github.com/google-gemini/gemini-cli/pull/30420",
+   "checked": "10:22 AM",
+   "test": "If you run the Gemini CLI A2A server, set one of the two variables before upgrading and send the token in the Authorization header on every request, including the agent card request. The server now only accepts loopback Host headers (localhost, 127.0.0.1 or [::1]).",
+   "use_case": "best-ai-coding-agents"
+  },
+  {
+   "type": "Breaking change",
+   "tool": "OpenAI Codex",
+   "what": "Codex CLI 0.173.0 (Dec 1, 2026): MCP connections are now shared by default. Supported synchronous command and MCP tool hooks can set onFailure to block, so a failed PreToolUse check stops the tool from running.",
+   "source_name": "openai/codex release rust-v0.173.0",
+   "source_url": "https://github.com/openai/codex/releases/tag/rust-v0.173.0",
+   "checked": "10:22 AM",
+   "test": "Check that MCP servers which keep per-session state still behave when one connection is shared. If a PreToolUse hook is a safety check, set onFailure to block so a crashed hook does not let the tool run.",
+   "use_case": "best-ai-coding-agents"
+  },
+  {
+   "type": "Breaking change",
+   "tool": "Claude Code",
+   "what": "v2.1.334 (Dec 1, 2026): on models that don't accept turning thinking off, requests are resent without that setting, so the model may think. Self-hosted runner and orchestrator calls now end after 60 seconds by default.",
+   "source_name": "anthropics/claude-code release v2.1.334",
+   "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
+   "checked": "10:22 AM",
+   "test": "If you turn thinking off to save tokens or time, watch usage after upgrading. On self-hosted runners, check that long calls still finish within the new 60-second default.",
+   "use_case": "best-ai-coding-agents"
+  }
+ ]
+}

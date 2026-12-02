@@ -307,6 +307,7 @@ UC = [
 NEW_UPDATED = "2026-12-01"  # shown as "Last updated" on /new/ (all locales)
 REVIEWED = "2026-12-01"  # date every pick on every use-case page was last re-verified (full scan, Dec 1, 2026; previous full scan Oct 22, 2026); bump only after a full re-check
 SITE_UPDATED = "2026-12-01"  # sitemap <lastmod> for pages without their own date; bump when you redeploy changed content
+PAGE_UPDATED = {u: "2026-12-02" for u in ["new/index.html", "use-cases/best-ai-for-landing-pages/index.html", "pt/use-cases/best-ai-for-landing-pages/index.html", "es/use-cases/best-ai-for-landing-pages/index.html"]}  # per-page sitemap <lastmod> newer than SITE_UPDATED (exact site paths)
 SHOW_SPONSOR_SLOT = False  # no sponsor box above the picks until a real sponsor is booked (the /sponsor/ page still shows the example)
 # Dated launches / major releases for /new/, newest first. Every entry was checked against the linked source on NEW_UPDATED.
 # (key, name, product/official url, iso date, source url, use-case slug, one-line description). Not catalog tools: T and UC stay frozen.
@@ -970,7 +971,7 @@ def sm_entry(u):  # u: site path; alternates for localized pages (Google's xhtml
     for L in LOCALES:
         if u.startswith(L.PREFIX): key = u[len(L.PREFIX):]
     alts = alternates(key)
-    lm = next((iso for n,islug,iso,*_ in ISSUES if u == f"newsletter/{islug}/index.html"), {"agent-backbone/index.html": ab.ISSUE3_ISO, "agent-backbone/issue-2/index.html": ab.ISSUE2_ISO, "agent-backbone/issue-3/index.html": ab.ISSUE3_ISO}.get(u, SITE_UPDATED))
+    lm = next((iso for n,islug,iso,*_ in ISSUES if u == f"newsletter/{islug}/index.html"), {"agent-backbone/index.html": ab.ISSUE3_ISO, "agent-backbone/issue-2/index.html": ab.ISSUE2_ISO, "agent-backbone/issue-3/index.html": ab.ISSUE3_ISO}.get(u, PAGE_UPDATED.get(u, SITE_UPDATED)))
     return f"  <url><loc>{canon(u)}</loc><lastmod>{lm}</lastmod>" + "".join(f'<xhtml:link rel="alternate" hreflang="{h}" href="{a}"/>' for h,a in alts) + "</url>\n"
 open(f"{OUT}/sitemap.xml","w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'+"".join(sm_entry(u) for u in urls+loc_urls)+"</urlset>\n")
 for L in [L for L in LOCALES if indexable(L)]:
