@@ -1,0 +1,45 @@
+{
+ "date": "2026-12-03",
+ "items": [
+  {
+   "type": "Breaking change",
+   "tool": "GitHub Copilot CLI",
+   "what": "v1.0.119 (Dec 2, 2026): Assisted Permissions no longer auto-approves actions matching an enterprise permissions.ask rule, but can now skip confirming local commits of Copilot's own edits. Plugin hooks run again in untrusted folders; repo hooks stay gated.",
+   "source_name": "github/copilot-cli release v1.0.119",
+   "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.119",
+   "checked": "10:24 AM",
+   "test": "If you use Assisted Permissions, expect approval prompts again for actions your enterprise marks as ask, and decide whether Copilot may commit its own edits without asking. Review the hooks in your installed plugins, because they now run even in folders you have not trusted.",
+   "use_case": "best-ai-coding-agents"
+  },
+  {
+   "type": "Breaking change",
+   "tool": "Claude Code",
+   "what": "v2.1.335 (Dec 2, 2026): cloud sessions now load plugins and mods from a repo's .claude/skills; there, a hook that reaches outside its plugin folder with ../ fails and can block shell commands. New: claude mcp add --web (paid plans).",
+   "source_name": "anthropics/claude-code release v2.1.335",
+   "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
+   "checked": "10:24 AM",
+   "test": "If your repository ships plugins or hooks in .claude/skills, try a cloud session after upgrading and rewrite any hook that uses ../ paths outside its plugin folder. claude mcp add --web adds a remote MCP server as a claude.ai connector.",
+   "use_case": "best-ai-coding-agents"
+  },
+  {
+   "type": "Breaking change",
+   "tool": "OpenCode",
+   "what": "v2.4.4 (Dec 2, 2026): skills from MCP servers no longer ask for approval by default, reversing v2.4.3's per-version prompt. The shell result field outputPath is renamed fullOutputPath, and the recommended_api flag is removed (now on by default).",
+   "source_name": "anomalyco/opencode release v2.4.4 and PR #67384",
+   "source_url": "https://github.com/anomalyco/opencode/releases/tag/v2.4.4",
+   "checked": "10:24 AM",
+   "test": "To keep a prompt before MCP skills load, add a skill permission rule matching *@sha256:* set to ask. Update plugins or scripts that read outputPath from shell results to fullOutputPath, and drop recommended_api from your config.",
+   "use_case": "best-ai-coding-agents"
+  },
+  {
+   "type": "Breaking change",
+   "tool": "VS Code",
+   "what": "1.149 (Dec 2, 2026): unsandboxed agent sessions in Dev Containers now get your Git config, Git credentials and SSH/GPG agents, so agents can push and sign commits as you. Sandboxed sessions get only your Git name and email.",
+   "source_name": "Visual Studio Code 1.149 release notes (Agents in Dev Containers)",
+   "source_url": "https://code.visualstudio.com/updates/v1_149",
+   "checked": "10:24 AM",
+   "test": "If agents run in Dev Containers without terminal sandboxing, decide whether they should push and sign with your credentials. If not, set chat.agentHost.devContainer.credentialForwarding.enabled (experimental, on by default) to false or turn on terminal sandboxing.",
+   "use_case": "best-ai-coding-agents"
+  }
+ ]
+}

@@ -279,7 +279,7 @@ UC = [
   ("midjourney","Great for exploring brand mood and visual direction rather than final logo files."),
   ("dalle","Handy for iterating on a concept by conversation. Check that it's distinctive before trademarking anything.")]),
  ("best-ai-for-customer-support","Best AI for customer support","Answer customers faster with AI agents and AI-drafted replies.",[
-  ("intercom-fin","Top pick for resolving tickets automatically; works even without the Intercom help desk. Priced per resolution, so costs grow with volume."),
+  ("intercom-fin","Top pick for resolving tickets automatically; works even without the Intercom help desk. Priced per outcome, so costs grow with volume."),
   ("zendesk","Natural choice if you already run on Zendesk; heavier setup and pricing for small teams."),
   ("helpscout","Best for small teams that want a simple inbox with AI drafts and answers, not a big platform."),
   ("claude","No platform needed: paste a ticket plus your docs and get a careful, friendly reply draft."),
@@ -307,7 +307,8 @@ UC = [
 NEW_UPDATED = "2026-12-01"  # shown as "Last updated" on /new/ (all locales)
 REVIEWED = "2026-12-01"  # date every pick on every use-case page was last re-verified (full scan, Dec 1, 2026; previous full scan Oct 22, 2026); bump only after a full re-check
 SITE_UPDATED = "2026-12-01"  # sitemap <lastmod> for pages without their own date; bump when you redeploy changed content
-PAGE_UPDATED = {u: "2026-12-02" for u in ["new/index.html", "use-cases/best-ai-for-landing-pages/index.html", "pt/use-cases/best-ai-for-landing-pages/index.html", "es/use-cases/best-ai-for-landing-pages/index.html"]}  # per-page sitemap <lastmod> newer than SITE_UPDATED (exact site paths)
+PAGE_UPDATED = {u: "2026-12-02" for u in ["use-cases/best-ai-for-landing-pages/index.html", "pt/use-cases/best-ai-for-landing-pages/index.html", "es/use-cases/best-ai-for-landing-pages/index.html"]}
+PAGE_UPDATED.update({u: "2026-12-03" for u in ["new/index.html", "use-cases/best-ai-for-customer-support/index.html", "pt/use-cases/best-ai-for-customer-support/index.html", "es/use-cases/best-ai-for-customer-support/index.html"]})  # per-page sitemap <lastmod> newer than SITE_UPDATED (exact site paths)
 SHOW_SPONSOR_SLOT = False  # no sponsor box above the picks until a real sponsor is booked (the /sponsor/ page still shows the example)
 # Dated launches / major releases for /new/, newest first. Every entry was checked against the linked source on NEW_UPDATED.
 # (key, name, product/official url, iso date, source url, use-case slug, one-line description). Not catalog tools: T and UC stay frozen.

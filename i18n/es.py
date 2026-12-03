@@ -303,7 +303,7 @@ UC = {  # slug: (title, blurb, [verdicts in the same order as the English picks]
   "Excelente para explorar el ambiente y la dirección visual de la marca, no para los archivos finales del logo.",
   "Práctico para iterar un concepto conversando. Comprueba que el concepto sea realmente distintivo antes de registrar cualquier marca."]),
  "best-ai-for-customer-support": ("Mejor IA para atención al cliente", "Responde a tus clientes más rápido con agentes de IA y respuestas redactadas por IA.", [
-  "Opción n.º 1 para resolver tickets automáticamente; funciona incluso sin el help desk de Intercom. Cobra por resolución, así que lo que pagas crece con el volumen.",
+  "Opción n.º 1 para resolver tickets automáticamente; funciona incluso sin el help desk de Intercom. Cobra por resultado (outcome), así que lo que pagas crece con el volumen.",
   "La opción natural si ya trabajas con Zendesk; configuración y precios más pesados para equipos pequeños.",
   "Lo mejor para equipos pequeños que quieren una bandeja de entrada sencilla con borradores y respuestas de IA, no una gran plataforma.",
   "Sin plataforma: pega un ticket junto con tu documentación y obtén un borrador de respuesta cuidadoso y amable.",

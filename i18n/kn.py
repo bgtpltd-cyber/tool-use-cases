@@ -303,7 +303,7 @@ UC = {  # slug: (title, blurb, [verdicts in the same order as the English picks]
   "Final logo files ಗಿಂತ brand mood ಮತ್ತು visual direction ಅನ್ನು explore ಮಾಡಲು ಸೂಪರ್.",
   "ಮಾತನಾಡುತ್ತಲೇ ಒಂದು concept ಮೇಲೆ ಕೆಲಸ ಮಾಡಲು ಅನುಕೂಲ. ಏನನ್ನಾದರೂ trademark ಮಾಡುವ ಮುನ್ನ ಅದು ನಿಜಕ್ಕೂ ವಿಭಿನ್ನವಾಗಿದೆಯೇ ಎಂದು ಪರಿಶೀಲಿಸಿ."]),
  "best-ai-for-customer-support": ("Customer support ಗೆ ಬೆಸ್ಟ್ AI", "AI agents ಮತ್ತು AI ಬರೆದ replies ಮೂಲಕ ಗ್ರಾಹಕರಿಗೆ ಬೇಗ ಉತ್ತರಿಸಿ.", [
-  "Tickets ಅನ್ನು ತಾನಾಗಿಯೇ ಪರಿಹರಿಸಲು ಟಾಪ್ ಪಿಕ್; Intercom help desk ಇಲ್ಲದೆಯೂ ಕೆಲಸ ಮಾಡುತ್ತದೆ. ಪ್ರತಿ resolution ಗೆ ಬೆಲೆ, ಹಾಗಾಗಿ volume ಜೊತೆ ಖರ್ಚೂ ಹೆಚ್ಚುತ್ತದೆ.",
+  "Tickets ಅನ್ನು ತಾನಾಗಿಯೇ ಪರಿಹರಿಸಲು ಟಾಪ್ ಪಿಕ್; Intercom help desk ಇಲ್ಲದೆಯೂ ಕೆಲಸ ಮಾಡುತ್ತದೆ. ಪ್ರತಿ outcome ಗೆ ಬೆಲೆ, ಹಾಗಾಗಿ volume ಜೊತೆ ಖರ್ಚೂ ಹೆಚ್ಚುತ್ತದೆ.",
   "ಈಗಾಗಲೇ Zendesk ನಲ್ಲಿದ್ದರೆ ಸಹಜ ಆಯ್ಕೆ; ಚಿಕ್ಕ ತಂಡಗಳಿಗೆ setup ಮತ್ತು pricing ಭಾರ.",
   "ದೊಡ್ಡ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ಅಲ್ಲ, AI drafts ಮತ್ತು answers ಇರುವ ಸರಳ inbox ಬೇಕೆನ್ನುವ ಚಿಕ್ಕ ತಂಡಗಳಿಗೆ ಬೆಸ್ಟ್.",
   "ಯಾವ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ಕೂಡ ಬೇಕಿಲ್ಲ: ticket ಮತ್ತು ನಿಮ್ಮ docs ಪೇಸ್ಟ್ ಮಾಡಿ, ಜಾಗರೂಕವಾಗಿ ಬರೆದ, ಸ್ನೇಹಪರ reply draft ಪಡೆಯಿರಿ.",
