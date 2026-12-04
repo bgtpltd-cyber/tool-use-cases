@@ -309,6 +309,7 @@ REVIEWED = "2026-12-01"  # date every pick on every use-case page was last re-ve
 SITE_UPDATED = "2026-12-01"  # sitemap <lastmod> for pages without their own date; bump when you redeploy changed content
 PAGE_UPDATED = {u: "2026-12-02" for u in ["use-cases/best-ai-for-landing-pages/index.html", "pt/use-cases/best-ai-for-landing-pages/index.html", "es/use-cases/best-ai-for-landing-pages/index.html"]}
 PAGE_UPDATED.update({u: "2026-12-03" for u in ["new/index.html", "use-cases/best-ai-for-customer-support/index.html", "pt/use-cases/best-ai-for-customer-support/index.html", "es/use-cases/best-ai-for-customer-support/index.html"]})  # per-page sitemap <lastmod> newer than SITE_UPDATED (exact site paths)
+PAGE_UPDATED.update({u: "2026-12-04" for u in ["new/index.html", "use-cases/best-ai-for-ui-design/index.html", "pt/use-cases/best-ai-for-ui-design/index.html", "es/use-cases/best-ai-for-ui-design/index.html"]})
 SHOW_SPONSOR_SLOT = False  # no sponsor box above the picks until a real sponsor is booked (the /sponsor/ page still shows the example)
 # Dated launches / major releases for /new/, newest first. Every entry was checked against the linked source on NEW_UPDATED.
 # (key, name, product/official url, iso date, source url, use-case slug, one-line description). Not catalog tools: T and UC stay frozen.

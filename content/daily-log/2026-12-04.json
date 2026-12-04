@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-04",
+ "items": [
+  {
+   "type": "Breaking change",
+   "tool": "GitHub Copilot CLI",
+   "what": "v1.0.121 (Dec 4, 2026): commands that create, change or delete Git branches or tags now follow normal shell approval rules instead of counting as read-only. Saved MCP tool approvals no longer cover MCP sampling; Autopilot declines it.",
+   "source_name": "github/copilot-cli release v1.0.121",
+   "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.121",
+   "checked": "10:25 AM",
+   "test": "Expect new approval prompts for git branch, git tag and similar commands, and add allow rules if your workflow needs them. If an MCP server relies on sampling, approve it once interactively, because Autopilot runs will now decline unapproved sampling.",
+   "use_case": "best-ai-coding-agents"
+  },
+  {
+   "type": "Breaking change",
+   "tool": "Claude Code",
+   "what": "v2.1.336 (Dec 3, 2026): auto mode now reviews more Bash and PowerShell commands, WebFetch gives up after 30 seconds with no data, and answering No at the --add-dir trust prompt starts the session without that folder instead of exiting.",
+   "source_name": "anthropics/claude-code release v2.1.336",
+   "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
+   "checked": "10:25 AM",
+   "test": "In auto mode, expect more shell commands to be checked before they run. If you fetch slow sites, set CLAUDE_CODE_WEBFETCH_SILENCE_MS to a longer limit (0 turns it off). At the --add-dir trust prompt, press Esc if you want to exit rather than continue without the folder.",
+   "use_case": "best-ai-coding-agents"
+  },
+  {
+   "type": "Breaking change",
+   "tool": "Codex",
+   "what": "Codex CLI 0.174.0 (Dec 3, 2026): codex exec now honors your configured approvals for new chats and keeps the saved policy when resuming or forking; requests that need interactive approval are declined. New: codex --cloud starts a Cloud chat from the terminal.",
+   "source_name": "openai/codex release rust-v0.174.0",
+   "source_url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0",
+   "checked": "10:25 AM",
+   "test": "If you run codex exec in CI or scripts, check your approval settings: any step that would ask a person now gets declined, so allow the commands it needs up front. Resumed or forked runs keep the original chat's policy and reviewer.",
+   "use_case": "best-ai-coding-agents"
+  }
+ ]
+}
