@@ -72,6 +72,16 @@
      "label": "tts-1, tts-1-hd and gpt-4o-mini-tts shut down"
     }
    ]
+  },
+  {
+   "type": "New release",
+   "tool": "Meta Muse",
+   "what": "On Dec 7, 2026, Meta said Muse, its personal AI agent, is now available in the EU to anyone aged 18 and over, on iOS, Android and muse.ai, and in WhatsApp. It is free to use, with optional subscription plans for more usage.",
+   "source_name": "Meta Newsroom: Meet Muse: Your Personal AI Agent, Now in the EU (Dec 7, 2026)",
+   "source_url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+   "checked": "03:30 PM",
+   "test": "If you are in the EU and 18 or older, you can try Muse in the Muse app or in WhatsApp.",
+   "use_case": "best-ai-for-automation-workflows"
   }
  ]
 }

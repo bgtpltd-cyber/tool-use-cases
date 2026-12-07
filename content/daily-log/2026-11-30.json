@@ -42,6 +42,16 @@
    "checked": "10:20 AM",
    "test": "Expect a new prompt the first time an agent loads each MCP skill, and again after the server updates it. If scripts parsed the old '(line truncated to 2000 chars)' marker from read, update them.",
    "use_case": "best-ai-coding-agents"
+  },
+  {
+   "type": "New release",
+   "tool": "Grok Build",
+   "what": "On Nov 30, 2026, SpaceXSI's and Cursor's AI coding products came together under one name, Grok Build. Cursor became the Grok Build desktop app, and the rewritten Agents Window was available in open beta.",
+   "source_name": "Grok news: Cursor is now Grok Build (Nov 30, 2026)",
+   "source_url": "https://grok.com/news/cursor-is-now-grok-build",
+   "checked": "03:30 PM",
+   "test": "The announcement says the core app experience is unchanged: the IDE, agent sessions and third-party models work as before. If you tag @Cursor in Slack, GitHub, Linear or Jira, switch to @Build starting Dec 7; command-line and API automations calling agent keep working.",
+   "use_case": "best-ai-coding-agents"
   }
  ]
 }

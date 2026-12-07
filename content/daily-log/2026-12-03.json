@@ -40,6 +40,26 @@
    "checked": "10:24 AM",
    "test": "If agents run in Dev Containers without terminal sandboxing, decide whether they should push and sign with your credentials. If not, set chat.agentHost.devContainer.credentialForwarding.enabled (experimental, on by default) to false or turn on terminal sandboxing.",
    "use_case": "best-ai-coding-agents"
+  },
+  {
+   "type": "New release",
+   "tool": "Qwen4-35B-A3B",
+   "what": "On Dec 3, 2026, Alibaba's Qwen team released Qwen4-35B-A3B, an open-weight multimodal mixture-of-experts model with 35B total and 3B activated parameters and a native 1M-token context, under Apache 2.0.",
+   "source_name": "Qwen/Qwen4-35B-A3B model card on Hugging Face and @Alibaba_Qwen launch post (Dec 3, 2026 PT)",
+   "source_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "checked": "03:30 PM",
+   "test": "If you run models locally, try a quantized version; Qwen says it runs on a single GPU when quantized.",
+   "use_case": "best-ai-for-running-local-models"
+  },
+  {
+   "type": "New release",
+   "tool": "Gemini API",
+   "what": "On Dec 3, 2026, Google introduced mid-conversation system instructions in the Gemini API, in preview: developers can update system instructions or tools in the middle of a conversation while keeping the prompt cache intact.",
+   "source_name": "Google blog: Mid-conversation system instructions in the Gemini API (Dec 3, 2026)",
+   "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+   "checked": "03:30 PM",
+   "test": "If your long-running agents rewrite system instructions or tools between turns, test the mid-conversation update and compare cached-token costs. Only function tools can be added or removed this way for now, not MCP server tools.",
+   "use_case": "best-ai-for-agent-frameworks"
   }
  ]
 }

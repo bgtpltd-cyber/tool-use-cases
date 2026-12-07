@@ -34,6 +34,49 @@
    "checked": "10:28 AM",
    "test": "If you rely on Assisted Permissions to stop pushes or deletions, expect fewer prompts and protect the branches that matter. Separately, setting COPILOT_ALLOW_PROCESS_SPAWN=0 before starting Copilot CLI now stops it launching child processes, including shell commands and Git.",
    "use_case": "best-ai-coding-agents"
+  },
+  {
+   "type": "New release",
+   "tool": "Hermes Agent",
+   "what": "Hermes Agent v0.23.6 (release date Dec 1, 2026) is a stable patch that rolls up about 586 PRs merged since v0.23.5. Feishu/Lark, QQ Bot, DingTalk and Weixin now run as plugins instead of in core, and the ByteRover and RetainDB memory providers were removed.",
+   "source_name": "NousResearch/hermes-agent release v0.23.6",
+   "source_url": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.6",
+   "checked": "03:30 PM",
+   "test": "If you use Feishu/Lark, QQ Bot, DingTalk or Weixin, check that the plugin is installed after updating. If you used ByteRover or RetainDB for memory, choose another memory provider.",
+   "use_case": "best-ai-for-agent-frameworks"
+  },
+  {
+   "type": "New release",
+   "tool": "Amazon Ergo",
+   "what": "On Dec 1, 2026, Amazon introduced Amazon Ergo, an agentic reasoning model for software engineering and agent work, and released it as a fully open-weights model under the Amazon Ergo Open-Weights License, which is free of charge.",
+   "source_name": "Amazon: Introducing Amazon Ergo (Dec 1, 2026)",
+   "source_url": "https://www.aboutamazon.com/amazon-ergo",
+   "checked": "03:30 PM",
+   "test": "If you want to self-host or fine-tune it, download the weights from Hugging Face (linked on Amazon's page) and read the license and its acceptable use policy first.",
+   "use_case": "best-ai-for-running-local-models"
+  },
+  {
+   "type": "New release",
+   "tool": "Claude",
+   "what": "On Dec 1, 2026, Anthropic's changelog said Claude is now available on Apple Watch, on all plans.",
+   "source_name": "Claude changelog: Claude is now available on Apple Watch (Dec 1, 2026)",
+   "source_url": "https://claude.com/changelog",
+   "checked": "03:30 PM",
+   "test": "Open Claude on a paired Apple Watch to see whether it has reached your account.",
+   "use_case": "best-ai-voice-tts"
+  },
+  {
+   "type": "Deadline",
+   "tool": "Claude Design",
+   "what": "On Dec 1, 2026, Anthropic's changelog said Claude Design now lives in Claude. The standalone site at claude.ai/design will close on Dec 14, 2026, so users should move or download their projects before then.",
+   "source_name": "Claude changelog: Claude Design has moved into Claude (Dec 1, 2026)",
+   "source_url": "https://claude.com/changelog",
+   "checked": "03:30 PM",
+   "test": "If you have projects on claude.ai/design, move or download them before Dec 14, 2026, and use Claude Design inside Claude from now on.",
+   "use_case": "best-ai-for-ui-design",
+   "deadlines": [
+    {"date": "2026-12-14", "label": "standalone site at claude.ai/design closes"}
+   ]
   }
  ]
 }

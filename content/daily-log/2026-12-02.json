@@ -40,6 +40,56 @@
    "checked": "10:22 AM",
    "test": "If you turn thinking off to save tokens or time, watch usage after upgrading. On self-hosted runners, check that long calls still finish within the new 60-second default.",
    "use_case": "best-ai-coding-agents"
+  },
+  {
+   "type": "New release",
+   "tool": "Gemini",
+   "what": "On Dec 2, 2026, Google introduced Gemini 4 Live and Gemini 4 Live Translate. Google says Gemini 4 Live cuts time to first audio by over 3x versus Gemini 3.8 Live, and Live Translate cuts initial live translation start time nearly in half across 70+ languages.",
+   "source_name": "Google blog: Introducing Gemini 4 Live and Gemini 4 Live Translate (Dec 2, 2026)",
+   "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+   "checked": "03:30 PM",
+   "test": "Try voice mode in the Gemini app, where Gemini 4 Live is already available, and live translation in Google Translate, where Live Translate is rolling out. Developers can try both in Google AI Studio and the Gemini Live API.",
+   "use_case": "best-ai-voice-tts"
+  },
+  {
+   "type": "New release",
+   "tool": "Tasks in Gemini",
+   "what": "On Dec 2, 2026, Google's Gemini app account said Tasks in Gemini, which gets things done in the background under your direction, is expanding free of charge to eligible users across 190 countries and territories.",
+   "source_name": "@GeminiApp on X (Dec 2, 2026) and gemini.google: Tasks in Gemini",
+   "source_url": "https://x.com/GeminiApp/status/2128202754875441383",
+   "checked": "03:30 PM",
+   "test": "Google's Tasks page says Tasks is available free of charge to users 18 and older in 190 countries and territories, excluding the EEA, Switzerland, the UK and Nigeria. Switch the Gemini app toggle from Chat to Tasks to try it.",
+   "use_case": "best-ai-for-automation-workflows"
+  },
+  {
+   "type": "New release",
+   "tool": "ChatGPT dots",
+   "what": "On Dec 2, 2026, OpenAI said dots, its proactive personal assistants in ChatGPT, are now available globally on Plus, Pro, Business Standard and Business Premium plans, including the EEA, UK and Switzerland, and enabled by default on ChatGPT Enterprise.",
+   "source_name": "OpenAI: Bringing dots to more people in ChatGPT (Dec 2, 2026)",
+   "source_url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+   "checked": "03:30 PM",
+   "test": "OpenAI says dots come with temporarily extended usage, but if your dot starts or manages a task in Codex or ChatGPT Work, that work counts toward your plan's usage allowance as usual.",
+   "use_case": "best-ai-for-automation-workflows"
+  },
+  {
+   "type": "New release",
+   "tool": "Grok Build",
+   "what": "On Dec 2, 2026, OpenAI said it and SpaceX reached a new agreement that brings OpenAI models, including Astra, to Grok Build (formerly Cursor). Grok Build said OpenAI models, including the GPT 6 family (Astra, Sol 6.2), will now be available in it.",
+   "source_name": "@OpenAI and @build on X (Dec 2, 2026)",
+   "source_url": "https://x.com/OpenAI/status/2128275305320399293",
+   "checked": "03:30 PM",
+   "test": "If you use OpenAI models in Grok Build (formerly Cursor), check the model picker for the GPT 6 models you rely on.",
+   "use_case": "best-ai-coding-agents"
+  },
+  {
+   "type": "New release",
+   "tool": "Hermes Agent",
+   "what": "On Dec 2, 2026, Nous Research co-founder Teknium said the team soft-launched a beta of the Hermes Agent desktop app. The redesigned Hermes Desktop workspace, with one-toggle recovery to the classic shell, was merged into the repo on Dec 2 (UTC).",
+   "source_name": "Teknium on X (Dec 2, 2026) and NousResearch/hermes-agent PR #152168",
+   "source_url": "https://x.com/Teknium/status/2128337249112863123",
+   "checked": "03:30 PM",
+   "test": "The beta is still in progress and Nous is asking for feedback. If you prefer the old layout, the redesign can be turned off under Settings, Appearance, Advanced, This device, Redesigned interface.",
+   "use_case": "best-ai-for-agent-frameworks"
   }
  ]
 }

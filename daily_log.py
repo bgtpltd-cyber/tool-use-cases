@@ -17,10 +17,10 @@ from zoneinfo import ZoneInfo
 PT = ZoneInfo("America/Los_Angeles")
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(HERE, "content", "daily-log")
-TYPES = ("Breaking change", "Deadline", "Price change")
-TYPE_COLOR = {"Breaking change": "#b42318", "Deadline": "#c08a00", "Price change": "#0b5cad"}
+TYPES = ("Breaking change", "Deadline", "Price change", "New release")
+TYPE_COLOR = {"Breaking change": "#b42318", "Deadline": "#c08a00", "Price change": "#0b5cad", "New release": "#1d6b34"}
 NO_CHANGES = "No verified changes today."
-NOTE = "Updated on weekdays. Only verified breaking changes, deadlines and price changes."
+NOTE = "Updated on weekdays. Only verified breaking changes, deadlines, price changes and new releases."
 FEED_PATH = "new/daily.xml"
 FEED_TITLE = "Tool Use Cases: Daily builder log"
 CHECKED_RE = re.compile(r"^(0[1-9]|1[0-2]):[0-5]\d (AM|PM)$")
@@ -63,7 +63,7 @@ def load(uc_titles):
             if items: _fail(fn, '"no_changes": true days must have no items')
             if not CHECKED_RE.match(d.get("checked", "")): _fail(fn, '"checked" must look like "09:30 AM" (Pacific Time)')
         else:
-            if not 3 <= len(items) <= 7: _fail(fn, f"a day needs 3-7 items (found {len(items)}), or use \"no_changes\": true")
+            if not 3 <= len(items) <= 10: _fail(fn, f"a day needs 3-10 items (found {len(items)}), or use \"no_changes\": true")
             for i, it in enumerate(items, 1):
                 for k in ("type", "tool", "what", "source_url", "source_name", "checked", "test"):
                     if not str(it.get(k, "")).strip(): _fail(fn, f"item {i} is missing \"{k}\"")
