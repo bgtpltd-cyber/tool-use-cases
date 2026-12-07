@@ -1,0 +1,77 @@
+{
+ "date": "2026-12-07",
+ "items": [
+  {
+   "type": "Deadline",
+   "tool": "OpenAI API",
+   "what": "OpenAI's deprecations page lists Dec 11, 2026 as the shutdown date for gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro, o3 and o3-pro, including their dated snapshots. Replacements: gpt-6.2-sol, gpt-6.1-terra and gpt-6-luna.",
+   "source_name": "OpenAI API docs: Deprecations (upcoming deprecations table)",
+   "source_url": "https://developers.openai.com/api/docs/deprecations",
+   "checked": "10:27 AM",
+   "test": "Search your code, agent configs and CI for these model ids and switch them before Dec 11: gpt-5 and o3 to gpt-6.2-sol, gpt-5-mini to gpt-6.1-terra, gpt-5-nano to gpt-6-luna; for gpt-5-pro and o3-pro, use gpt-6.2-sol with reasoning.mode: pro in the Responses API.",
+   "use_case": "best-ai-for-agent-frameworks",
+   "deadlines": [
+    {
+     "date": "2026-12-11",
+     "label": "gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro, o3 and o3-pro shut down"
+    }
+   ]
+  },
+  {
+   "type": "Breaking change",
+   "tool": "MCP reference servers",
+   "what": "Release v2.7.0 (Dec 5, 2026) fixes 32 security advisories (5 critical, 11 high). Most are in mcp-server-git, including repository-defined filters and gpg.program running during git_add, git_merge and git_branch, and file writes outside --repository.",
+   "source_name": "modelcontextprotocol/servers release v2.7.0",
+   "source_url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.7.0",
+   "checked": "10:25 AM",
+   "test": "Upgrade to mcp-server-git and mcp-server-fetch 2026.12.5, server-filesystem 2.4.2, server-memory 2.2.3 and server-everything 2.4.1; earlier versions stay affected. Until you upgrade, don't point the Git server at repositories you didn't create.",
+   "use_case": "best-ai-for-agent-frameworks"
+  },
+  {
+   "type": "Breaking change",
+   "tool": "GitHub Copilot CLI",
+   "what": "v1.0.122 (Dec 7, 2026): organizations can allow allow-all mode only when a mandatory sandbox is enforced, with external tools still authorized separately. New prompts no longer wait for background subagents' shell commands or permission requests.",
+   "source_name": "github/copilot-cli release v1.0.122",
+   "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.122",
+   "checked": "10:25 AM",
+   "test": "If your organization sets this policy, expect /allow-all to require the sandbox; check that your build and test commands still run inside it. Set workspaceIndependent: true in your MCP config to load eligible local MCP servers' tools faster across workspaces.",
+   "use_case": "best-ai-coding-agents"
+  },
+  {
+   "type": "Breaking change",
+   "tool": "OpenCode",
+   "what": "v2.4.5 (Dec 4, 2026): MCP servers survive dropped connections and the mcp_resilience flag is gone; a server with a missing command or a 404/410 URL is dropped. With no default model set, opencode run without -m uses your last session's model.",
+   "source_name": "anomalyco/opencode release v2.4.5",
+   "source_url": "https://github.com/anomalyco/opencode/releases/tag/v2.4.5",
+   "checked": "10:25 AM",
+   "test": "Remove mcp_resilience from your config. In scripts and CI, pass -m or set a default model so opencode run doesn't pick up whatever model you used last. SDK users: experimental.push.relays and OPENCODE_EXPERIMENTAL_PUSH_RELAYS were removed.",
+   "use_case": "best-ai-coding-agents"
+  },
+  {
+   "type": "Breaking change",
+   "tool": "Claude Code",
+   "what": "v2.1.337 (Dec 4, 2026) fixes launches stopping when --allowedTools or --tools held an old tool name or a bare *, a regression from 2.1.333. Hooks now get a built_in flag in MCP server details, and /plugin install accepts a git address.",
+   "source_name": "anthropics/claude-code release v2.1.337",
+   "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+   "checked": "10:25 AM",
+   "test": "If 2.1.333 or later broke a launch script that passes tool lists, update to 2.1.337 and rerun it. If your hooks allow or block MCP servers by name, read the new built_in field so Claude Desktop's own servers, some of which run commands or control the computer, are handled on purpose.",
+   "use_case": "best-ai-coding-agents"
+  },
+  {
+   "type": "Deadline",
+   "tool": "OpenAI Text-to-Speech",
+   "what": "OpenAI's Speech API models tts-1, tts-1-hd and gpt-4o-mini-tts are deprecated (notice Oct 1, 2026) and shut down on Jan 6, 2027. The replacement, gpt-realtime-2.1-mini, runs on the Realtime API and isn't supported on /v1/audio/speech.",
+   "source_name": "OpenAI API docs: Text to speech guide and Deprecations",
+   "source_url": "https://developers.openai.com/api/docs/guides/text-to-speech",
+   "checked": "10:27 AM",
+   "test": "If your app or narration pipeline calls /v1/audio/speech, plan the move to the Realtime API with gpt-realtime-2.1-mini now; it's a different workflow, not a model-name swap. Re-test voice, latency and cost on the new model before Jan 6, 2027.",
+   "use_case": "best-ai-voice-tts",
+   "deadlines": [
+    {
+     "date": "2027-01-06",
+     "label": "tts-1, tts-1-hd and gpt-4o-mini-tts shut down"
+    }
+   ]
+  }
+ ]
+}

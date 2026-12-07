@@ -221,7 +221,7 @@ UC = {  # slug: (title, blurb, [verdicts in the same order as the English picks]
   "'ഡിസൈൻ' യഥാർത്ഥത്തിൽ ക്ലിക്ക് ചെയ്യാവുന്ന, പ്രവർത്തിക്കുന്ന ഒരു ആപ്പ് ആകണമെങ്കിൽ."]),
  "best-ai-voice-tts": ("മികച്ച AI voice, text-to-speech", "Mic ഇല്ലാതെ voiceovers, narration, cloned voices, ആപ്പ് speech.", [
   "ടോപ് പിക്: ഏറ്റവും natural ആയ ശബ്ദങ്ങൾ, cloning, dubbing. Creators-ന്റെ default.",
-  "API വഴി ആപ്പുകൾക്കും bulk narration-നും ഏറ്റവും ചെലവു കുറഞ്ഞ നല്ല ശബ്ദങ്ങൾ; voice ഓപ്ഷനുകൾ കുറവ്.",
+  "API വഴി ആപ്പുകൾക്കും bulk narration-നും ചെലവു കുറഞ്ഞ ശബ്ദങ്ങൾ, പക്ഷേ OpenAI അവരുടെ Speech API മോഡലുകൾ (tts-1, tts-1-hd, gpt-4o-mini-tts) 2027 ജനുവരി 6-ന് നിർത്തുന്നു; പുതിയ ആപ്പുകൾക്ക് gpt-realtime-2.1-mini ഉപയോഗിക്കുക.",
   "Recording-ഉം എഡിറ്റ് ചെയ്യുന്നുണ്ടെങ്കിൽ മികച്ചത് — തെറ്റിപ്പോയ വാക്കുകൾ നിങ്ങളുടെ സ്വന്തം cloned voice കൊണ്ട് തന്നെ ശരിയാക്കാം.",
   "സംസാരിക്കുന്ന avatar-ഓ lip-synced translation-ഓ കൂടി വേണ്ടപ്പോൾ."]),
  "best-ai-for-music": ("മ്യൂസിക്കിന് മികച്ച AI", "Prompt-ൽ നിന്ന് പാട്ടുകൾ, soundtracks, background മ്യൂസിക്.", [

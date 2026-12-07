@@ -221,7 +221,7 @@ UC = {  # slug: (title, blurb, [verdicts in the same order as the English picks]
   "Cuando el 'diseño' en realidad tiene que ser una app clicable que funcione."]),
  "best-ai-voice-tts": ("Mejor IA de voz y texto a voz", "Locuciones, narración, voces clonadas y voz para apps, sin micrófono.", [
   "Opción n.º 1: las voces más naturales, clonación y doblaje. La opción por defecto para creadores.",
-  "Las voces buenas más baratas para apps y narración a gran escala vía API; menos voces para elegir.",
+  "Voces baratas por API para apps y narración a gran escala, pero OpenAI apaga los modelos de la Speech API (tts-1, tts-1-hd, gpt-4o-mini-tts) el 6 de ene. de 2027; para apps nuevas, usa gpt-realtime-2.1-mini.",
   "Lo mejor cuando también editas la grabación: corrige palabras mal dichas con tu propia voz clonada.",
   "Cuando también necesitas un avatar que hable o traducción con lip sync."]),
  "best-ai-for-music": ("Mejor IA para música", "Canciones, bandas sonoras y música de fondo a partir de un prompt.", [

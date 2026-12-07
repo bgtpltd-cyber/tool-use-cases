@@ -221,7 +221,7 @@ UC = {  # slug: (title, blurb, [verdicts in the same order as the English picks]
   "'Design' உண்மையில் click செய்யக்கூடிய, வேலை செய்யும் app-ஆக இருக்க வேண்டும் என்றால்."]),
  "best-ai-voice-tts": ("சிறந்த AI voice, text-to-speech", "Mic இல்லாமலே voiceovers, narration, cloned voices, app speech.", [
   "Top pick: மிக இயல்பான குரல்கள், cloning, dubbing. Creators-க்கு default.",
-  "API மூலம் apps, bulk narration-க்கு மிக மலிவான நல்ல குரல்கள்; voice options குறைவு.",
+  "API மூலம் apps, bulk narration-க்கு மலிவான குரல்கள், ஆனால் OpenAI தன் Speech API மாடல்களை (tts-1, tts-1-hd, gpt-4o-mini-tts) 2027 ஜனவரி 6 அன்று நிறுத்துகிறது; புதிய apps-க்கு gpt-realtime-2.1-mini பயன்படுத்துங்கள்.",
   "Recording-ஐயும் edit செய்கிறீர்கள் என்றால் சிறந்தது — தவறாகச் சொன்ன வார்த்தைகளை உங்கள் சொந்த cloned voice-ஆலேயே சரிசெய்யுங்கள்.",
   "பேசும் avatar அல்லது lip-synced translation-உம் தேவைப்படும்போது."]),
  "best-ai-for-music": ("Music-க்கு சிறந்த AI", "Prompt-இலிருந்து பாடல்கள், soundtracks, background music.", [

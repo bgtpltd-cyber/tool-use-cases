@@ -221,7 +221,7 @@ UC = {  # slug: (title, blurb, [verdicts in the same order as the English picks]
   "जेव्हा 'डिझाइन' म्हणजे खरंतर क्लिक करता येणारं, चालू ॲप असायला हवं."]),
  "best-ai-voice-tts": ("बेस्ट AI voice आणि text-to-speech", "माइकशिवाय voiceovers, narration, cloned voices आणि ॲप speech.", [
   "टॉप पिक: सगळ्यात natural आवाज, cloning आणि dubbing. Creators साठी डिफॉल्ट.",
-  "API ने ॲप्स आणि bulk narration साठी सगळ्यात स्वस्त चांगले आवाज; आवाजांचे पर्याय कमी.",
+  "API ने ॲप्स आणि bulk narration साठी स्वस्त आवाज, पण OpenAI आपल्या Speech API चे मॉडेल (tts-1, tts-1-hd, gpt-4o-mini-tts) 6 जानेवारी 2027 रोजी बंद करत आहे; नव्या ॲप्ससाठी gpt-realtime-2.1-mini वापरा.",
   "रेकॉर्डिंग पण एडिट करत असाल तेव्हा बेस्ट — चुकलेले शब्द तुमच्याच cloned voice ने दुरुस्त करा.",
   "जेव्हा बोलणारा avatar किंवा lip-synced translation पण हवं असेल."]),
  "best-ai-for-music": ("म्युझिकसाठी बेस्ट AI", "Prompt वरून गाणी, soundtracks आणि background म्युझिक.", [

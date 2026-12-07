@@ -197,7 +197,7 @@ UC = [
   ("lovable","When the 'design' really needs to be a clickable working app.")]),
  ("best-ai-voice-tts","Best AI voice and text-to-speech","Voiceovers, narration, cloned voices and app speech without a mic.",[
   ("elevenlabs","Top pick: the most natural voices, cloning and dubbing. The default for creators."),
-  ("openai-tts","Cheapest good voices for apps and bulk narration via API; fewer voice choices."),
+  ("openai-tts","Cheap API voices for apps and bulk narration, but OpenAI shuts down its Speech API models (tts-1, tts-1-hd, gpt-4o-mini-tts) on Jan 6, 2027; build new apps on gpt-realtime-2.1-mini instead."),
   ("descript","Best when you're editing the recording too — fix flubbed words with your own cloned voice."),
   ("heygen","When you also need a talking avatar or lip-synced translation.")]),
  ("best-ai-for-music","Best AI for music","Songs, soundtracks and background music from a prompt.",[
@@ -310,6 +310,7 @@ SITE_UPDATED = "2026-12-01"  # sitemap <lastmod> for pages without their own dat
 PAGE_UPDATED = {u: "2026-12-02" for u in ["use-cases/best-ai-for-landing-pages/index.html", "pt/use-cases/best-ai-for-landing-pages/index.html", "es/use-cases/best-ai-for-landing-pages/index.html"]}
 PAGE_UPDATED.update({u: "2026-12-03" for u in ["new/index.html", "use-cases/best-ai-for-customer-support/index.html", "pt/use-cases/best-ai-for-customer-support/index.html", "es/use-cases/best-ai-for-customer-support/index.html"]})  # per-page sitemap <lastmod> newer than SITE_UPDATED (exact site paths)
 PAGE_UPDATED.update({u: "2026-12-04" for u in ["new/index.html", "use-cases/best-ai-for-ui-design/index.html", "pt/use-cases/best-ai-for-ui-design/index.html", "es/use-cases/best-ai-for-ui-design/index.html"]})
+PAGE_UPDATED.update({f"{l}use-cases/{s}/index.html": "2026-12-07" for l in ["", "pt/", "es/"] for s in ["best-ai-voice-tts", "best-ai-for-music", "best-ai-for-video-youtube", "best-ai-for-game-prototyping"]} | {"new/index.html": "2026-12-07"})  # Dec 7: voice-tts How to choose + OpenAI TTS shutdown; ElevenLabs/Descript/HeyGen price dates also show on music, video and game pages
 SHOW_SPONSOR_SLOT = False  # no sponsor box above the picks until a real sponsor is booked (the /sponsor/ page still shows the example)
 # Dated launches / major releases for /new/, newest first. Every entry was checked against the linked source on NEW_UPDATED.
 # (key, name, product/official url, iso date, source url, use-case slug, one-line description). Not catalog tools: T and UC stay frozen.
