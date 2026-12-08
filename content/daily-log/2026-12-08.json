@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-08",
+ "items": [
+  {
+   "type": "Breaking change",
+   "tool": "Grok Build (formerly Cursor)",
+   "what": "Since Dec 7, 2026, cloud agents started from Slack, Microsoft Teams, Linear, GitHub or Jira are multiplayer by default and run under a team-owned service account. They no longer load personal secrets, personal files or personal skills.",
+   "source_name": "Cursor changelog: Multiplayer Agents Everywhere you Work (Dec 7, 2026)",
+   "source_url": "https://cursor.com/changelog/multiplayer-slack",
+   "checked": "10:31 AM",
+   "test": "If an agent you start from Slack or a GitHub PR relied on your personal secrets, files or skills, move them to team-level or environment-level configuration. Check that Team Followups is on in Cloud Agents settings so teammates can steer.",
+   "use_case": "best-ai-coding-agents"
+  },
+  {
+   "type": "Breaking change",
+   "tool": "Claude Code",
+   "what": "v2.1.339 (Dec 7, 2026): Remote Control now asks in the terminal before it turns on by default, disableRemoteControl is read differently, and on Linux it may fail to start with vm.overcommit_memory=2 or some ulimit -d values under 7 GB.",
+   "source_name": "anthropics/claude-code release v2.1.339",
+   "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+   "checked": "10:28 AM",
+   "test": "To get Remote Control back where it is now off, remove disableRemoteControl: true from your settings files. On locked-down Linux servers and CI runners, check that 2.1.339 starts before you roll it out; binaries now need a stack limit of at least 540 KB.",
+   "use_case": "best-ai-coding-agents"
+  },
+  {
+   "type": "Breaking change",
+   "tool": "GitHub Copilot CLI",
+   "what": "v1.0.123 (Dec 8, 2026): Copilot applies normal permission checks when it accesses its own internal session files, instead of trusting them as workspace files. Programmatic tool calling is a new opt-in in /settings, off by default.",
+   "source_name": "github/copilot-cli release v1.0.123",
+   "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.123",
+   "checked": "10:30 AM",
+   "test": "Expect occasional new permission prompts in scripted or Autopilot runs. To try programmatic tool calling, turn it on in /settings and restart Copilot CLI. If skills seem ignored, watch for the new warning that points to SKILL_CHAR_BUDGET.",
+   "use_case": "best-ai-coding-agents"
+  },
+  {
+   "type": "New release",
+   "tool": "OpenCode",
+   "what": "v2.4.6 (Dec 7, 2026): the read tool reads supported audio and video files on Gemini native APIs, sessions recover when a provider rejects too many attachments or an oversized request, and admins can block pairing links and remote tunnels.",
+   "source_name": "anomalyco/opencode release v2.4.6",
+   "source_url": "https://github.com/anomalyco/opencode/releases/tag/v2.4.6",
+   "checked": "10:28 AM",
+   "test": "Enterprise admins who don't want remote sessions: deny experimental.server.pair (*) in managed policy; local access keeps working. On Gemini, test read on a short clip before an agent depends on it.",
+   "use_case": "best-ai-coding-agents"
+  },
+  {
+   "type": "New release",
+   "tool": "Lovable",
+   "what": "Dec 7, 2026: apps on Lovable's built-in backend can add hCaptcha or Cloudflare Turnstile CAPTCHA to sign-up, sign-in and password reset. New Sign in with Apple setups use your own Apple Developer credentials, with the key re-uploaded every 6 months.",
+   "source_name": "Lovable changelog (Dec 7, 2026)",
+   "source_url": "https://docs.lovable.dev/changelog",
+   "checked": "10:31 AM",
+   "test": "If bots hit your app's sign-up, ask Lovable to add the check, publish, then enable CAPTCHA with your provider's secret key. Adding Sign in with Apple to a new project? You need an Apple Developer account; set a reminder to re-upload the key every 6 months.",
+   "use_case": "best-ai-for-vibe-coding"
+  }
+ ]
+}
