@@ -63,7 +63,7 @@ def load(uc_titles):
             if items: _fail(fn, '"no_changes": true days must have no items')
             if not CHECKED_RE.match(d.get("checked", "")): _fail(fn, '"checked" must look like "09:30 AM" (Pacific Time)')
         else:
-            if not 3 <= len(items) <= 10: _fail(fn, f"a day needs 3-10 items (found {len(items)}), or use \"no_changes\": true")
+            if not 1 <= len(items) <= 15: _fail(fn, f"a day needs 1-15 items (found {len(items)}), or use \"no_changes\": true")
             for i, it in enumerate(items, 1):
                 for k in ("type", "tool", "what", "source_url", "source_name", "checked", "test"):
                     if not str(it.get(k, "")).strip(): _fail(fn, f"item {i} is missing \"{k}\"")

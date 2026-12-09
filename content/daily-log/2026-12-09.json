@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-09",
+ "items": [
+  {
+   "type": "New release",
+   "tool": "GitHub Copilot CLI",
+   "what": "v1.0.124 (Dec 9, 2026): voice dictation for free-text prompts, per-OS sandbox filesystem rules, oauthScopes for remote MCP servers without an oauthClientId, and Computer Use on Linux. Enterprise sessions no longer reject the next prompt after a policy refresh.",
+   "source_name": "github/copilot-cli release v1.0.124",
+   "source_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.124",
+   "checked": "08:35 AM",
+   "test": "Set sandbox.userPolicy.filesystem.platforms to give Windows, Linux and macOS different sandbox filesystem rules. If long enterprise sessions showed \"Managed settings could not be confirmed.\" after the hourly policy refresh, check that the next prompt now goes through.",
+   "use_case": "best-ai-coding-agents"
+  }
+ ]
+}

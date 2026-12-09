@@ -60,6 +60,79 @@
    "checked": "07:30 AM",
    "test": "If you run Hermes Agent, update to v1.0.0 and check the redesigned Desktop and Webapp, which the release notes say are on by default.",
    "use_case": "best-ai-for-agent-frameworks"
+  },
+  {
+   "type": "Breaking change",
+   "tool": "Claude Code",
+   "what": "v2.1.340 (Dec 8, 2026): self-hosted runner sessions now use the cloud provider and sign-in command in managed-settings.json, on your cloud bill; delete any there that you don't want before updating. Accept-edits mode now asks before every mv.",
+   "source_name": "anthropics/claude-code release v2.1.340 and Claude Desktop changelog (Dec 17 settings deadline)",
+   "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+   "checked": "08:35 AM",
+   "test": "Headless, background and scheduled runs in accept-edits mode need an allow rule such as Bash(mv *). 2.1.340 also adds startup warnings for four settings that Claude Desktop stops reading at 12:00 PM PT on Dec 17, 2026 (coworkTabEnabled, chatTabEnabled, chatAdvancedFileAnalysisEnabled and sessionRetentionHold); admins should move to desktopHome before then.",
+   "use_case": "best-ai-coding-agents",
+   "deadlines": [
+    {"date": "2026-12-17", "label": "Claude Desktop stops reading coworkTabEnabled, chatTabEnabled, chatAdvancedFileAnalysisEnabled and sessionRetentionHold (12:00 PM PT)"}
+   ]
+  },
+  {
+   "type": "Breaking change",
+   "tool": "OpenAI Codex",
+   "what": "Codex CLI 0.175.0 (Dec 8, 2026): new codex exec --cloud runs Cloud tasks from scripts, resumes Cloud threads and streams JSON. The legacy codex cloud and codex apply commands were removed. -c and --config are deprecated, limited to legacy keys.",
+   "source_name": "openai/codex release rust-v0.175.0",
+   "source_url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
+   "checked": "08:35 AM",
+   "test": "Replace codex cloud and codex apply in scripts and CI with codex exec --cloud before upgrading. Move settings passed with -c or --config to dedicated flags or config.toml.",
+   "use_case": "best-ai-coding-agents"
+  },
+  {
+   "type": "Breaking change",
+   "tool": "OpenCode",
+   "what": "v2.5.0 (Dec 8, 2026): the plugin.use policy now checks what npm actually installs. A Git or URL plugin needs an allow rule for its exact source; wildcards such as allow acme-* no longer match Git or URL sources, and under deny * they are blocked.",
+   "source_name": "anomalyco/opencode release v2.5.0",
+   "source_url": "https://github.com/anomalyco/opencode/releases/tag/v2.5.0",
+   "checked": "08:35 AM",
+   "test": "If you manage plugin.use rules, add allow rules for the exact Git or URL sources you use (github:acme/plugin, git+https://...). Aliases are checked as the real package, and a spec npm can't parse is blocked whenever any plugin.use deny exists.",
+   "use_case": "best-ai-coding-agents"
+  },
+  {
+   "type": "Breaking change",
+   "tool": "Gemini CLI",
+   "what": "v0.73.0 (Dec 8, 2026): the MCP OAuth flow now enforces origin consistency and shows the endpoint origin, extension install and update consent covers all extension content, and hook command names with leading environment-variable assignments are normalized.",
+   "source_name": "google-gemini/gemini-cli release v0.73.0",
+   "source_url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0",
+   "checked": "08:35 AM",
+   "test": "When signing in to an MCP server over OAuth, check the endpoint origin the flow shows. Review the full consent prompt when installing or updating an extension, and check hooks whose commands start with environment-variable assignments.",
+   "use_case": "best-ai-coding-agents"
+  },
+  {
+   "type": "Breaking change",
+   "tool": "Devin",
+   "what": "Dec 8, 2026: Devin Review no longer creates or posts flag-level findings; bugs and security findings are always posted to the pull request. Requesting Devin as a GitHub reviewer now starts a Devin Review. Service-user managers can't grant more than they have.",
+   "source_name": "Devin docs: Recent Updates (Dec 8, 2026)",
+   "source_url": "https://docs.devin.ai/release-notes/overview",
+   "checked": "08:35 AM",
+   "test": "If your team relied on flag-level findings in pull requests, look for informational findings in the Devin Review UI instead; the posting settings and per-repository overrides for those levels are removed.",
+   "use_case": "best-ai-coding-agents"
+  },
+  {
+   "type": "New release",
+   "tool": "Google AI Studio",
+   "what": "Dec 8, 2026: Google launched the Managed Agents Dashboard in Google AI Studio (Observe > Agents) to observe, configure, trigger and debug API-deployed Gemini Managed Agents, including interactions, triggers, workspace files and network settings.",
+   "source_name": "Gemini API changelog: Managed Agents Dashboard in Google AI Studio (Dec 8, 2026)",
+   "source_url": "https://ai.google.dev/gemini-api/docs/changelog",
+   "checked": "08:35 AM",
+   "test": "If you deploy Gemini Managed Agents through the API, open Observe > Agents in Google AI Studio to inspect multi-turn interactions, run scheduled triggers on demand and verify outbound allowlists and bound credentials.",
+   "use_case": "best-ai-for-agent-frameworks"
+  },
+  {
+   "type": "New release",
+   "tool": "Claude Platform",
+   "what": "Dec 8, 2026: Claude launched workload authorization grants in beta for Claude Managed Agents on the Claude API, so an agent can call an OAuth-protected MCP server as itself with no secret to store; access is by request. Centralized Management is out of beta.",
+   "source_name": "Claude Platform release notes (Dec 8, 2026)",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "checked": "08:35 AM",
+   "test": "If your managed agents call OAuth-protected MCP servers, request access to workload authorization grants and test one agent calling a server as itself before removing stored secrets.",
+   "use_case": "best-ai-for-agent-frameworks"
   }
  ]
 }

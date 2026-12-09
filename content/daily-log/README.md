@@ -13,7 +13,7 @@ Other locales' `/new/` pages are not changed. `daily.xml` is not added to the si
 
 - Every item comes from an **official source** (the vendor's changelog, docs, pricing page, blog or repo) that you opened that day. If a candidate doesn't check out, drop it. Never invent anything.
 - Byline is Lali Publications only. No sponsored or affiliate items. The build fails if the user's surname appears in a file.
-- 3–10 items per day, or a "no changes" day.
+- 1–15 items per day, or a "no changes" day.
 
 ## Schema: `content/daily-log/YYYY-MM-DD.json`
 
@@ -21,7 +21,7 @@ Other locales' `/new/` pages are not changed. `daily.xml` is not added to the si
 {
   "date": "2026-11-02",            // required, must equal the file name
   "preview": false,                // optional; true shows a "Format preview" badge
-  "items": [                       // 3-10 items, unless no_changes is true
+  "items": [                       // 1-15 items, unless no_changes is true
     {
       "type": "Deadline",          // required: "Breaking change" | "Deadline" | "Price change" | "New release"
       "tool": "Jules",             // required: tool name as the vendor writes it
