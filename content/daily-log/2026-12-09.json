@@ -10,6 +10,36 @@
    "checked": "08:35 AM",
    "test": "Set sandbox.userPolicy.filesystem.platforms to give Windows, Linux and macOS different sandbox filesystem rules. If long enterprise sessions showed \"Managed settings could not be confirmed.\" after the hourly policy refresh, check that the next prompt now goes through.",
    "use_case": "best-ai-coding-agents"
+  },
+  {
+   "type": "Breaking change",
+   "tool": "Claude",
+   "what": "Dec 9, 2026: off-by-default Microsoft 365 connector write tools that no admin blocked start turning on gradually with Always ask, for Team and Enterprise orgs that added the connector before Nov 9. Blocked tools stay blocked.",
+   "source_name": "Claude changelog: Microsoft 365 connector write tools turning on by default (Dec 9, 2026)",
+   "source_url": "https://claude.com/changelog/microsoft-365-write-tools-turning-on",
+   "checked": "10:22 AM",
+   "test": "Review the Microsoft 365 write tools in Connectors now and block any you want off. A tool a member set to Always allow can run without asking, including in Automatically approve mode and some scheduled tasks.",
+   "use_case": "best-ai-for-automation-workflows"
+  },
+  {
+   "type": "New release",
+   "tool": "Claude Enterprise",
+   "what": "Dec 9, 2026: Security Center is generally available. Owners and members they choose can review chat, Cowork and Claude Code security settings on one page, each with its current value and, where one is clearly better, a recommended value.",
+   "source_name": "Claude changelog: Security Center is now generally available (Dec 9, 2026)",
+   "source_url": "https://claude.com/changelog/security-center-is-generally-available",
+   "checked": "10:22 AM",
+   "test": "Open Organization settings > Security posture on the web and check the Claude Code controls that fail. It is guidance, not a compliance certification, and it is off by default for HIPAA-ready organizations.",
+   "use_case": "best-ai-coding-agents"
+  },
+  {
+   "type": "New release",
+   "tool": "Claude Platform",
+   "what": "Dec 9, 2026: self-hosted Claude Managed Agents can be paused (one request interrupts running sessions and refuses new work until unpaused) and get workload authorization grants in beta. The Admin API can read and replace the IP allowlist (beta).",
+   "source_name": "Claude Platform release notes (Dec 9, 2026)",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "checked": "10:21 AM",
+   "test": "If you run self-hosted managed agents, test pausing one agent and confirm which work still continues during a pause before you rely on it as a kill switch.",
+   "use_case": "best-ai-for-agent-frameworks"
   }
  ]
 }
