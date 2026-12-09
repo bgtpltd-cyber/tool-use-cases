@@ -50,6 +50,16 @@
    "checked": "10:31 AM",
    "test": "If bots hit your app's sign-up, ask Lovable to add the check, publish, then enable CAPTCHA with your provider's secret key. Adding Sign in with Apple to a new project? You need an Apple Developer account; set a reminder to re-upload the key every 6 months.",
    "use_case": "best-ai-for-vibe-coding"
+  },
+  {
+   "type": "New release",
+   "tool": "Hermes Agent",
+   "what": "On Dec 8, 2026, Nous Research released Hermes Agent v1.0.0, \"The Olympus Release\", whose headline is a fully redesigned Desktop and Webapp, on by default. Nous Research said on X: \"We're officially out of beta: Hermes Agent 1.0.0 is here!\"",
+   "source_name": "NousResearch/hermes-agent release v1.0.0 (Dec 8, 2026)",
+   "source_url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0",
+   "checked": "07:30 AM",
+   "test": "If you run Hermes Agent, update to v1.0.0 and check the redesigned Desktop and Webapp, which the release notes say are on by default.",
+   "use_case": "best-ai-for-agent-frameworks"
   }
  ]
 }
