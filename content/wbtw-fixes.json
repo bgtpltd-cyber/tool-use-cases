@@ -1,0 +1,273 @@
+{
+ "heading": {
+  "en": "What Broke This Week: fixes",
+  "pt": "What Broke This Week: correções",
+  "es": "What Broke This Week: soluciones"
+ },
+ "intro": {
+  "en": "Fixes from our What Broke This Week YouTube episodes. Jump to an episode with its link, for example #fix-ep6.",
+  "pt": "Correções dos nossos episódios do What Broke This Week no YouTube. Vá direto a um episódio pelo link dele, por exemplo #fix-ep6.",
+  "es": "Soluciones de nuestros episodios de What Broke This Week en YouTube. Ve directo a un episodio con su enlace, por ejemplo #fix-ep6."
+ },
+ "episodes": [
+  {
+   "id": "fix-ep1",
+   "label": {
+    "en": "Ep1",
+    "pt": "Ep. 1",
+    "es": "Ep. 1"
+   },
+   "published": "2026-10-31",
+   "tool": "OpenCode",
+   "title": "Your free AI coding agent stopped working? Here's the 2-minute fix (OpenCode)",
+   "video_url": "https://youtu.be/C8hHTSLNcYs",
+   "break_kind": "error",
+   "break": {
+    "en": "\"OpenCode 1.18.0 or newer is required to use the free tier\""
+   },
+   "fix": {
+    "en": "Upgrade to OpenCode v2: remove v1 (npm uninstall -g opencode-ai), then install v2 (npm i -g @opencode/cli).",
+    "pt": "Atualize para o OpenCode v2: remova a v1 (npm uninstall -g opencode-ai) e instale a v2 (npm i -g @opencode/cli).",
+    "es": "Actualiza a OpenCode v2: quita la v1 (npm uninstall -g opencode-ai) e instala la v2 (npm i -g @opencode/cli)."
+   },
+   "sources": [
+    {
+     "name": {
+      "en": "OpenCode issue #59387",
+      "pt": "Issue #59387 do OpenCode",
+      "es": "Issue #59387 de OpenCode"
+     },
+     "url": "https://github.com/anomalyco/opencode/issues/59387"
+    }
+   ]
+  },
+  {
+   "id": "fix-ep2",
+   "label": {
+    "en": "Ep2",
+    "pt": "Ep. 2",
+    "es": "Ep. 2"
+   },
+   "published": "2026-11-06",
+   "tool": "OpenAI Agents SDK (Python)",
+   "title": "Your parallel MCP tool calls run one at a time (OpenAI Agents SDK 0.24)",
+   "video_url": "https://youtu.be/TVSMdMm1UZs",
+   "break_kind": "problem",
+   "break": {
+    "en": "Parallel MCP tool calls over streamable HTTP ran one at a time on 0.24.0 with mcp 2.3.0: four 3-second calls took 12.1 seconds.",
+    "pt": "Chamadas paralelas de ferramentas MCP por streamable HTTP rodavam uma de cada vez na 0.24.0 com mcp 2.3.0: quatro chamadas de 3 segundos levaram 12,1 segundos.",
+    "es": "Las llamadas paralelas a herramientas MCP por streamable HTTP se ejecutaban una por una en la 0.24.0 con mcp 2.3.0: cuatro llamadas de 3 segundos tardaron 12,1 segundos."
+   },
+   "fix": {
+    "en": "Update to OpenAI Agents SDK (Python) 0.25.0 or later. Its release notes say: \"MCP v2 Streamable HTTP supports concurrent requests.\"",
+    "pt": "Atualize para o OpenAI Agents SDK (Python) 0.25.0 ou posterior. As notas da versão v0.25.0 dizem: \"MCP v2 Streamable HTTP supports concurrent requests.\"",
+    "es": "Actualiza a OpenAI Agents SDK (Python) 0.25.0 o posterior. Las notas de la versión v0.25.0 dicen: \"MCP v2 Streamable HTTP supports concurrent requests.\""
+   },
+   "sources": [
+    {
+     "name": {
+      "en": "OpenAI Agents SDK v0.25.0 release notes",
+      "pt": "Notas da versão v0.25.0 do OpenAI Agents SDK",
+      "es": "Notas de la versión v0.25.0 de OpenAI Agents SDK"
+     },
+     "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.25.0"
+    },
+    {
+     "name": {
+      "en": "Issue #5474",
+      "pt": "Issue #5474",
+      "es": "Issue #5474"
+     },
+     "url": "https://github.com/openai/openai-agents-python/issues/5474"
+    }
+   ]
+  },
+  {
+   "id": "fix-ep3",
+   "label": {
+    "en": "Ep3",
+    "pt": "Ep. 3",
+    "es": "Ep. 3"
+   },
+   "published": "2026-11-13",
+   "tool": "OpenCode",
+   "title": "OpenCode 2.3.0 zombie processes piling up? 2-minute workaround (pin 2.2.7)",
+   "video_url": "https://youtu.be/PQZl1IdLlz4",
+   "break_kind": "problem",
+   "break": {
+    "en": "OpenCode 2.3.0 left finished shell commands behind as zombie processes on Linux.",
+    "pt": "O OpenCode 2.3.0 deixava comandos de shell já terminados como processos zumbis no Linux.",
+    "es": "OpenCode 2.3.0 dejaba los comandos de shell ya terminados como procesos zombis en Linux."
+   },
+   "fix": {
+    "en": "The episode's workaround was to pin 2.2.7 (npm i -g @opencode/cli@2.2.7) and restart the server. The bug was later fixed in 2.3.1: see Ep4.",
+    "pt": "A solução alternativa do episódio era fixar a 2.2.7 (npm i -g @opencode/cli@2.2.7) e reiniciar o servidor. O bug foi corrigido depois na 2.3.1: veja o Ep. 4.",
+    "es": "La solución provisional del episodio era fijar la 2.2.7 (npm i -g @opencode/cli@2.2.7) y reiniciar el servidor. El error se corrigió después en la 2.3.1: mira el Ep. 4."
+   },
+   "sources": [
+    {
+     "name": {
+      "en": "OpenCode issue #63817",
+      "pt": "Issue #63817 do OpenCode",
+      "es": "Issue #63817 de OpenCode"
+     },
+     "url": "https://github.com/anomalyco/opencode/issues/63817"
+    },
+    {
+     "name": {
+      "en": "Ep4 on this page",
+      "pt": "Ep. 4 nesta página",
+      "es": "Ep. 4 en esta página"
+     },
+     "url": "#fix-ep4"
+    }
+   ]
+  },
+  {
+   "id": "fix-ep4",
+   "label": {
+    "en": "Ep4",
+    "pt": "Ep. 4",
+    "es": "Ep. 4"
+   },
+   "published": "2026-11-19",
+   "tool": "OpenCode",
+   "title": "OpenCode Zombie Process Bug Fixed in 2.3.1: Our Test + What to Do",
+   "video_url": "https://youtu.be/lMNSXJPHBoE",
+   "break_kind": "problem",
+   "break": {
+    "en": "OpenCode 2.3.0 zombie processes on Linux: in our test, one server and six projects left 150 zombies.",
+    "pt": "Processos zumbis do OpenCode 2.3.0 no Linux: no nosso teste, um servidor e seis projetos deixaram 150 zumbis.",
+    "es": "Procesos zombis de OpenCode 2.3.0 en Linux: en nuestra prueba, un servidor y seis proyectos dejaron 150 zombis."
+   },
+   "fix": {
+    "en": "Update to OpenCode 2.3.1 or later and restart the server.",
+    "pt": "Atualize para o OpenCode 2.3.1 ou posterior e reinicie o servidor.",
+    "es": "Actualiza a OpenCode 2.3.1 o posterior y reinicia el servidor."
+   },
+   "sources": [
+    {
+     "name": {
+      "en": "OpenCode v2.3.1 release notes",
+      "pt": "Notas da versão v2.3.1 do OpenCode",
+      "es": "Notas de la versión v2.3.1 de OpenCode"
+     },
+     "url": "https://github.com/anomalyco/opencode/releases/tag/v2.3.1"
+    },
+    {
+     "name": {
+      "en": "OpenCode issue #63817",
+      "pt": "Issue #63817 do OpenCode",
+      "es": "Issue #63817 de OpenCode"
+     },
+     "url": "https://github.com/anomalyco/opencode/issues/63817"
+    }
+   ]
+  },
+  {
+   "id": "fix-ep5",
+   "label": {
+    "en": "Ep5",
+    "pt": "Ep. 5",
+    "es": "Ep. 5"
+   },
+   "published": "2026-11-27",
+   "tool": "Claude Code",
+   "title": "Claude Code Fixed Secret Saves: Check and Clean Your Old Files (60s)",
+   "video_url": "https://youtu.be/bi8qON_3HpQ",
+   "break_kind": "problem",
+   "break": {
+    "en": "Claude Code fixed the secret save in recent versions, but old settings files may still hold secrets (2.1.316 still saved the secret in our test).",
+    "pt": "O Claude Code corrigiu o salvamento de segredos nas versões recentes, mas arquivos de configuração antigos ainda podem conter segredos (a 2.1.316 ainda salvou o segredo no nosso teste).",
+    "es": "Claude Code corrigió el guardado de secretos en las versiones recientes, pero los archivos de configuración antiguos aún pueden contener secretos (la 2.1.316 todavía guardó el secreto en nuestra prueba)."
+   },
+   "fix": {
+    "en": "60-second check and cleanup: grep your settings files (for example ~/.claude/settings*.json and .claude/settings.local.json) for secret-looking strings, delete allow-list entries that hold a secret, rotate any real key that was exposed, and add .claude/settings.local.json to .gitignore.",
+    "pt": "Verificação e limpeza em 60 segundos: procure nos seus arquivos de configuração (por exemplo ~/.claude/settings*.json e .claude/settings.local.json) textos que pareçam segredos, apague as entradas da lista de permissões que contenham um segredo, troque qualquer chave real que tenha sido exposta e adicione .claude/settings.local.json ao .gitignore.",
+    "es": "Revisión y limpieza en 60 segundos: busca en tus archivos de configuración (por ejemplo ~/.claude/settings*.json y .claude/settings.local.json) textos que parezcan secretos, borra las entradas de la lista de permitidos que contengan un secreto, cambia cualquier clave real que haya quedado expuesta y añade .claude/settings.local.json a .gitignore."
+   },
+   "sources": [
+    {
+     "name": {
+      "en": "GitLab blog, Nov 11, 2026",
+      "pt": "Blog do GitLab, 11 de novembro de 2026",
+      "es": "Blog de GitLab, 11 de noviembre de 2026"
+     },
+     "url": "https://about.gitlab.com/blog/prevent-leaks-from-claude-code-dont-ask-again-file/"
+    }
+   ]
+  },
+  {
+   "id": "fix-ep6",
+   "label": {
+    "en": "Ep6",
+    "pt": "Ep. 6",
+    "es": "Ep. 6"
+   },
+   "published": "2026-12-04",
+   "tool": "Google Antigravity",
+   "title": "Antigravity Quota Draining Fast? What Google Says About Account Bans",
+   "video_url": "https://youtu.be/mO1l8r_fmyI",
+   "break_kind": "problem",
+   "break": {
+    "en": "Custom-agent requests \"draw quota at a higher rate\" than the default agent, a Google collaborator wrote.",
+    "pt": "Um colaborador do Google escreveu que as solicitações de agentes personalizados \"draw quota at a higher rate\" (consomem a cota a uma taxa maior) do que o agente padrão.",
+    "es": "Un colaborador de Google escribió que las solicitudes de agentes personalizados \"draw quota at a higher rate\" (consumen la cuota a un ritmo mayor) que el agente predeterminado."
+   },
+   "fix": {
+    "en": "On Nov 29, 2026, Google said on the issue that it had reverted the change: \"no update required on your end.\" If your quota still drains fast, issue #1886 is still open (checked Dec 9, 2026).",
+    "pt": "Em 29 de novembro de 2026, o Google disse na issue que tinha revertido a mudança: \"no update required on your end.\" Se a sua cota ainda acabar rápido, a issue #1886 continua aberta (verificado em 9 de dezembro de 2026).",
+    "es": "El 29 de noviembre de 2026, Google dijo en el issue que había revertido el cambio: \"no update required on your end.\" Si tu cuota sigue agotándose rápido, el issue #1886 sigue abierto (comprobado el 9 de diciembre de 2026)."
+   },
+   "sources": [
+    {
+     "name": {
+      "en": "Issue #1890, Google's revert comment (Nov 29, 2026)",
+      "pt": "Issue #1890, comentário de reversão do Google (29 de novembro de 2026)",
+      "es": "Issue #1890, comentario de reversión de Google (29 de noviembre de 2026)"
+     },
+     "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890#issuecomment-7270213103"
+    },
+    {
+     "name": {
+      "en": "Issue #1886",
+      "pt": "Issue #1886",
+      "es": "Issue #1886"
+     },
+     "url": "https://github.com/google-antigravity/antigravity-cli/issues/1886"
+    }
+   ]
+  },
+  {
+   "id": "fix-bonus-dec8",
+   "label": {
+    "en": "Bonus, Dec 8",
+    "pt": "Bônus, 8 de dezembro",
+    "es": "Extra, 8 de diciembre"
+   },
+   "published": "2026-12-08",
+   "tool": "Claude in Chrome",
+   "title": "Claude in Chrome Blocks Amazon? What We Know (and Don't)",
+   "video_url": "https://youtu.be/FuNnXcgLZCc",
+   "break_kind": "error",
+   "break": {
+    "en": "\"This site is not allowed due to safety restrictions.\""
+   },
+   "fix": {
+    "en": "No workaround: we did not reproduce this, and we found no public statement from Anthropic about it when we checked on Dec 8, 2026, 2:17 PM PT. Don't unpack, sideload or edit the extension to get around it.",
+    "pt": "Sem solução alternativa: não reproduzimos isso e não encontramos nenhuma declaração pública da Anthropic sobre o assunto quando verificamos em 8 de dezembro de 2026, às 14h17 (horário do Pacífico). Não descompacte, não instale por fora nem edite a extensão para contornar o bloqueio.",
+    "es": "Sin solución provisional: no lo reprodujimos y no encontramos ninguna declaración pública de Anthropic al respecto cuando lo comprobamos el 8 de diciembre de 2026 a las 14:17 (hora del Pacífico). No desempaquetes, no instales por fuera ni edites la extensión para saltarte el bloqueo."
+   },
+   "sources": [
+    {
+     "name": {
+      "en": "GitHub issue #114233 (user reports)",
+      "pt": "Issue #114233 do GitHub (relatos de usuários)",
+      "es": "Issue #114233 de GitHub (reportes de usuarios)"
+     },
+     "url": "https://github.com/anthropics/claude-code/issues/114233"
+    }
+   ]
+  }
+ ]
+}

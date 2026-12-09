@@ -6,7 +6,9 @@ content/daily-log/README.md), validates it, then, after build.py has written the
     site/new/index.html, above the release list, and a <link rel="alternate"> to the daily feed in its <head>
   - writes site/new/daily.xml (RSS 2.0, one item per day, linking to the day's dated anchor)
   - appends the section's styles to site/style.css
-Other locales' /new/ pages are not touched. Deadlines that have passed (before today in Pacific Time)
+  - inserts the "What Broke This Week: fixes" block (content/wbtw-fixes.json) above the daily log on English
+    /new/, and after the lede on pt-BR and es /new/; each episode entry gets its own anchor (e.g. #fix-ep6)
+The daily log itself stays English-only; only the WBTW fixes block is mirrored to pt-BR and es. Deadlines that have passed (before today in Pacific Time)
 are dropped from the Deadlines strip at build time; set DAILY_LOG_TODAY=YYYY-MM-DD to preview another date.
 """
 import os, re, json, glob, html
@@ -149,19 +151,117 @@ def feed_xml(days, base):
 </rss>
 """
 
+# ---- "What Broke This Week: fixes" block (English, pt-BR and es /new/) ----
+# Data: content/wbtw-fixes.json. One entry per published episode; each entry's "id" is its anchor on /new/
+# (for example /new/#fix-ep6). To register a new episode, add an entry (see content/WBTW-FIXES.md).
+WBTW_FILE = os.path.join(HERE, "content", "wbtw-fixes.json")
+WBTW_LOCALES = {"": "en", "pt/": "pt", "es/": "es"}
+WBTW_ID_RE = re.compile(r"^fix-[a-z0-9]+(-[a-z0-9]+)*$")
+WBTW_LABELS = {
+    "en": {"error": "Error", "problem": "Problem", "fix": "Fix", "watch": "Watch the episode", "source": "Source", "sources": "Sources", "permalink": "Permalink"},
+    "pt": {"error": "Erro", "problem": "Problema", "fix": "Correção", "watch": "Assista ao episódio", "source": "Fonte", "sources": "Fontes", "permalink": "Link permanente"},
+    "es": {"error": "Error", "problem": "Problema", "fix": "Solución", "watch": "Mira el episodio", "source": "Fuente", "sources": "Fuentes", "permalink": "Enlace permanente"},
+}
+MONTHS_PT = ["janeiro","fevereiro","março","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro"]
+MONTHS_ES = ["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"]
+
+def wbtw_date(d, lang):
+    if lang == "pt": return f"{d.day} de {MONTHS_PT[d.month-1]} de {d.year}"
+    if lang == "es": return f"{d.day} de {MONTHS_ES[d.month-1]} de {d.year}"
+    return mdy(d)
+
+def load_wbtw():
+    if not os.path.exists(WBTW_FILE): return None
+    raw = open(WBTW_FILE, encoding="utf-8").read()
+    low = raw.lower()
+    if "surroach" in low: raise ValueError("wbtw-fixes.json: personal surname must not appear on the site")
+    if "stripe" in low: raise ValueError("wbtw-fixes.json: must not mention Stripe")
+    if "utm_" in low: raise ValueError("wbtw-fixes.json: no tracking parameters in links")
+    d = json.loads(raw)
+    langs = ("en", "pt", "es")
+    for k in ("heading", "intro"):
+        for L in langs:
+            if not str(d.get(k, {}).get(L, "")).strip(): raise ValueError(f'wbtw-fixes.json: "{k}" needs "{L}"')
+    seen = set()
+    for i, ep in enumerate(d.get("episodes", []), 1):
+        a = ep.get("id", "")
+        if not WBTW_ID_RE.match(a): raise ValueError(f'wbtw-fixes.json entry {i}: "id" must look like "fix-ep7"')
+        if a in seen: raise ValueError(f"wbtw-fixes.json entry {i}: duplicate id {a}")
+        seen.add(a)
+        if not ISO_RE.match(ep.get("published", "")): raise ValueError(f'wbtw-fixes.json {a}: "published" must be YYYY-MM-DD')
+        iso_date(ep["published"])
+        if ep.get("break_kind") not in ("error", "problem"): raise ValueError(f'wbtw-fixes.json {a}: "break_kind" must be "error" or "problem"')
+        for k in ("label", "break", "fix"):
+            v = ep.get(k, {})
+            if not isinstance(v, dict) or not str(v.get("en", "")).strip(): raise ValueError(f'wbtw-fixes.json {a}: "{k}" needs "en"')
+            # pt/es are optional: a missing one falls back to English (use this for exact English error strings)
+        if not str(ep.get("tool", "")).strip(): raise ValueError(f'wbtw-fixes.json {a}: "tool" is required')
+        v = ep.get("video_url", "")
+        if not (v.startswith("https://youtu.be/") or v.startswith("https://www.youtube.com/")):
+            raise ValueError(f'wbtw-fixes.json {a}: "video_url" must be an https YouTube link')
+        for src in ep.get("sources", []):
+            u = src.get("url", "")
+            if not (u.startswith("https://") or (u.startswith("#") and u[1:] in {x.get("id") for x in d["episodes"]})):
+                raise ValueError(f"wbtw-fixes.json {a}: source url must be https or an anchor of another entry here")
+            if not str(src.get("name", {}).get("en", "")).strip(): raise ValueError(f'wbtw-fixes.json {a}: source "name" needs "en"')
+    return d
+
+def wbtw_t(v, lang): return v.get(lang) or v["en"]
+
+def wbtw_html(d, lang):
+    L = WBTW_LABELS[lang]
+    out = ['<section class="dl wbtw" id="wbtw-fixes" aria-labelledby="wbtw-fixes-h">',
+           f'<h2 id="wbtw-fixes-h">{e(wbtw_t(d["heading"], lang))}</h2>',
+           f'<p class="muted"><small>{e(wbtw_t(d["intro"], lang))}</small></p>',
+           '<ul class="wbtw-list">']
+    for ep in d["episodes"]:
+        a = ep["id"]
+        pub = iso_date(ep["published"])
+        kind = L[ep["break_kind"]]
+        links = [f'<a href="{e(ep["video_url"])}" rel="noopener" target="_blank">{e(L["watch"])}</a>']
+        srcs = []
+        for src in ep.get("sources", []):
+            ext = ' rel="noopener" target="_blank"' if src["url"].startswith("https://") else ""
+            srcs.append(f'<a href="{e(src["url"])}"{ext}>{e(wbtw_t(src["name"], lang))}</a>')
+        out.append(
+            f'<li class="wbtw-ep" id="{a}">'
+            f'<p class="wbtw-head"><b>{e(wbtw_t(ep["label"], lang))}</b> · {e(ep["tool"])} · <time datetime="{pub.isoformat()}">{wbtw_date(pub, lang)}</time>'
+            f' <a class="dl-perma" href="#{a}">{e(L["permalink"])}</a></p>'
+            f'<p><b>{e(kind)}:</b> {e(wbtw_t(ep["break"], lang))}</p>'
+            f'<p><b>{e(L["fix"])}:</b> {e(wbtw_t(ep["fix"], lang))}</p>'
+            f'<p><small>{" · ".join(links + ([f'{e(L["sources"] if len(srcs) > 1 else L["source"])}: ' + " · ".join(srcs)] if srcs else []))}</small></p></li>')
+    out += ['</ul>', '</section>']
+    return "\n".join(out)
+
+WBTW_CSS = """
+.wbtw-list{list-style:none;padding:0;margin:6px 0 0}.wbtw-ep{border-top:1px solid #e3e3e3;padding:8px 0 4px;scroll-margin-top:12px}.wbtw-ep p{margin:3px 0}.wbtw-head{font-size:1.02rem}
+"""
+
 def build(out, base, uc_titles):
     days = load(uc_titles)
-    if not days: return
-    page = os.path.join(out, "new", "index.html")
-    s = open(page, encoding="utf-8").read()
-    feed_link = f'<link rel="alternate" type="application/rss+xml" title="Tool Use Cases" href="{base}feed.xml">'
-    assert feed_link in s, "daily_log: /new/ <head> changed; update the feed link insertion in daily_log.build"
-    s = s.replace(feed_link, feed_link + f'<link rel="alternate" type="application/rss+xml" title="{e(FEED_TITLE)}" href="{base}{FEED_PATH}">', 1)
-    anchor = re.search(r'<h1>New releases &amp; trending</h1><p class="lede">.*?</p>\n', s)
-    assert anchor, "daily_log: /new/ layout changed; update the section insertion point in daily_log.build"
-    s = s[:anchor.end()] + section_html(days, today_pt(), uc_titles, base) + "\n" + s[anchor.end():]
-    open(page, "w", encoding="utf-8").write(s)
-    open(os.path.join(out, FEED_PATH), "w", encoding="utf-8").write(feed_xml(days, base))
+    if days:
+      page = os.path.join(out, "new", "index.html")
+      s = open(page, encoding="utf-8").read()
+      feed_link = f'<link rel="alternate" type="application/rss+xml" title="Tool Use Cases" href="{base}feed.xml">'
+      assert feed_link in s, "daily_log: /new/ <head> changed; update the feed link insertion in daily_log.build"
+      s = s.replace(feed_link, feed_link + f'<link rel="alternate" type="application/rss+xml" title="{e(FEED_TITLE)}" href="{base}{FEED_PATH}">', 1)
+      anchor = re.search(r'<h1>New releases &amp; trending</h1><p class="lede">.*?</p>\n', s)
+      assert anchor, "daily_log: /new/ layout changed; update the section insertion point in daily_log.build"
+      s = s[:anchor.end()] + section_html(days, today_pt(), uc_titles, base) + "\n" + s[anchor.end():]
+      open(page, "w", encoding="utf-8").write(s)
+      open(os.path.join(out, FEED_PATH), "w", encoding="utf-8").write(feed_xml(days, base))
+    # What Broke This Week fixes: above the daily log in English, after the lede on pt-BR and es /new/.
+    w = load_wbtw()
+    if w and w.get("episodes"):
+        for prefix, lang in WBTW_LOCALES.items():
+            p = os.path.join(out, prefix, "new", "index.html")
+            if not os.path.exists(p): continue
+            t = open(p, encoding="utf-8").read()
+            m = re.search(r'<h1>.*?</h1><p class="lede">.*?</p>\n', t, re.S)
+            assert m, f"daily_log: /{prefix}new/ layout changed; update the WBTW fixes insertion point"
+            t = t[:m.end()] + wbtw_html(w, lang) + "\n" + t[m.end():]
+            open(p, "w", encoding="utf-8").write(t)
     css = os.path.join(out, "style.css")
     c = open(css, encoding="utf-8").read()
     if ".dl{" not in c: open(css, "a", encoding="utf-8").write(CSS)
+    if w and w.get("episodes") and ".wbtw-list{" not in c: open(css, "a", encoding="utf-8").write(WBTW_CSS)
