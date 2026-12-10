@@ -40,6 +40,88 @@
    "checked": "10:21 AM",
    "test": "If you run self-hosted managed agents, test pausing one agent and confirm which work still continues during a pause before you rely on it as a kill switch.",
    "use_case": "best-ai-for-agent-frameworks"
+  },
+  {
+   "type": "New release",
+   "tool": "FLUX 3.1 Video",
+   "what": "Black Forest Labs announced FLUX 3.1 Video on Dec 9, 2026: reference-to-video that combines images, video clips and audio in one request and generates video with sound. It is available through the BFL API at launch.",
+   "source_name": "Black Forest Labs: FLUX 3.1 Video (Dec 9, 2026)",
+   "source_url": "https://bfl.ai/blog/flux-3-1-video",
+   "checked": "10:42 PM",
+   "test": "Read the BFL API docs, then try one short shot with one to three references and say in the prompt what each contributes. BFL lists very long videos, many references and action-heavy scenes as still harder.",
+   "use_case": "best-ai-for-video-youtube"
+  },
+  {
+   "type": "New release",
+   "tool": "HappyWan",
+   "what": "Alibaba's Dec 8, 2026 post announces HappyWan, a video model for clips up to 45 seconds in one pass with up to 70 reference inputs (images, video, audio). It is available in Model Studio, Qwen Cloud and happywan.com.",
+   "source_name": "Alibaba Cloud Community: HappyWan announcement (Dec 8, 2026)",
+   "source_url": "https://www.alibabacloud.com/blog/alibabas-new-video-model-can-generate-up-to-50%25-longer-outputs_603855",
+   "checked": "10:42 PM",
+   "test": "Try one short clip in Model Studio before planning a 45-second one. \"World's first\" and the 50% longer claim are Alibaba's own comparisons, not something we tested.",
+   "use_case": "best-ai-for-video-youtube"
+  },
+  {
+   "type": "New release",
+   "tool": "Cohere Transcribe 2",
+   "what": "Cohere's blog post dated Dec 7, 2026 introduces open-weight Transcribe 2 (2B) and Transcribe 2 Nano (450M) under Apache 2.0: 14 languages, word-level timestamps, automatic language detection and verbatim or clean transcripts.",
+   "source_name": "Cohere blog: Introducing Transcribe 2 (Dec 7, 2026)",
+   "source_url": "https://cohere.com/blog/transcribe-2",
+   "checked": "10:42 PM",
+   "test": "Use model cohere-transcribe-2.0 or cohere-transcribe-2.0-nano. Set response_format to verbose_json for word timestamps. Cohere's docs say files over 25MB need splitting and the models do not identify speakers.",
+   "use_case": "best-ai-for-meeting-notes"
+  },
+  {
+   "type": "Deadline",
+   "tool": "Lyria RealTime",
+   "what": "Google's Dec 8, 2026 notice: lyria-realtime-exp and the Live Music API (BidiGenerateMusic, live.music.connect) shut down on Dec 15, 2026. Requests will not reroute; sessions fail with WebSocket close errors and REST calls return 4xx.",
+   "source_name": "Gemini API release notes: Lyria RealTime deprecation (Dec 8, 2026)",
+   "source_url": "https://ai.google.dev/gemini-api/docs/changelog",
+   "checked": "10:42 PM",
+   "test": "Remove or disable Live Music API and live.music.connect calls before Dec 15. Google lists no real-time replacement; for non-real-time music use lyria-3.5 or lyria-3-clip-preview.",
+   "use_case": "best-ai-for-music",
+   "deadlines": [
+    {
+     "date": "2026-12-15",
+     "label": "lyria-realtime-exp and Live Music API shut down"
+    }
+   ]
+  },
+  {
+   "type": "New release",
+   "tool": "Nano Banana 3",
+   "what": "Google introduced Nano Banana 3 on Dec 8, 2026: object selection and editing, layer splitting, transparent backgrounds and SVG output. In the Gemini API it is gemini-nano-banana-3, on the paid tier only.",
+   "source_name": "Google blog: Nano Banana 3 (Dec 8, 2026)",
+   "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+   "checked": "10:42 PM",
+   "test": "With a paid Gemini API key, call gemini-nano-banana-3 and test transparent PNG or layer output on your own assets. Google says gemini-nano-banana-2.1 remains available with no shutdown date announced.",
+   "use_case": "best-ai-image-generation"
+  },
+  {
+   "type": "New release",
+   "tool": "Midjourney V9",
+   "what": "Dec 9, 2026: V9 became Midjourney's default version, with longer prompts, a Thinking mode (--thinking), a 4K upscaler that replaces the Subtle and Creative upscalers, and --tile x / --tile y for one-direction patterns.",
+   "source_name": "Midjourney updates: Version 9 (Dec 9, 2026)",
+   "source_url": "https://www.midjourney.com/updates",
+   "checked": "10:42 PM",
+   "test": "Re-run a few saved prompts to see how V9 differs, and set the version dropdown or --v if you need V8.2. Midjourney's docs say edits on V9 images use the V8.2 Edit Model, so edited results are V8.2 images.",
+   "use_case": "best-ai-image-generation"
+  },
+  {
+   "type": "New release",
+   "tool": "Muse Ember 1.1",
+   "what": "Meta's Dec 8, 2026 post: Muse Ember 1.1 (muse-ember-1.1) is on the Meta Model API and Muse Code. Free through Dec 15, then $0.07 per million input and $0.35 per million output tokens, with no long-context premium.",
+   "source_name": "Meta: Muse Ember 1.1 (Dec 8, 2026)",
+   "source_url": "https://research.meta.ai/blog/muse-ember-1-1",
+   "checked": "10:42 PM",
+   "test": "Meta's docs say moving from muse-ember-1.0 is a model ID change. Run your own subagent tasks on both before the free period ends; the benchmark and cost figures in the post are Meta's own.",
+   "use_case": "best-ai-for-agent-frameworks",
+   "deadlines": [
+    {
+     "date": "2026-12-15",
+     "label": "Muse Ember 1.1 free period ends (Meta: \"Free through December 15\")"
+    }
+   ]
   }
  ]
 }
