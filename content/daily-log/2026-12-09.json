@@ -122,6 +122,16 @@
      "label": "Muse Ember 1.1 free period ends (Meta: \"Free through December 15\")"
     }
    ]
+  },
+  {
+   "type": "New release",
+   "tool": "Ideogram 4.6 Dev",
+   "what": "Dec 9, 2026, 8:59 AM PT: Ideogram released Ideogram 4.6 Dev, its open-weights release for precise image editing. The weights are under the Ideogram Non-Commercial Model Agreement, which allows commercial use only while annual revenue is under US$1M.",
+   "source_name": "Ideogram: Ideogram 4.6 Dev model page (released Dec 9, 2026)",
+   "source_url": "https://ideogram.ai/models/4.6-dev/",
+   "checked": "11:02 PM",
+   "test": "Read the weights license (the Ideogram Non-Commercial Model Agreement) before commercial use: it also counts an employer or client's revenue, bars offering the model as an API or hosting service for commercial use, and lets Ideogram change the terms. The quantized fp8 and nf4 weights fit on one 24 GB GPU; nf4 needs an NVIDIA or AMD GPU.",
+   "use_case": "best-ai-image-generation"
   }
  ]
 }
