@@ -239,6 +239,71 @@
    ]
   },
   {
+   "id": "fix-ep7",
+   "label": {
+    "en": "Ep7",
+    "pt": "Ep. 7",
+    "es": "Ep. 7"
+   },
+   "published": "2026-12-11",
+   "tool": "ChatGPT",
+   "title": "ChatGPT Usage Limit Reached? What OpenAI Published + This Week's Model Shutdowns",
+   "video_url": "https://youtu.be/XhnPCMfKUdk",
+   "break_kind": "problem",
+   "break": {
+    "en": "ChatGPT says you reached your usage limit. OpenAI does not publish a simple message count for Plus: its Plus help page says Plus \"may include usage limits such as message caps,\" with no number.",
+    "pt": "O ChatGPT diz que você atingiu seu limite de uso. A OpenAI não publica uma contagem simples de mensagens para o Plus: a página de ajuda do Plus diz que o Plus \"may include usage limits such as message caps\" (pode incluir limites de uso, como limites de mensagens), sem número.",
+    "es": "ChatGPT dice que alcanzaste tu límite de uso. OpenAI no publica un número simple de mensajes para Plus: la página de ayuda de Plus dice que Plus \"may include usage limits such as message caps\" (puede incluir límites de uso, como límites de mensajes), sin cifra."
+   },
+   "fix": {
+    "en": "Free steps first: use Instant chat when the task allows (OpenAI says it \"will not draw from your usage\"); pick a lower reasoning effort (OpenAI: a useful starting point \"to make your allowance go further\"; \"Fast mode usually uses more of your included allowance\"); shorten the work (OpenAI: \"Limit the number of MCP servers you use\"); don't spend a banked reset early (you can use one only when at least one allowance it covers has less than 80% remaining); and check Settings → Usage for which limit you hit and when it resets. OpenAI's help article on the shared ChatGPT + Codex allowance still says \"Starting in December\" (checked Dec 12, 2026).",
+    "pt": "Primeiro, os passos gratuitos: use o Instant chat quando a tarefa permitir (a OpenAI diz que ele \"will not draw from your usage\", ou seja, não consome seu uso); escolha um nível de raciocínio mais baixo (OpenAI: um bom ponto de partida \"to make your allowance go further\", para fazer sua cota render mais; \"Fast mode usually uses more of your included allowance\", o modo Fast costuma consumir mais da cota incluída); encurte o trabalho (OpenAI: \"Limit the number of MCP servers you use\", limite o número de servidores MCP que você usa); não gaste cedo um reset guardado (você só pode usar um quando pelo menos uma das cotas que ele cobre tiver menos de 80% restante); e confira em Settings → Usage qual limite você atingiu e quando ele é reiniciado. O artigo de ajuda da OpenAI sobre a cota compartilhada entre ChatGPT e Codex ainda diz \"Starting in December\" (verificado em 12 de dezembro de 2026).",
+    "es": "Primero, los pasos gratuitos: usa Instant chat cuando la tarea lo permita (OpenAI dice que \"will not draw from your usage\", es decir, no consume tu uso); elige un nivel de razonamiento más bajo (OpenAI: un buen punto de partida \"to make your allowance go further\", para que tu asignación rinda más; \"Fast mode usually uses more of your included allowance\", el modo Fast suele consumir más de la asignación incluida); acorta el trabajo (OpenAI: \"Limit the number of MCP servers you use\", limita la cantidad de servidores MCP que usas); no gastes antes de tiempo un reinicio guardado (solo puedes usar uno cuando al menos una de las asignaciones que cubre tenga menos del 80% restante); y revisa en Settings → Usage qué límite alcanzaste y cuándo se reinicia. El artículo de ayuda de OpenAI sobre la asignación compartida entre ChatGPT y Codex todavía dice \"Starting in December\" (comprobado el 12 de diciembre de 2026)."
+   },
+   "sources": [
+    {
+     "name": {
+      "en": "OpenAI help, ChatGPT and Codex usage limits",
+      "pt": "Ajuda da OpenAI, limites de uso do ChatGPT e do Codex",
+      "es": "Ayuda de OpenAI, límites de uso de ChatGPT y Codex"
+     },
+     "url": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits"
+    },
+    {
+     "name": {
+      "en": "OpenAI help, What is ChatGPT Plus?",
+      "pt": "Ajuda da OpenAI, O que é o ChatGPT Plus?",
+      "es": "Ayuda de OpenAI, ¿Qué es ChatGPT Plus?"
+     },
+     "url": "https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus"
+    },
+    {
+     "name": {
+      "en": "OpenAI help, Managing usage with GPT-6 Astra in Work and Codex",
+      "pt": "Ajuda da OpenAI, Gerenciando o uso com o GPT-6 Astra no Work e no Codex",
+      "es": "Ayuda de OpenAI, Gestión del uso con GPT-6 Astra en Work y Codex"
+     },
+     "url": "https://help.openai.com/en/articles/20001516-managing-usage-with-gpt-6-astra-in-work-and-codex"
+    },
+    {
+     "name": {
+      "en": "OpenAI help, How resets work in Codex",
+      "pt": "Ajuda da OpenAI, Como funcionam os resets no Codex",
+      "es": "Ayuda de OpenAI, Cómo funcionan los reinicios en Codex"
+     },
+     "url": "https://help.openai.com/en/articles/20001498-how-resets-work-in-codex"
+    },
+    {
+     "name": {
+      "en": "OpenAI, Codex pricing guide",
+      "pt": "OpenAI, guia de preços do Codex",
+      "es": "OpenAI, guía de precios de Codex"
+     },
+     "url": "https://learn.chatgpt.com/docs/pricing"
+    }
+   ]
+  },
+  {
    "id": "fix-bonus-dec8",
    "label": {
     "en": "Bonus, Dec 8",
