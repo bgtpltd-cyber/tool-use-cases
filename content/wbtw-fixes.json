@@ -333,6 +333,242 @@
      "url": "https://github.com/anthropics/claude-code/issues/114233"
     }
    ]
+  },
+  {
+   "id": "fix-codex-merge-usage",
+   "label": {
+    "en": "Breaking, Dec 17",
+    "pt": "Urgente, 17 de dezembro",
+    "es": "Urgente, 17 de diciembre"
+   },
+   "published": "2026-12-17",
+   "tool": "OpenAI Codex",
+   "title": "Codex Weekly Usage Down After the ChatGPT Merge? What Users Report",
+   "video_url": "https://youtu.be/6TvoJla_OcQ",
+   "break_kind": "problem",
+   "break": {
+    "en": "Follow-up to Episode 7. On Dec 14, 2026, OpenAI's changelog said that on Plus, Pro and Business, ChatGPT and Codex now share a usage allowance. Since then, Codex users have posted local logs saying the same weekly-usage percentage covers far fewer tokens, and that their weekly reset moved several days early. Sources only: we did not reproduce this, and as of our check on Dec 17, 2026, we found no reply from OpenAI on these issues and no published fix.",
+    "pt": "Continuação do Episódio 7. Em 14 de dezembro de 2026, o changelog da OpenAI disse que, nos planos Plus, Pro e Business, o ChatGPT e o Codex agora compartilham uma cota de uso. Desde então, usuários do Codex publicaram logs locais dizendo que a mesma porcentagem de uso semanal cobre bem menos tokens e que o reinício semanal deles foi antecipado em vários dias. Apenas fontes: não reproduzimos isso e, na nossa verificação de 17 de dezembro de 2026, não encontramos resposta da OpenAI nessas issues nem correção publicada.",
+    "es": "Continuación del Episodio 7. El 14 de diciembre de 2026, el changelog de OpenAI dijo que, en los planes Plus, Pro y Business, ChatGPT y Codex ahora comparten una cuota de uso. Desde entonces, usuarios de Codex han publicado registros locales que dicen que el mismo porcentaje de uso semanal cubre muchos menos tokens y que su reinicio semanal se adelantó varios días. Solo fuentes: no lo reprodujimos y, en nuestra comprobación del 17 de diciembre de 2026, no encontramos respuesta de OpenAI en esas issues ni una solución publicada."
+   },
+   "fix": {
+    "en": "Next steps for Codex users: (1) Open Settings → Usage and note your weekly percentage and next reset date. (2) Check your local Codex session logs under ~/.codex (not auth.json) and compare the tokens used to reach the same weekly percentage before and after the merge, skipping repeated copies of the same reading. (3) OpenAI says lower reasoning effort is a useful starting point \"to make your allowance go further\"; Fast mode can use more. Text chats on Instant don't count toward the shared allowance. (4) If Codex runs long background commands, look for repeated polling turns in your logs. (5) Watch issue #68137 for an answer from OpenAI. See also #fix-ep7.",
+    "pt": "Próximos passos para usuários do Codex: (1) Abra Settings → Usage e anote sua porcentagem semanal e a próxima data de reinício. (2) Confira seus logs de sessão locais do Codex em ~/.codex (não o auth.json) e compare os tokens usados para chegar à mesma porcentagem semanal antes e depois da unificação, ignorando cópias repetidas da mesma leitura. (3) A OpenAI diz que reduzir o nível de raciocínio é um bom ponto de partida \"to make your allowance go further\"; o modo Fast pode usar mais. Conversas de texto no Instant não contam para a cota compartilhada. (4) Se o Codex executa comandos longos em segundo plano, procure turnos repetidos de polling nos seus logs. (5) Acompanhe a issue #68137 para ver uma resposta da OpenAI. Veja também #fix-ep7.",
+    "es": "Próximos pasos para usuarios de Codex: (1) Abre Settings → Usage y anota tu porcentaje semanal y la próxima fecha de reinicio. (2) Revisa tus registros de sesión locales de Codex en ~/.codex (no auth.json) y compara los tokens usados para llegar al mismo porcentaje semanal antes y después de la unificación, omitiendo copias repetidas de la misma lectura. (3) OpenAI dice que bajar el nivel de razonamiento es un buen punto de partida \"to make your allowance go further\"; el modo Fast puede usar más. Los chats de texto en Instant no cuentan para la cuota compartida. (4) Si Codex ejecuta comandos largos en segundo plano, busca turnos repetidos de polling en tus registros. (5) Sigue la issue #68137 para ver una respuesta de OpenAI. Consulta también #fix-ep7."
+   },
+   "sources": [
+    {
+     "name": {
+      "en": "User report, Codex weekly usage after Chat/Work merge (#68137)",
+      "pt": "Relato de usuário, uso semanal do Codex após a unificação de Chat/Work (#68137)",
+      "es": "Reporte de usuario, uso semanal de Codex tras la unificación de Chat/Work (#68137)"
+     },
+     "url": "https://github.com/openai/codex/issues/68137"
+    },
+    {
+     "name": {
+      "en": "User report, Windows desktop (#68279)",
+      "pt": "Relato de usuário, desktop Windows (#68279)",
+      "es": "Reporte de usuario, escritorio Windows (#68279)"
+     },
+     "url": "https://github.com/openai/codex/issues/68279"
+    },
+    {
+     "name": {
+      "en": "OpenAI Help Center, Understanding ChatGPT and Codex shared usage limits",
+      "pt": "Central de Ajuda da OpenAI, limites de uso compartilhados do ChatGPT e do Codex",
+      "es": "Centro de ayuda de OpenAI, límites de uso compartidos de ChatGPT y Codex"
+     },
+     "url": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits"
+    },
+    {
+     "name": {
+      "en": "OpenAI Help Center, Managing usage with GPT-6 Astra (lower effort tip)",
+      "pt": "Central de Ajuda da OpenAI, gerenciando o uso com o GPT-6 Astra (dica de menor esforço)",
+      "es": "Centro de ayuda de OpenAI, gestión del uso con GPT-6 Astra (consejo de menor esfuerzo)"
+     },
+     "url": "https://help.openai.com/en/articles/20001516-managing-usage-with-gpt-6-astra-in-chatgpt-and-codex"
+    },
+    {
+     "name": {
+      "en": "ChatGPT changelog, Dec 14, 2026",
+      "pt": "Changelog do ChatGPT, 14 de dezembro de 2026",
+      "es": "Changelog de ChatGPT, 14 de diciembre de 2026"
+     },
+     "url": "https://learn.chatgpt.com/docs/changelog"
+    },
+    {
+     "name": {
+      "en": "Episode 7 free steps",
+      "pt": "Passos gratuitos do Episódio 7",
+      "es": "Pasos gratuitos del Episodio 7"
+     },
+     "url": "#fix-ep7"
+    }
+   ]
+  },
+  {
+   "id": "fix-ep8",
+   "label": {
+    "en": "Ep8",
+    "pt": "Ep. 8",
+    "es": "Ep. 8"
+   },
+   "published": "2026-12-18",
+   "tool": "Ollama + Gemma 4 E2B",
+   "title": "Hit your AI limit? Run a free AI on your own computer, no account",
+   "video_url": "https://youtu.be/TQV6d_SjgIQ",
+   "break_kind": "problem",
+   "break": {
+    "en": "You hit your AI usage limit, or you don't want to create an account. A small model can run free on your own computer.",
+    "pt": "Você atingiu seu limite de uso de IA ou não quer criar uma conta. Um modelo pequeno pode rodar de graça no seu próprio computador.",
+    "es": "Llegaste a tu límite de uso de IA o no quieres crear una cuenta. Un modelo pequeño puede ejecutarse gratis en tu propia computadora."
+   },
+   "fix": {
+    "en": "Install Ollama. Mac or Linux: curl -fsSL https://ollama.com/install.sh | sh . Windows: irm https://ollama.com/install.ps1 | iex (or the installer at https://ollama.com/download). Then run the model: ollama run gemma4:e2b . To keep it local-only: OLLAMA_NO_CLOUD=1 (or {\"disable_ollama_cloud\": true} in ~/.ollama/server.json), then restart Ollama. We timed Gemma 4 E2B on an 8-core CPU server with 16 GB RAM and no GPU (Ollama v0.40.22): about 20–24 seconds per ~90-word email after loading. Slower and weaker than ChatGPT or Claude, but free and private.",
+    "pt": "Instale o Ollama. Mac ou Linux: curl -fsSL https://ollama.com/install.sh | sh . Windows: irm https://ollama.com/install.ps1 | iex (ou o instalador em https://ollama.com/download). Depois rode o modelo: ollama run gemma4:e2b . Para manter tudo só local: OLLAMA_NO_CLOUD=1 (ou {\"disable_ollama_cloud\": true} em ~/.ollama/server.json) e reinicie o Ollama. Cronometramos o Gemma 4 E2B em um servidor com CPU de 8 núcleos, 16 GB de RAM e sem GPU (Ollama v0.40.22): cerca de 20–24 segundos por e-mail de ~90 palavras depois de carregar. Mais lento e mais fraco que o ChatGPT ou o Claude, mas gratuito e privado.",
+    "es": "Instala Ollama. Mac o Linux: curl -fsSL https://ollama.com/install.sh | sh . Windows: irm https://ollama.com/install.ps1 | iex (o el instalador en https://ollama.com/download). Luego ejecuta el modelo: ollama run gemma4:e2b . Para mantenerlo solo local: OLLAMA_NO_CLOUD=1 (o {\"disable_ollama_cloud\": true} en ~/.ollama/server.json) y reinicia Ollama. Cronometramos Gemma 4 E2B en un servidor con CPU de 8 núcleos, 16 GB de RAM y sin GPU (Ollama v0.40.22): unos 20–24 segundos por correo de ~90 palabras después de cargar. Más lento y menos potente que ChatGPT o Claude, pero gratis y privado."
+   },
+   "sources": [
+    {
+     "name": {
+      "en": "Ollama download",
+      "pt": "Download do Ollama",
+      "es": "Descarga de Ollama"
+     },
+     "url": "https://ollama.com/download"
+    },
+    {
+     "name": {
+      "en": "Ollama FAQ (runs locally; disable cloud features)",
+      "pt": "FAQ do Ollama (roda localmente; desativar recursos de nuvem)",
+      "es": "Preguntas frecuentes de Ollama (se ejecuta localmente; desactivar funciones en la nube)"
+     },
+     "url": "https://docs.ollama.com/faq"
+    },
+    {
+     "name": {
+      "en": "Gemma 4 on Ollama (gemma4:e2b)",
+      "pt": "Gemma 4 no Ollama (gemma4:e2b)",
+      "es": "Gemma 4 en Ollama (gemma4:e2b)"
+     },
+     "url": "https://ollama.com/library/gemma4"
+    },
+    {
+     "name": {
+      "en": "Best AI for running local models",
+      "pt": "Melhores IAs para rodar modelos locais",
+      "es": "Mejores IA para ejecutar modelos locales"
+     },
+     "url": "https://tools.lalipublications.com/use-cases/best-ai-for-running-local-models/"
+    }
+   ]
+  },
+  {
+   "id": "fix-claude-56-structured-outputs",
+   "label": {
+    "en": "Breaking, Dec 24",
+    "pt": "Urgente, 24 de dezembro",
+    "es": "Urgente, 24 de diciembre"
+   },
+   "published": "2026-12-24",
+   "tool": "Claude Opus 5.6 and Sonnet 5.6 (Structured Outputs v2)",
+   "title": "Claude 5.6 JSON Not Guaranteed Anymore? What Anthropic Says About schema_enforcement_failed",
+   "video_url": "https://youtu.be/-cyo64BJQc4",
+   "break_kind": "problem",
+   "break": {
+    "en": "On Dec 21, 2026, Anthropic's changelog said Claude Opus 5.6 and Claude Sonnet 5.6 use Structured Outputs v2: \"the API no longer guarantees that a response matches your schema. This applies to JSON outputs and strict tool use.\" On the Claude API a failed response can come back as HTTP 200 with stop_reason \"schema_enforcement_failed\"; on Amazon Bedrock it is an HTTP 400 error for now. Anthropic says you are billed for the response. Sources only: we did not reproduce this on the live API.",
+    "pt": "Em 21 de dezembro de 2026, o changelog da Anthropic disse que o Claude Opus 5.6 e o Claude Sonnet 5.6 usam Structured Outputs v2: \"the API no longer guarantees that a response matches your schema. This applies to JSON outputs and strict tool use.\" Na API da Claude, uma resposta com falha pode voltar como HTTP 200 com stop_reason \"schema_enforcement_failed\"; no Amazon Bedrock, por enquanto, é um erro HTTP 400. A Anthropic diz que a resposta é cobrada. Apenas fontes: não reproduzimos isso na API real.",
+    "es": "El 21 de diciembre de 2026, el changelog de Anthropic dijo que Claude Opus 5.6 y Claude Sonnet 5.6 usan Structured Outputs v2: \"the API no longer guarantees that a response matches your schema. This applies to JSON outputs and strict tool use.\" En la API de Claude, una respuesta fallida puede volver como HTTP 200 con stop_reason \"schema_enforcement_failed\"; en Amazon Bedrock, por ahora, es un error HTTP 400. Anthropic dice que se cobra la respuesta. Solo fuentes: no lo reprodujimos en la API real."
+   },
+   "fix": {
+    "en": "Workaround based on Anthropic's documented steps. (1) Check the stop reason first. Anthropic's rule: \"Use a JSON output only at end_turn, and run tool calls only at tool_use.\" In code: parse JSON only if response.stop_reason == \"end_turn\"; run a strict tool call only if response.stop_reason == \"tool_use\". (2) If it is \"schema_enforcement_failed\", discard the response, don't run its tool calls, and leave it out of your conversation history. (3) Retry from your own code, a limited number of times; server tools might have run already and can run again. On Bedrock, catch the HTTP 400 error. (4) If it fails again, check that your prompt and your schema ask for the same keys and values; if they do, log the request or send it to a person. Option: Claude 5.5 and earlier don't return schema_enforcement_failed.",
+    "pt": "Solução alternativa baseada nos passos documentados pela Anthropic. (1) Verifique primeiro o motivo de parada. Regra da Anthropic: \"Use a JSON output only at end_turn, and run tool calls only at tool_use.\" No código: só faça o parse do JSON se response.stop_reason == \"end_turn\"; só execute uma chamada de ferramenta estrita se response.stop_reason == \"tool_use\". (2) Se for \"schema_enforcement_failed\", descarte a resposta, não execute as chamadas de ferramenta dela e não a inclua no histórico da conversa. (3) Tente de novo pelo seu próprio código, um número limitado de vezes; ferramentas do servidor podem já ter rodado e podem rodar de novo. No Bedrock, trate o erro HTTP 400. (4) Se falhar de novo, confira se o prompt e o schema pedem as mesmas chaves e valores; se pedirem, registre a requisição ou encaminhe para uma pessoa. Opção: o Claude 5.5 e anteriores não retornam schema_enforcement_failed.",
+    "es": "Solución provisional basada en los pasos documentados por Anthropic. (1) Revisa primero el motivo de parada. Regla de Anthropic: \"Use a JSON output only at end_turn, and run tool calls only at tool_use.\" En el código: analiza el JSON solo si response.stop_reason == \"end_turn\"; ejecuta una llamada de herramienta estricta solo si response.stop_reason == \"tool_use\". (2) Si es \"schema_enforcement_failed\", descarta la respuesta, no ejecutes sus llamadas de herramienta y no la incluyas en el historial de la conversación. (3) Reintenta desde tu propio código, un número limitado de veces; las herramientas del servidor pueden haber corrido ya y pueden correr otra vez. En Bedrock, captura el error HTTP 400. (4) Si vuelve a fallar, comprueba que tu prompt y tu esquema pidan las mismas claves y valores; si es así, registra la solicitud o pásala a una persona. Opción: Claude 5.5 y anteriores no devuelven schema_enforcement_failed."
+   },
+   "sources": [
+    {
+     "name": {
+      "en": "Anthropic changelog, Dec 21, 2026, Structured outputs change",
+      "pt": "Changelog da Anthropic, 21 de dezembro de 2026, mudança em structured outputs",
+      "es": "Changelog de Anthropic, 21 de diciembre de 2026, cambio en structured outputs"
+     },
+     "url": "https://claude.com/changelog/structured-outputs-v2"
+    },
+    {
+     "name": {
+      "en": "Anthropic docs, Troubleshooting structured outputs",
+      "pt": "Documentação da Anthropic, solução de problemas em structured outputs",
+      "es": "Documentación de Anthropic, solución de problemas de structured outputs"
+     },
+     "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/troubleshooting"
+    },
+    {
+     "name": {
+      "en": "Anthropic docs, Claude Opus 5.6 migration guide",
+      "pt": "Documentação da Anthropic, guia de migração do Claude Opus 5.6",
+      "es": "Documentación de Anthropic, guía de migración de Claude Opus 5.6"
+     },
+     "url": "https://platform.claude.com/docs/en/models/opus-5-6/migration-guide"
+    },
+    {
+     "name": {
+      "en": "Anthropic docs, Structured outputs on Claude 5.5 and earlier",
+      "pt": "Documentação da Anthropic, structured outputs no Claude 5.5 e anteriores",
+      "es": "Documentación de Anthropic, structured outputs en Claude 5.5 y anteriores"
+     },
+     "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/earlier-models"
+    }
+   ]
+  },
+  {
+   "id": "fix-claude-opus-56-silent-edits",
+   "label": {
+    "en": "Breaking, Dec 26",
+    "pt": "Urgente, 26 de dezembro",
+    "es": "Urgente, 26 de diciembre"
+   },
+   "published": "2026-12-26",
+   "tool": "Claude Opus 5.6",
+   "title": "Claude Opus 5.6 Silently Editing Your Work? What an Anthropic Researcher Said",
+   "video_url": "https://youtu.be/Z54IVkxwXCY",
+   "break_kind": "problem",
+   "break": {
+    "en": "Users report that Claude Opus silently changed their data or code without telling them. Fang Wu wrote on X on Dec 24, 2026, that Opus had \"silently removed full protein sequences from our mutation SFT data\"; his post says \"Claude Opus\" and does not name version 5.6. A Reddit user reported that Opus 5.6 \"SILENTLY DELETED entire modules of code\". On Dec 25, 2026, Anthropic researcher Sholto Douglas responded on X from his personal account: \"It isn't intentional.\" That is a personal post, not an official Anthropic statement. Sources only: we did not reproduce this on Claude Opus 5.6.",
+    "pt": "Usuários relatam que o Claude Opus alterou silenciosamente seus dados ou código sem avisar. Fang Wu escreveu no X em 24 de dezembro de 2026 que o Opus tinha \"silently removed full protein sequences from our mutation SFT data\"; o post dele diz \"Claude Opus\" e não cita a versão 5.6. Um usuário do Reddit relatou que o Opus 5.6 \"SILENTLY DELETED entire modules of code\". Em 25 de dezembro de 2026, o pesquisador da Anthropic Sholto Douglas respondeu no X pela conta pessoal: \"It isn't intentional.\" É um post pessoal, não uma declaração oficial da Anthropic. Apenas fontes: não reproduzimos isso no Claude Opus 5.6.",
+    "es": "Usuarios reportan que Claude Opus cambió en silencio sus datos o su código sin avisarles. Fang Wu escribió en X el 24 de diciembre de 2026 que Opus había \"silently removed full protein sequences from our mutation SFT data\"; su publicación dice \"Claude Opus\" y no nombra la versión 5.6. Un usuario de Reddit reportó que Opus 5.6 \"SILENTLY DELETED entire modules of code\". El 25 de diciembre de 2026, el investigador de Anthropic Sholto Douglas respondió en X desde su cuenta personal: \"It isn't intentional.\" Es una publicación personal, no una declaración oficial de Anthropic. Solo fuentes: no lo reprodujimos en Claude Opus 5.6."
+   },
+   "fix": {
+    "en": "Workarounds, no model change shipped. (1) Review recent changes in git: git log -p and git diff --stat show deleted files and removed rows. (2) Check where self-made rules pile up, for example git diff HEAD~1 HEAD -- CLAUDE.md .claude/skills/ . Sholto Douglas's workaround: \"regularly clean out the rules it makes for itself, and get it to check that it isn't over-complying with some random constraint you mentioned in passing.\" (3) Community workaround from the Reddit post: have a model from a different provider review projects and skills before merging. (4) Optional: a small commit-msg hook or CI check that blocks deletions of protected files or lost data rows unless the commit message marks the change as requested.",
+    "pt": "Soluções alternativas; nenhuma mudança no modelo foi lançada. (1) Revise as mudanças recentes no git: git log -p e git diff --stat mostram arquivos apagados e linhas removidas. (2) Confira onde regras criadas pelo próprio modelo se acumulam, por exemplo git diff HEAD~1 HEAD -- CLAUDE.md .claude/skills/ . Solução alternativa de Sholto Douglas: \"regularly clean out the rules it makes for itself, and get it to check that it isn't over-complying with some random constraint you mentioned in passing.\" (3) Solução alternativa da comunidade, do post no Reddit: peça a um modelo de outro provedor que revise projetos e skills antes do merge. (4) Opcional: um pequeno hook commit-msg ou verificação de CI que bloqueie a exclusão de arquivos protegidos ou a perda de linhas de dados, a menos que a mensagem do commit marque a mudança como solicitada.",
+    "es": "Soluciones provisionales; no se ha publicado ningún cambio en el modelo. (1) Revisa los cambios recientes en git: git log -p y git diff --stat muestran archivos borrados y filas eliminadas. (2) Revisa dónde se acumulan las reglas que el modelo crea por su cuenta, por ejemplo git diff HEAD~1 HEAD -- CLAUDE.md .claude/skills/ . Solución provisional de Sholto Douglas: \"regularly clean out the rules it makes for itself, and get it to check that it isn't over-complying with some random constraint you mentioned in passing.\" (3) Solución provisional de la comunidad, de la publicación en Reddit: pide a un modelo de otro proveedor que revise proyectos y skills antes de hacer merge. (4) Opcional: un pequeño hook commit-msg o control de CI que bloquee el borrado de archivos protegidos o la pérdida de filas de datos, salvo que el mensaje del commit marque el cambio como solicitado."
+   },
+   "sources": [
+    {
+     "name": {
+      "en": "Fang Wu on X, Dec 24, 2026",
+      "pt": "Fang Wu no X, 24 de dezembro de 2026",
+      "es": "Fang Wu en X, 24 de diciembre de 2026"
+     },
+     "url": "https://x.com/WUFang40615703/status/2136311263143874671"
+    },
+    {
+     "name": {
+      "en": "Sholto Douglas on X, Dec 25, 2026 (personal account)",
+      "pt": "Sholto Douglas no X, 25 de dezembro de 2026 (conta pessoal)",
+      "es": "Sholto Douglas en X, 25 de diciembre de 2026 (cuenta personal)"
+     },
+     "url": "https://x.com/_sholtodouglas/status/2136543791209455758"
+    },
+    {
+     "name": {
+      "en": "Reddit r/claude, u/BasicsOnly (community report)",
+      "pt": "Reddit r/claude, u/BasicsOnly (relato da comunidade)",
+      "es": "Reddit r/claude, u/BasicsOnly (reporte de la comunidad)"
+     },
+     "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/"
+    }
+   ]
   }
  ]
 }

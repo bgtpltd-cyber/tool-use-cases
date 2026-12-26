@@ -570,6 +570,29 @@ def byline(L=None):
     d = date_mdy(REVIEWED, L if ok else None)
     return (f'<p class="byline muted"{lng}><small>{e(g("last_checked"))}: <time datetime="{REVIEWED}">{e(d)}</time> · {e(g("byline"))} '
             f'<a href="@R/{P}about/index.html#how-we-pick">{e(g("how_we_pick"))}</a></small></p>')
+# schema.org applicationCategory for each tool, used in the SoftwareApplication item of use-case ItemLists (Dec 26, 2026).
+APP_CATEGORY = {
+ **{k: "DeveloperApplication" for k in ("cursor","claude-code","codex","copilot","v0","lovable","replit","bolt","windsurf","opencode","devin","sentry","ollama","mcp","langchain","llamaindex","langgraph","crewai","ms-agent-framework","openai-agents","vercel","netlify","railway","fly","wxt","firecrawl","browserbase","apify","postman","bruno","manus")},
+ **{k: "MultimediaApplication" for k in ("runway","elevenlabs","descript","heygen","capcut","opus","veo","kling","suno","lyria","aiva","openai-tts")},
+ **{k: "DesignApplication" for k in ("midjourney","dalle","ideogram","flux","firefly","sd","scenario","meshy","rodin","tripo","framer","stitch","uizard","figma","recraft","looka","canva")},
+ "rosebud": "GameApplication",
+ **{k: "BusinessApplication" for k in ("claude","chatgpt","gemini","perplexity","notebooklm","elicit","notion-ai","grammarly","deepseek","grok","n8n","make","zapier","surfer","clearscope","lavender","julius","excel-copilot","powerpoint-copilot","gamma","beautiful-ai","fireflies","otter","grain","intercom-fin","zendesk","helpscout","coda","mem","onenote-word-copilot")},
+}
+def uc_list_items(slugs, desc=None):
+    """ItemList ListItems for a use-case page: each carries a nested SoftwareApplication item built only from the
+    site's own tool data (name, official url, one-line description). No ratings, reviews or prices."""
+    out = []
+    for i, t in enumerate(slugs, 1):
+        app = {"@type": "SoftwareApplication", "name": T[t][0]}
+        if T[t][1]: app["url"] = T[t][1]
+        if t in APP_CATEGORY: app["applicationCategory"] = APP_CATEGORY[t]
+        d = (desc or {}).get(t) or T[t][2]
+        if d: app["description"] = d
+        li = {"@type": "ListItem", "position": i, "name": T[t][0]}
+        if T[t][1]: li["url"] = T[t][1]
+        li["item"] = app
+        out.append(li)
+    return out
 def page_ld(name, url, lang=None, modified=None):  # dated WebPage node (dateModified = last full re-check of the picks, or a later dated page upgrade)
     d = {"@context":"https://schema.org","@type":"WebPage","name":name,"url":url,"dateModified":modified or REVIEWED,
          "author":{"@type":"Organization","name":"Tool Use Cases (Lali Publications)","url":BASE+"about/"},
@@ -714,7 +737,7 @@ for slug,title,blurb,tools in UC:
 <h2>FAQ</h2>{"".join(f'<h3>{e(q)}</h3><p>{e(a)}</p>' for q,a in faqs)}
 {ab.AB_UC_CALLOUT if slug in ab.AB_UC_CALLOUT_SLUGS else ""}{relhtml}<p><a href="@R/use-cases/index.html">Browse all use cases →</a></p>""", ld=[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
      {"@type":"ListItem","position":1,"name":"Home","item":BASE},{"@type":"ListItem","position":2,"name":"Use cases","item":BASE+"use-cases/"},{"@type":"ListItem","position":3,"name":title,"item":f"{BASE}use-cases/{slug}/"}]},
-     {"@context":"https://schema.org","@type":"ItemList","name":title,"description":blurb,"url":f"{BASE}use-cases/{slug}/","itemListElement":[{"@type":"ListItem","position":i,"name":T[t][0],"url":T[t][1]} for i,(t,v) in enumerate(tools,1)]}, page_ld(uc_title(title), f"{BASE}use-cases/{slug}/", modified=upgrades.UPGRADES[slug].get("checked", upgrades.CHECKED) if slug in upgrades.UPGRADES else None),
+     {"@context":"https://schema.org","@type":"ItemList","name":title,"description":blurb,"url":f"{BASE}use-cases/{slug}/","itemListElement":uc_list_items([t for t,_ in tools])}, page_ld(uc_title(title), f"{BASE}use-cases/{slug}/", modified=upgrades.UPGRADES[slug].get("checked", upgrades.CHECKED) if slug in upgrades.UPGRADES else None),
      {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in faqs]}])
 
 uses = {}
@@ -892,7 +915,7 @@ def build_locale(L):
 {after_picks_html(slug, L.CODE)}{guide_html(slug, tools, L.CODE, L)}
 <p class="muted"><small>{e(U["disclaimer"])}</small></p>
 {faq_html_l(L, title, tools, verdicts, slug)}{relhtml}<p><a href="@R/{P}use-cases/index.html">{e(U["browse_all"])}</a></p>""", L=L, ld=[crumbs_l((U["use_cases"],"use-cases/"),(title,f"use-cases/{slug}/")),
-         {"@context":"https://schema.org","@type":"ItemList","name":title,"description":blurb,"url":f"{BASE}{P}use-cases/{slug}/","inLanguage":L.CODE,"itemListElement":[{"@type":"ListItem","position":i,"name":T[t][0],"url":T[t][1]} for i,((t,_),v) in enumerate(zip(tools,verdicts),1)]}, page_ld(title_l(title), f"{BASE}{P}use-cases/{slug}/", L.CODE)] + faq_ld_l(L, title, tools, verdicts, slug))
+         {"@context":"https://schema.org","@type":"ItemList","name":title,"description":blurb,"url":f"{BASE}{P}use-cases/{slug}/","inLanguage":L.CODE,"itemListElement":uc_list_items([t for t,_ in tools], L.TOOLS)}, page_ld(title_l(title), f"{BASE}{P}use-cases/{slug}/", L.CODE)] + faq_ld_l(L, title, tools, verdicts, slug))
     rows = "".join(f'<div class="card f"><h3>{tool_link(s)}</h3><p class="what">{e(L.TOOLS[s])}</p><p><small>{" · ".join(f"<a href=@R/{P}use-cases/{u}/index.html>{e(ut[u][0])}</a>" for u,_ in uses.get(s,[]))}</small></p></div>' for s in sorted(T,key=lambda k:T[k][0].lower()))
     pg("tools", "tools/index.html", ROWS=rows, ld=[crumbs_l((LD["tools_crumb"],"tools/")), coll_l("CollectionPage",*LD["tools_coll"],"tools/")])
     newcards = "".join(release_card(r, L.RELEASES[r[0]], U["fits"], U["source"], ut[r[5]][0], P).replace("{DATE}", e(date_md(r[3], L))) for r in RELEASES)
