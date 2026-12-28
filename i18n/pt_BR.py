@@ -273,7 +273,7 @@ UC = {  # slug: (title, blurb, [verdicts in the same order as the English picks]
   "Sem bot nenhum: cole a transcrição e receba resumos mais afiados e os próximos passos. Evite se você quer gravação automática."]),
  "best-ai-for-chatbots-rag": ("Melhor IA para chatbots e RAG", "Crie um assistente que responde com base nos seus próprios documentos — do no-code ao código sob medida.", [
   "Escolha nº 1 para começar: um Project do Claude baseado nos documentos que você envia vira um assistente do time em minutos. Evite se você precisa dele no seu próprio site.",
-  "Um Project do ChatGPT com seus arquivos faz o mesmo trabalho. Os GPTs personalizados serão desativados em 11 de dezembro de 2026, então não comece um novo.",
+  "Um Project do ChatGPT com seus arquivos faz o mesmo trabalho. Os GPTs personalizados foram desativados em 11 de dezembro de 2026 na maioria das contas, então não comece um novo.",
   "Melhor framework em código quando a parte difícil é ingerir e recuperar bem os seus dados.",
   "O maior ecossistema de integrações; mais abstração do que você talvez precise para bots simples.",
   "Peça para ele escrever um app de RAG enxuto e sob medida, e use MCP para conectá-lo às suas ferramentas.",

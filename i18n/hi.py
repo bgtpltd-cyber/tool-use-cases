@@ -267,7 +267,7 @@ UC = {  # slug: (title, blurb, [verdicts in the same order as the English picks]
   "कोई bot ही नहीं: transcript पेस्ट करें और ज़्यादा सटीक summaries और action items पाएँ। Automatic recording चाहिए तो छोड़ दें।"]),
  "best-ai-for-chatbots-rag": ("Chatbots और RAG के लिए बेस्ट AI", "ऐसा असिस्टेंट बनाएँ जो आपके अपने docs से जवाब दे — no-code से लेकर custom कोड तक।", [
   "शुरुआत के लिए टॉप पिक: आपके अपलोड किए docs पर आधारित Claude Project मिनटों में टीम असिस्टेंट बन जाता है। अगर अपनी साइट पर लगाना है तो छोड़ दें।",
-  "आपकी फ़ाइलों वाला ChatGPT Project भी यही काम करता है। Custom GPTs 11 दिसंबर 2026 को बंद हो रहे हैं, इसलिए नया न बनाएँ।",
+  "आपकी फ़ाइलों वाला ChatGPT Project भी यही काम करता है। Custom GPTs 11 दिसंबर 2026 को ज़्यादातर अकाउंट में बंद हो गए, इसलिए नया न बनाएँ।",
   "बेस्ट code framework, जब असली मुश्किल आपका डेटा ठीक से ingest और retrieve करना हो।",
   "Integrations का सबसे बड़ा ecosystem; आसान bots के लिए ज़रूरत से ज़्यादा abstraction।",
   "उससे एक हल्की custom RAG ऐप लिखवाएँ, और उसे अपने टूल्स से जोड़ने के लिए MCP इस्तेमाल करें।",

@@ -243,7 +243,7 @@ UC = [
   ("claude","No bot at all: paste a transcript and get sharper summaries and action items. Skip it if you want automatic recording.")]),
  ("best-ai-for-chatbots-rag","Best AI for chatbots and RAG","Build an assistant that answers from your own docs — from no-code to custom code.",[
   ("claude","Top pick to start: a Claude Project grounded in your uploaded docs makes a team assistant in minutes. Skip it if you need it on your own site."),
-  ("chatgpt","A ChatGPT Project with your files does the same job. Custom GPTs retire on Dec 11, 2026, so don't start a new one."),
+  ("chatgpt","A ChatGPT Project with your files does the same job. Custom GPTs retired on Dec 11, 2026 for most accounts, so don't start a new one."),
   ("llamaindex","Best code framework when the hard part is ingesting and retrieving your data well."),
   ("langchain","Biggest ecosystem of integrations; more abstraction than you may need for simple bots."),
   ("cursor","Have it write a lean custom RAG app, and use MCP to connect it to your tools."),
