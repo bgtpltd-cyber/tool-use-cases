@@ -13,7 +13,7 @@ The block is generated from the data file on every build, so rebuilds keep it. N
 
 ## Add a new episode (for example Ep7, once it is live on YouTube)
 
-1. Append one entry to `episodes` in `content/wbtw-fixes.json`, at the end (the list is in episode order):
+1. Append one entry to `episodes` in `content/wbtw-fixes.json`, at the end (append new entries; all three language pages display entries newest first by publication date, with later-added entries first when dates match):
 
 ```json
   {

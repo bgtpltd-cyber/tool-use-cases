@@ -569,6 +569,71 @@
      "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/"
     }
    ]
+  },
+  {
+   "id": "fix-claude-desktop-umber-finch",
+   "label": {
+    "en": "Breaking, Dec 28",
+    "pt": "Urgente, 28 de dezembro",
+    "es": "Urgente, 28 de diciembre"
+   },
+   "published": "2026-12-28",
+   "tool": "Claude Desktop",
+   "title": "Claude Desktop's Hidden \"Umber Finch\" Device Check: What an Anthropic Engineer Said on X",
+   "video_url": "https://youtu.be/miMe0klHo2A",
+   "break_kind": "problem",
+   "break": {
+    "en": "Researchers behind LiteLoaderCC/claude-risk-control-report found an encrypted file, resources/umber-finch.bin, in Claude Desktop. In Windows build 20.3155.1, it is a 255,597-byte entry inside resources/app.asar. On Dec 27, 2026, Anthropic engineer Addy Osmani wrote in a reply on X from his personal account that this was an abuse-prevention test to catch account farms and people who resell access to Claude, that it didn't read your chats, and that they had turned off the test. That is a personal post, not an official Anthropic statement.",
+    "pt": "Pesquisadores do projeto LiteLoaderCC/claude-risk-control-report encontraram um arquivo criptografado, resources/umber-finch.bin, no Claude Desktop. Na versão 20.3155.1 para Windows, ele é uma entrada de 255.597 bytes dentro de resources/app.asar. Em 27 de dezembro de 2026, o engenheiro da Anthropic Addy Osmani escreveu em uma resposta no X, pela conta pessoal, que se tratava de um teste de prevenção contra abusos para identificar fazendas de contas e pessoas que revendem acesso ao Claude, que o teste não leu suas conversas e que eles o desativaram. É um post pessoal, não uma declaração oficial da Anthropic.",
+    "es": "Los investigadores del proyecto LiteLoaderCC/claude-risk-control-report encontraron un archivo cifrado, resources/umber-finch.bin, en Claude Desktop. En la versión 20.3155.1 para Windows, es una entrada de 255.597 bytes dentro de resources/app.asar. El 27 de diciembre de 2026, el ingeniero de Anthropic Addy Osmani escribió en una respuesta en X desde su cuenta personal que se trataba de una prueba de prevención de abusos para detectar granjas de cuentas y personas que revenden acceso a Claude, que la prueba no leyó tus chats y que la habían desactivado. Es una publicación personal, no una declaración oficial de Anthropic."
+   },
+   "fix": {
+    "en": "(1) Open Claude Desktop → About to check your current version. (2) Use the official Claude Desktop update and check About again: on Windows, update to 19.39161.8 (the build the Windows update feed currently serves), or keep 20.3155.2 if you already have it; on macOS arm64, update to 20.3155.2. Our read-only checks of official Windows installers found 0 umber-finch hits in Windows x64 20.3155.2 and in Windows x64 and arm64 19.39161.8. The researchers reported that 20.3155.2 no longer contains the file on macOS arm64; we did not unpack the macOS package. (3) Do not install unofficial builds or third-party patchers.",
+    "pt": "(1) Abra o Claude Desktop → Sobre (About) para verificar sua versão atual. (2) Use a atualização oficial do Claude Desktop e confira novamente em Sobre: no Windows, atualize para 19.39161.8 (a versão que o serviço de atualização para Windows distribui atualmente), ou mantenha 20.3155.2 se você já a tiver; no macOS arm64, atualize para 20.3155.2. Nossas verificações somente de leitura dos instaladores oficiais para Windows encontraram 0 ocorrências de umber-finch no Windows x64 20.3155.2 e no Windows x64 e arm64 19.39161.8. Os pesquisadores informaram que a versão 20.3155.2 não contém mais o arquivo no macOS arm64; não extraímos o conteúdo do pacote para macOS. (3) Não instale versões não oficiais nem patches de terceiros.",
+    "es": "(1) Abre Claude Desktop → Acerca de (About) para comprobar tu versión actual. (2) Usa la actualización oficial de Claude Desktop y vuelve a comprobar la versión en Acerca de: en Windows, actualiza a 19.39161.8 (la versión que distribuye actualmente el servicio de actualización para Windows), o conserva 20.3155.2 si ya la tienes; en macOS arm64, actualiza a 20.3155.2. Nuestras comprobaciones de solo lectura de los instaladores oficiales para Windows encontraron 0 coincidencias de umber-finch en Windows x64 20.3155.2 y en Windows x64 y arm64 19.39161.8. Los investigadores informaron que la versión 20.3155.2 ya no contiene el archivo en macOS arm64; no extrajimos el contenido del paquete para macOS. (3) No instales versiones no oficiales ni parches de terceros."
+   },
+   "sources": [
+    {
+     "name": {
+      "en": "LiteLoaderCC research report",
+      "pt": "Relatório de pesquisa do LiteLoaderCC",
+      "es": "Informe de investigación de LiteLoaderCC"
+     },
+     "url": "https://github.com/LiteLoaderCC/claude-risk-control-report/blob/main/README.en.md"
+    },
+    {
+     "name": {
+      "en": "LiteLoaderCC 20.3155.2 verification record",
+      "pt": "Registro de verificação do LiteLoaderCC para 20.3155.2",
+      "es": "Registro de verificación de LiteLoaderCC para 20.3155.2"
+     },
+     "url": "https://github.com/LiteLoaderCC/claude-risk-control-report/blob/main/evidence/umber-finch/20.3155.2/verification.json"
+    },
+    {
+     "name": {
+      "en": "Addy Osmani on X, Dec 27, 2026 (personal account)",
+      "pt": "Addy Osmani no X, 27 de dezembro de 2026 (conta pessoal)",
+      "es": "Addy Osmani en X, 27 de diciembre de 2026 (cuenta personal)"
+     },
+     "url": "https://x.com/addyosmani/status/2137276318526148657"
+    },
+    {
+     "name": {
+      "en": "Windows x64 update feed",
+      "pt": "Serviço de atualização para Windows x64",
+      "es": "Servicio de actualización para Windows x64"
+     },
+     "url": "https://downloads.claude.ai/releases/win32/x64/RELEASES"
+    },
+    {
+     "name": {
+      "en": "Windows arm64 update feed",
+      "pt": "Serviço de atualização para Windows arm64",
+      "es": "Servicio de actualización para Windows arm64"
+     },
+     "url": "https://downloads.claude.ai/releases/win32/arm64/RELEASES"
+    }
+   ]
   }
  ]
 }

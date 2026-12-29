@@ -208,13 +208,22 @@ def load_wbtw():
 
 def wbtw_t(v, lang): return v.get(lang) or v["en"]
 
+WBTW_SUBSCRIBE = {
+    "en": ("Watch and subscribe to What Broke This Week on YouTube", " for same-day breaking AI tool fixes — editorial, unpaid, no sponsors."),
+    "pt": ("Assista ao What Broke This Week no YouTube e inscreva-se", " para receber, no mesmo dia, soluções para problemas urgentes em ferramentas de IA — conteúdo editorial, não pago, sem patrocinadores."),
+    "es": ("Mira What Broke This Week en YouTube y suscríbete", " para conocer el mismo día soluciones a problemas urgentes de herramientas de IA — contenido editorial, sin pago y sin patrocinadores."),
+}
+
 def wbtw_html(d, lang):
     L = WBTW_LABELS[lang]
+    sub_link, sub_rest = WBTW_SUBSCRIBE[lang]
     out = ['<section class="dl wbtw" id="wbtw-fixes" aria-labelledby="wbtw-fixes-h">',
            f'<h2 id="wbtw-fixes-h">{e(wbtw_t(d["heading"], lang))}</h2>',
+           f'<p class="wbtw-subscribe"><a href="https://www.youtube.com/@lalipublications">{e(sub_link)}</a>{e(sub_rest)}</p>',
            f'<p class="muted"><small>{e(wbtw_t(d["intro"], lang))}</small></p>',
            '<ul class="wbtw-list">']
-    for ep in d["episodes"]:
+    # Newest published date first; for the same date, the later-added entry comes first.
+    for ep in sorted(reversed(d["episodes"]), key=lambda ep: ep["published"], reverse=True):
         a = ep["id"]
         pub = iso_date(ep["published"])
         kind = L[ep["break_kind"]]
@@ -235,6 +244,7 @@ def wbtw_html(d, lang):
 
 WBTW_CSS = """
 .wbtw-list{list-style:none;padding:0;margin:6px 0 0}.wbtw-ep{border-top:1px solid #e3e3e3;padding:8px 0 4px;scroll-margin-top:12px}.wbtw-ep p{margin:3px 0}.wbtw-head{font-size:1.02rem}
+.wbtw-subscribe{background:#eef4fb;border:1px solid #cbdcef;border-radius:8px;padding:8px 12px;margin:8px 0;color:#1d1d1f;font-size:.95rem;overflow-wrap:anywhere}.wbtw-subscribe a{color:#0b4f96;font-weight:700;text-decoration:underline}.wbtw-subscribe a:focus-visible{outline:3px solid #1d2a36;outline-offset:3px}
 """
 
 def build(out, base, uc_titles):
