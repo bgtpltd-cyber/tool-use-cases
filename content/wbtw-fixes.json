@@ -702,7 +702,7 @@
    "published": "2026-12-30",
    "tool": "Mistral Vibe",
    "title": "Mistral Vibe Sandbox Breach: Who Is Affected and What to Do",
-   "video_url": "",
+   "video_url": "https://youtu.be/3dBD8E-Nup4",
    "break_kind": "problem",
    "break": {
     "en": "Mistral emailed some Vibe users on Dec 24, 2026 to say an unidentified third party got into a \"limited number\" of Vibe sandboxes. Sandboxes are the temporary cloud workspaces behind Vibe Code and Vibe Work. Only sandboxes created on Nov 3–4, 2026 that were active during the attack are affected, and nothing shared with Vibe after Nov 4 is affected. Nov 3–4 are the dates those sandboxes were created, not the dates of the attack. According to reports on the email, those sandboxes may have held source code from connected GitHub repositories, uploaded files, session content and history, and credentials or other secrets. Mistral wrote, \"We cannot confirm precisely which data was present in each sandbox or what was actually copied.\" Mistral told AFP on Dec 27, 2026 that the access was contained \"within a few hours\", and a Mistral spokesperson told BleepingComputer that it was \"contained within hours\". Mistral says it revoked stolen system credentials and decommissioned the affected sandboxes. As of Dec 30, 2026, Mistral's security advisories list had no entry for this incident. Mistral has not said how many people were affected or how the intruder got in.",
