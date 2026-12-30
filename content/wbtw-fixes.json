@@ -650,6 +650,96 @@
      "url": "https://downloads.claude.ai/releases/win32/arm64/RELEASES"
     }
    ]
+  },
+  {
+   "id": "news-google-gemini-code-theft",
+   "label": {
+    "en": "News, Dec 30",
+    "pt": "Notícia, 30 de dezembro",
+    "es": "Noticia, 30 de diciembre"
+   },
+   "published": "2026-12-30",
+   "tool": "Google Gemini",
+   "title": "Google Discloses Theft of Gemini 4 Hydrogen and Carbon Code",
+   "video_url": "",
+   "break_kind": "news",
+   "break": {
+    "en": "Google disclosed on Dec 29, 2026 that an attacker exploited \"a vulnerability involving an employee credential\" to get into a standalone cloud testing environment on Dec 24–25. The attacker copied code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon. Google says there are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data. It has seen no indication that other models were accessed, and products are operating normally. Alphabet filed an SEC 8-K (Item 1.05). Google's blog post and Alphabet's SEC filing do not say whether model weights were involved.",
+    "pt": "O Google divulgou em 29 de dezembro de 2026 que um invasor explorou \"a vulnerability involving an employee credential\" (uma vulnerabilidade envolvendo a credencial de um funcionário) para acessar um ambiente de testes isolado na nuvem em 24 e 25 de dezembro. O invasor copiou código de versões do Gemini 4 Hydrogen e do Gemini 4 Carbon. O Google diz que não há sinais de adulteração dos modelos, envolvimento de pessoas internas ou acesso não autorizado a dados de clientes, usuários ou treinamento. A empresa não viu indícios de que outros modelos tenham sido acessados, e os produtos estão funcionando normalmente. A Alphabet apresentou um formulário 8-K à SEC (Item 1.05). O post no blog do Google e o documento da Alphabet enviado à SEC não dizem se os pesos dos modelos estavam envolvidos.",
+    "es": "Google informó el 29 de diciembre de 2026 que un atacante aprovechó \"a vulnerability involving an employee credential\" (una vulnerabilidad relacionada con la credencial de un empleado) para entrar en un entorno de pruebas independiente en la nube el 24 y el 25 de diciembre. El atacante copió código de versiones de Gemini 4 Hydrogen y Gemini 4 Carbon. Google dice que no hay indicios de manipulación de los modelos, participación de personal interno ni acceso no autorizado a datos de clientes, usuarios o entrenamiento. No ha visto indicaciones de que se accediera a otros modelos, y los productos funcionan con normalidad. Alphabet presentó un formulario 8-K ante la SEC (Item 1.05). La publicación del blog de Google y el documento de Alphabet presentado ante la SEC no dicen si los pesos de los modelos estuvieron involucrados."
+   },
+   "fix": {
+    "en": "No action is needed, because Google says there are no signs of unauthorized access to customer or user data.",
+    "pt": "Nenhuma ação é necessária, porque o Google diz que não há sinais de acesso não autorizado a dados de clientes ou usuários.",
+    "es": "No es necesario tomar ninguna medida, porque Google dice que no hay indicios de acceso no autorizado a datos de clientes o usuarios."
+   },
+   "sources": [
+    {
+     "name": {
+      "en": "Google blog (Dec 29, 2026)",
+      "pt": "Blog do Google (29 de dezembro de 2026, em inglês)",
+      "es": "Blog de Google (29 de diciembre de 2026, en inglés)"
+     },
+     "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+    },
+    {
+     "name": {
+      "en": "Reuters: What we know about the hack that hit Google's AI models (Dec 30, 2026)",
+      "pt": "Reuters: O que sabemos sobre o ataque aos modelos de IA do Google (30 de dezembro de 2026, em inglês)",
+      "es": "Reuters: Lo que sabemos sobre el ataque a los modelos de IA de Google (30 de diciembre de 2026, en inglés)"
+     },
+     "url": "https://www.reuters.com/business/what-we-know-about-hack-that-hit-googles-ai-models-2026-12-30/"
+    }
+   ]
+  },
+  {
+   "id": "fix-mistral-vibe-sandbox-breach",
+   "label": {
+    "en": "Breaking, Dec 30",
+    "pt": "Urgente, 30 de dezembro",
+    "es": "Urgente, 30 de diciembre"
+   },
+   "published": "2026-12-30",
+   "tool": "Mistral Vibe",
+   "title": "Mistral Vibe Sandbox Breach: Who Is Affected and What to Do",
+   "video_url": "",
+   "break_kind": "problem",
+   "break": {
+    "en": "Mistral emailed some Vibe users on Dec 24, 2026 to say an unidentified third party got into a \"limited number\" of Vibe sandboxes. Sandboxes are the temporary cloud workspaces behind Vibe Code and Vibe Work. Only sandboxes created on Nov 3–4, 2026 that were active during the attack are affected, and nothing shared with Vibe after Nov 4 is affected. According to reports on the email, those sandboxes may have held source code from connected GitHub repositories, uploaded files, session content and history, and credentials or other secrets. Mistral wrote, \"We cannot confirm precisely what data was present in each sandbox or what was actually copied.\" Mistral confirmed the incident to AFP on Dec 27, 2026. It says it contained the access within hours, revoked stolen system credentials and decommissioned the affected sandboxes. As of Dec 28, 2026, Mistral had not published a public advisory. Mistral has not said how many customers were affected or how the attacker got in.",
+    "pt": "A Mistral enviou um e-mail a alguns usuários do Vibe em 24 de dezembro de 2026 para informar que um terceiro não identificado acessou um \"limited number\" (número limitado) de sandboxes do Vibe. Os sandboxes são os espaços de trabalho temporários na nuvem usados pelo Vibe Code e pelo Vibe Work. Somente os sandboxes criados em 3 e 4 de novembro de 2026 que estavam ativos durante o ataque foram afetados, e nada compartilhado com o Vibe após 4 de novembro foi afetado. Segundo reportagens sobre o e-mail, esses sandboxes podem ter contido código-fonte de repositórios conectados do GitHub, arquivos enviados, conteúdo e histórico de sessões, além de credenciais ou outros segredos. A Mistral escreveu: \"We cannot confirm precisely what data was present in each sandbox or what was actually copied.\" (Não podemos confirmar precisamente quais dados estavam presentes em cada sandbox nem o que foi realmente copiado.) A Mistral confirmou o incidente à AFP em 27 de dezembro de 2026. A empresa diz que conteve o acesso em poucas horas, revogou as credenciais de sistema roubadas e desativou os sandboxes afetados. Até 28 de dezembro de 2026, a Mistral não havia publicado um aviso público de segurança. A Mistral não informou quantos clientes foram afetados nem como o invasor obteve acesso.",
+    "es": "Mistral envió un correo electrónico a algunos usuarios de Vibe el 24 de diciembre de 2026 para informar que un tercero no identificado accedió a un \"limited number\" (número limitado) de sandboxes de Vibe. Los sandboxes son los espacios de trabajo temporales en la nube que utilizan Vibe Code y Vibe Work. Solo están afectados los sandboxes creados el 3 y el 4 de noviembre de 2026 que estaban activos durante el ataque, y nada de lo compartido con Vibe después del 4 de noviembre está afectado. Según informes sobre el correo, esos sandboxes pueden haber contenido código fuente de repositorios conectados de GitHub, archivos subidos, contenido e historial de sesiones, así como credenciales u otros secretos. Mistral escribió: \"We cannot confirm precisely what data was present in each sandbox or what was actually copied.\" (No podemos confirmar con precisión qué datos había en cada sandbox ni qué se copió realmente.) Mistral confirmó el incidente a AFP el 27 de diciembre de 2026. La empresa dice que contuvo el acceso en pocas horas, revocó las credenciales de sistema robadas y retiró de servicio los sandboxes afectados. Hasta el 28 de diciembre de 2026, Mistral no había publicado un aviso público de seguridad. Mistral no ha dicho cuántos clientes fueron afectados ni cómo accedió el atacante."
+   },
+   "fix": {
+    "en": "These steps are only for people who used Vibe on Nov 3–4, 2026 or received the email. (1) Revoke and replace, at the issuing service, every secret that could have been in those sandboxes, including GitHub tokens and API keys, and review Mistral's GitHub app access. (2) Check those services' logs for unusual activity since Nov 4, 2026. (3) List the tasks you ran on those days and the repositories and files they touched; that code may have been exposed.",
+    "pt": "Estas medidas são apenas para quem usou o Vibe em 3 ou 4 de novembro de 2026 ou recebeu o e-mail. (1) Revogue e substitua, no serviço que os emitiu, todos os segredos que poderiam estar nesses sandboxes, incluindo tokens do GitHub e chaves de API, e revise o acesso do aplicativo da Mistral no GitHub. (2) Verifique os registros desses serviços em busca de atividades incomuns desde 4 de novembro de 2026. (3) Liste as tarefas que você executou nesses dias e os repositórios e arquivos que elas utilizaram; esse código pode ter sido exposto.",
+    "es": "Estos pasos son solo para quienes usaron Vibe el 3 o el 4 de noviembre de 2026 o recibieron el correo. (1) Revoca y reemplaza, en el servicio que los emitió, todos los secretos que podrían haber estado en esos sandboxes, incluidos los tokens de GitHub y las claves de API, y revisa el acceso de la aplicación de Mistral en GitHub. (2) Revisa los registros de esos servicios para detectar actividad inusual desde el 4 de noviembre de 2026. (3) Haz una lista de las tareas que ejecutaste esos días y de los repositorios y archivos que utilizaron; ese código puede haber quedado expuesto."
+   },
+   "sources": [
+    {
+     "name": {
+      "en": "eSecurity Planet (Dec 29, 2026)",
+      "pt": "eSecurity Planet (29 de dezembro de 2026, em inglês)",
+      "es": "eSecurity Planet (29 de diciembre de 2026, en inglés)"
+     },
+     "url": "https://www.esecurityplanet.com/threats/news-mistral-ai-vibe-sandbox-breach/"
+    },
+    {
+     "name": {
+      "en": "Computing.net (Dec 30, 2026)",
+      "pt": "Computing.net (30 de dezembro de 2026, em inglês)",
+      "es": "Computing.net (30 de diciembre de 2026, en inglés)"
+     },
+     "url": "https://computing.net/mistral-ai-breach-users-told-to-change-credentials-50-days-after-vibe-attack/"
+    },
+    {
+     "name": {
+      "en": "ScyScan (Dec 28, 2026)",
+      "pt": "ScyScan (28 de dezembro de 2026, em inglês)",
+      "es": "ScyScan (28 de diciembre de 2026, en inglés)"
+     },
+     "url": "https://www.scyscan.com/news/intruder-breached-mistral-ais-vibe-sandboxes-exposure-of-customer-code-and-secrets-unresolved/"
+    }
+   ]
   }
  ]
 }

@@ -41,3 +41,8 @@ The block is generated from the data file on every build, so rebuilds keep it. N
 4. Commit and deploy with `/workspace/deploy_ghpages_master.sh "..."`, after checking nobody else is mid-deploy.
 
 The build fails if the file contains the user's surname, "Stripe" or a `utm_` tracking parameter.
+
+## Entries without a video
+
+A sourced entry with no published video uses the same fields and sets `"video_url": ""`; no episode link is rendered.
+Short news uses an id starting with `news-` and `"break_kind": "news"`. In both cases, `published` is the Pacific Time date the entry is published on /new/.

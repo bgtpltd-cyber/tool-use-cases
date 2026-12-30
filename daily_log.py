@@ -156,11 +156,11 @@ def feed_xml(days, base):
 # (for example /new/#fix-ep6). To register a new episode, add an entry (see content/WBTW-FIXES.md).
 WBTW_FILE = os.path.join(HERE, "content", "wbtw-fixes.json")
 WBTW_LOCALES = {"": "en", "pt/": "pt", "es/": "es"}
-WBTW_ID_RE = re.compile(r"^fix-[a-z0-9]+(-[a-z0-9]+)*$")
+WBTW_ID_RE = re.compile(r"^(?:fix|news)-[a-z0-9]+(?:-[a-z0-9]+)*$")
 WBTW_LABELS = {
-    "en": {"error": "Error", "problem": "Problem", "fix": "Fix", "watch": "Watch the episode", "source": "Source", "sources": "Sources", "permalink": "Permalink"},
-    "pt": {"error": "Erro", "problem": "Problema", "fix": "Correção", "watch": "Assista ao episódio", "source": "Fonte", "sources": "Fontes", "permalink": "Link permanente"},
-    "es": {"error": "Error", "problem": "Problema", "fix": "Solución", "watch": "Mira el episodio", "source": "Fuente", "sources": "Fuentes", "permalink": "Enlace permanente"},
+    "en": {"news": "News", "action": "What builders should do", "error": "Error", "problem": "Problem", "fix": "Fix", "watch": "Watch the episode", "source": "Source", "sources": "Sources", "permalink": "Permalink"},
+    "pt": {"news": "Notícia", "action": "O que os desenvolvedores devem fazer", "error": "Erro", "problem": "Problema", "fix": "Correção", "watch": "Assista ao episódio", "source": "Fonte", "sources": "Fontes", "permalink": "Link permanente"},
+    "es": {"news": "Noticia", "action": "Qué deben hacer los desarrolladores", "error": "Error", "problem": "Problema", "fix": "Solución", "watch": "Mira el episodio", "source": "Fuente", "sources": "Fuentes", "permalink": "Enlace permanente"},
 }
 MONTHS_PT = ["janeiro","fevereiro","março","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro"]
 MONTHS_ES = ["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"]
@@ -190,14 +190,14 @@ def load_wbtw():
         seen.add(a)
         if not ISO_RE.match(ep.get("published", "")): raise ValueError(f'wbtw-fixes.json {a}: "published" must be YYYY-MM-DD')
         iso_date(ep["published"])
-        if ep.get("break_kind") not in ("error", "problem"): raise ValueError(f'wbtw-fixes.json {a}: "break_kind" must be "error" or "problem"')
+        if ep.get("break_kind") not in ("error", "problem", "news"): raise ValueError(f'wbtw-fixes.json {a}: "break_kind" must be "error" or "problem"')
         for k in ("label", "break", "fix"):
             v = ep.get(k, {})
             if not isinstance(v, dict) or not str(v.get("en", "")).strip(): raise ValueError(f'wbtw-fixes.json {a}: "{k}" needs "en"')
             # pt/es are optional: a missing one falls back to English (use this for exact English error strings)
         if not str(ep.get("tool", "")).strip(): raise ValueError(f'wbtw-fixes.json {a}: "tool" is required')
         v = ep.get("video_url", "")
-        if not (v.startswith("https://youtu.be/") or v.startswith("https://www.youtube.com/")):
+        if not ("video_url" in ep and v == "") and not (v.startswith("https://youtu.be/") or v.startswith("https://www.youtube.com/")):
             raise ValueError(f'wbtw-fixes.json {a}: "video_url" must be an https YouTube link')
         for src in ep.get("sources", []):
             u = src.get("url", "")
@@ -228,6 +228,8 @@ def wbtw_html(d, lang):
         pub = iso_date(ep["published"])
         kind = L[ep["break_kind"]]
         links = [f'<a href="{e(ep["video_url"])}" rel="noopener" target="_blank">{e(L["watch"])}</a>']
+        if not ep["video_url"]: links = []
+        fix_label = L["action"] if ep["break_kind"] == "news" else L["fix"]
         srcs = []
         for src in ep.get("sources", []):
             ext = ' rel="noopener" target="_blank"' if src["url"].startswith("https://") else ""
@@ -237,7 +239,7 @@ def wbtw_html(d, lang):
             f'<p class="wbtw-head"><b>{e(wbtw_t(ep["label"], lang))}</b> · {e(ep["tool"])} · <time datetime="{pub.isoformat()}">{wbtw_date(pub, lang)}</time>'
             f' <a class="dl-perma" href="#{a}">{e(L["permalink"])}</a></p>'
             f'<p><b>{e(kind)}:</b> {e(wbtw_t(ep["break"], lang))}</p>'
-            f'<p><b>{e(L["fix"])}:</b> {e(wbtw_t(ep["fix"], lang))}</p>'
+            f'<p><b>{e(fix_label)}:</b> {e(wbtw_t(ep["fix"], lang))}</p>'
             f'<p><small>{" · ".join(links + ([f'{e(L["sources"] if len(srcs) > 1 else L["source"])}: ' + " · ".join(srcs)] if srcs else []))}</small></p></li>')
     out += ['</ul>', '</section>']
     return "\n".join(out)
