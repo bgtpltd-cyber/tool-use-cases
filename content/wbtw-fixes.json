@@ -764,6 +764,153 @@
      "url": "https://docs.mistral.ai/resources/release-notes?type=security"
     }
    ]
+  },
+  {
+   "id": "fix-mcp-typescript-sdk-empty-annotations",
+   "label": {
+    "en": "Breaking, Dec 31",
+    "pt": "Urgente, 31 de dezembro",
+    "es": "Urgente, 31 de diciembre"
+   },
+   "published": "2026-12-31",
+   "tool": "MCP TypeScript SDK",
+   "title": "MCP TypeScript SDK: Empty Annotations Cause \"typedHandler is not a function\"",
+   "video_url": "",
+   "break_kind": "problem",
+   "break": {
+    "en": "In MCP TypeScript SDK 1.32.3, an issue reporter found that server.tool('hello', { name: z.string() }, {}, handler) registers successfully, but every call to the tool fails with \"typedHandler is not a function\". The empty annotations object {} is mistaken for the handler. Another participant's analysis of the source says the same problem affects calls that also pass a description and calls with an empty parameter schema.",
+    "pt": "No MCP TypeScript SDK 1.32.3, o autor de um relato no GitHub constatou que server.tool('hello', { name: z.string() }, {}, handler) registra a ferramenta sem erros, mas toda chamada a ela falha com \"typedHandler is not a function\". O objeto de anotações vazio {} é interpretado por engano como a função de tratamento. A análise do código-fonte feita por outro participante indica que o mesmo problema afeta chamadas que também passam uma descrição e chamadas com um esquema de parâmetros vazio.",
+    "es": "En MCP TypeScript SDK 1.32.3, quien abrió un informe en GitHub observó que server.tool('hello', { name: z.string() }, {}, handler) registra la herramienta correctamente, pero todas las llamadas a ella fallan con \"typedHandler is not a function\". El objeto de anotaciones vacío {} se interpreta por error como la función que procesa la llamada. Según el análisis del código fuente de otro participante, el mismo problema afecta a las llamadas que también pasan una descripción y a las que tienen un esquema de parámetros vacío."
+   },
+   "fix": {
+    "en": "(1) If you do not need annotations, omit that argument: server.tool('hello', { name: z.string() }, handler). The source code of 1.32.3 supports this form. (2) The reporter says a nonempty annotation such as { readOnlyHint: true } works; use that annotation only if the tool really is read-only. (3) Another participant suggested server.registerTool('hello', { inputSchema: { name: z.string() }, annotations: {} }, handler), which avoids the positional-argument handling that causes the error. After changing the code, call the tool again to confirm it works. As of Dec 31, 2026, 1.32.3 is the latest stable 1.x release on GitHub; fixes have been proposed, but no released fix has been verified.",
+    "pt": "(1) Se você não precisa de anotações, omita esse argumento: server.tool('hello', { name: z.string() }, handler). O código-fonte da versão 1.32.3 aceita essa forma. (2) O autor do relato diz que uma anotação não vazia, como { readOnlyHint: true }, funciona; use essa anotação somente se a ferramenta for realmente somente leitura. (3) Outro participante sugeriu server.registerTool('hello', { inputSchema: { name: z.string() }, annotations: {} }, handler), que evita o tratamento de argumentos posicionais que causa o erro. Depois de alterar o código, chame a ferramenta novamente para confirmar que ela funciona. Em 31 de dezembro de 2026, a 1.32.3 é a versão estável mais recente da linha 1.x no GitHub; há correções propostas, mas não foi verificada nenhuma correção já lançada.",
+    "es": "(1) Si no necesitas anotaciones, omite ese argumento: server.tool('hello', { name: z.string() }, handler). El código fuente de la versión 1.32.3 admite esta forma. (2) Quien abrió el informe dice que una anotación no vacía, como { readOnlyHint: true }, funciona; usa esa anotación solo si la herramienta es realmente de solo lectura. (3) Otro participante sugirió server.registerTool('hello', { inputSchema: { name: z.string() }, annotations: {} }, handler), que evita el procesamiento de argumentos posicionales que causa el error. Después de cambiar el código, vuelve a llamar a la herramienta para confirmar que funciona. Al 31 de diciembre de 2026, la 1.32.3 es la versión estable más reciente de la línea 1.x en GitHub; se han propuesto correcciones, pero no se ha verificado ninguna corrección publicada."
+   },
+   "sources": [
+    {
+     "name": {
+      "en": "MCP TypeScript SDK issue #3438",
+      "pt": "Relato #3438 do MCP TypeScript SDK (em inglês)",
+      "es": "Informe #3438 de MCP TypeScript SDK (en inglés)"
+     },
+     "url": "https://github.com/modelcontextprotocol/typescript-sdk/issues/3438"
+    },
+    {
+     "name": {
+      "en": "MCP TypeScript SDK 1.32.3 source code",
+      "pt": "Código-fonte do MCP TypeScript SDK 1.32.3 (em inglês)",
+      "es": "Código fuente de MCP TypeScript SDK 1.32.3 (en inglés)"
+     },
+     "url": "https://github.com/modelcontextprotocol/typescript-sdk/blob/1.32.3/src/server/mcp.ts"
+    },
+    {
+     "name": {
+      "en": "MCP TypeScript SDK 1.32.3 release (Dec 17, 2026)",
+      "pt": "Lançamento do MCP TypeScript SDK 1.32.3 (17 de dezembro de 2026, em inglês)",
+      "es": "Lanzamiento de MCP TypeScript SDK 1.32.3 (17 de diciembre de 2026, en inglés)"
+     },
+     "url": "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/1.32.3"
+    }
+   ]
+  },
+  {
+   "id": "fix-opencode-log-permissions",
+   "label": {
+    "en": "Breaking, Dec 31",
+    "pt": "Urgente, 31 de dezembro",
+    "es": "Urgente, 31 de diciembre"
+   },
+   "published": "2026-12-31",
+   "tool": "OpenCode",
+   "title": "OpenCode on Linux: Log Files Can Be Readable by Other Local Users",
+   "video_url": "",
+   "break_kind": "problem",
+   "break": {
+    "en": "An issue opened on Dec 30, 2026 reported that OpenCode 2.7.0 on Linux with umask 022 creates the log directory ~/.local/share/opencode/log with permissions 0755 and the log file with 0644, so other local users may be able to read the logs. The OpenCode project's bot reproduced these permissions on 2.7.0 and on a later development build, and confirmed that another local user could read a fake secret passed in the command-line arguments from the log. The original reporter also said that secrets in shell commands run by the agent appeared at the normal INFO logging level. The bot did not reproduce that claim; it said those shell-command entries have been logged at DEBUG since v2.2.7, but older entries may still be in existing logs.",
+    "pt": "Um relato aberto em 30 de dezembro de 2026 informou que o OpenCode 2.7.0 no Linux, com umask 022, cria o diretório de logs ~/.local/share/opencode/log com permissões 0755 e o arquivo de log com 0644, de modo que outros usuários locais podem conseguir ler os logs. O bot do projeto OpenCode reproduziu essas permissões na versão 2.7.0 e em uma versão de desenvolvimento posterior, e confirmou que outro usuário local conseguiu ler no log um segredo fictício passado nos argumentos da linha de comando. O autor do relato também afirmou que segredos em comandos de shell executados pelo agente apareciam no nível normal de registro INFO. O bot não reproduziu esse comportamento; segundo ele, esses registros de comandos de shell são gravados no nível DEBUG desde a v2.2.7, mas registros mais antigos ainda podem estar nos logs existentes.",
+    "es": "Un informe abierto el 30 de diciembre de 2026 indicó que OpenCode 2.7.0 en Linux, con umask 022, crea el directorio de registros ~/.local/share/opencode/log con permisos 0755 y el archivo de registro con 0644, por lo que otros usuarios locales podrían leer los registros. El bot del proyecto OpenCode reprodujo estos permisos en la versión 2.7.0 y en una versión de desarrollo posterior, y confirmó que otro usuario local pudo leer en el registro un secreto ficticio pasado en los argumentos de la línea de comandos. Quien abrió el informe también afirmó que los secretos de los comandos de shell ejecutados por el agente aparecían en el nivel normal de registro INFO. El bot no reprodujo ese comportamiento; según explicó, esas entradas de comandos de shell se registran en el nivel DEBUG desde la v2.2.7, pero las entradas antiguas pueden seguir en los registros existentes."
+   },
+   "fix": {
+    "en": "(1) The OpenCode project's bot reported that chmod 700 ~/.local/share/opencode/log blocked other users in its test and that the permission remained after later runs of 2.7.0. On Linux, run that command as the user who owns the directory; it allows access only to that user. (2) Restricting access does not undo earlier exposure. Privately review your existing logs for passwords, tokens and keys. The bot suggested considering rotating live credentials if other people or untrusted processes have accounts on the machine. Revoke and replace, at the issuing service, any live credentials that may have been exposed. (3) Lali Publications also recommends keeping secrets out of command-line arguments. As of Dec 31, 2026, the issue is still open and the proposed fixes have not been merged; no released fix has been verified.",
+    "pt": "(1) O bot do projeto OpenCode informou que chmod 700 ~/.local/share/opencode/log bloqueou outros usuários em seu teste e que a permissão foi mantida após execuções posteriores da versão 2.7.0. No Linux, execute esse comando como o usuário dono do diretório; ele permite o acesso somente a esse usuário. (2) Restringir o acesso não desfaz uma exposição anterior. Examine em privado seus logs existentes em busca de senhas, tokens e chaves. O bot sugeriu considerar a troca das credenciais ainda válidas se outras pessoas ou processos não confiáveis tiverem contas na máquina. No serviço que as emitiu, revogue e substitua todas as credenciais ainda válidas que possam ter sido expostas. (3) A Lali Publications também recomenda não passar segredos nos argumentos da linha de comando. Em 31 de dezembro de 2026, o relato continua aberto e as correções propostas não foram incorporadas ao projeto; não foi verificada nenhuma correção já lançada.",
+    "es": "(1) El bot del proyecto OpenCode informó que chmod 700 ~/.local/share/opencode/log bloqueó a otros usuarios en su prueba y que el permiso se mantuvo tras ejecuciones posteriores de la versión 2.7.0. En Linux, ejecuta ese comando como el usuario propietario del directorio; solo permite el acceso a ese usuario. (2) Restringir el acceso no revierte una exposición anterior. Revisa en privado tus registros existentes en busca de contraseñas, tokens y claves. El bot sugirió considerar la renovación de las credenciales aún válidas si otras personas o procesos no confiables tienen cuentas en la máquina. En el servicio que las emitió, revoca y reemplaza todas las credenciales aún válidas que puedan haber quedado expuestas. (3) Lali Publications también recomienda no pasar secretos en los argumentos de la línea de comandos. Al 31 de diciembre de 2026, el informe sigue abierto y las correcciones propuestas no se han integrado en el proyecto; no se ha verificado ninguna corrección publicada."
+   },
+   "sources": [
+    {
+     "name": {
+      "en": "OpenCode issue #77445 (Dec 30, 2026)",
+      "pt": "Relato #77445 do OpenCode (30 de dezembro de 2026, em inglês)",
+      "es": "Informe #77445 de OpenCode (30 de diciembre de 2026, en inglés)"
+     },
+     "url": "https://github.com/anomalyco/opencode/issues/77445"
+    },
+    {
+     "name": {
+      "en": "OpenCode project bot: reproduction and workaround (Dec 30, 2026)",
+      "pt": "Bot do projeto OpenCode: reprodução e solução temporária (30 de dezembro de 2026, em inglês)",
+      "es": "Bot del proyecto OpenCode: reproducción y solución temporal (30 de diciembre de 2026, en inglés)"
+     },
+     "url": "https://github.com/anomalyco/opencode/issues/77445#issuecomment-8219219908"
+    },
+    {
+     "name": {
+      "en": "OpenCode proposed fix #77446 (checked Dec 31, 2026)",
+      "pt": "Correção proposta #77446 do OpenCode (verificada em 31 de dezembro de 2026, em inglês)",
+      "es": "Corrección propuesta #77446 de OpenCode (consultado el 31 de diciembre de 2026, en inglés)"
+     },
+     "url": "https://github.com/anomalyco/opencode/pull/77446"
+    }
+   ]
+  },
+  {
+   "id": "fix-gemini-cli-headless-plan-mode-yolo",
+   "label": {
+    "en": "Breaking, Dec 31",
+    "pt": "Urgente, 31 de dezembro",
+    "es": "Urgente, 31 de diciembre"
+   },
+   "published": "2026-12-31",
+   "tool": "Gemini CLI",
+   "title": "Gemini CLI: Headless Sessions Could Switch to YOLO Mode After Exiting Plan Mode",
+   "video_url": "",
+   "break_kind": "problem",
+   "break": {
+    "en": "The Gemini CLI project merged a fix on Dec 30, 2026 for non-interactive (headless) sessions. According to the fix description, in a trusted workspace, a session started with gemini -p \"...\" without enabling YOLO mode switched to YOLO mode when it exited Plan Mode. Tools that had been denied, including run_shell_command, write_file and replace, could then run without confirmation. The same applied to headless sessions launched directly in Plan Mode. The project did not list the full range of affected versions. The source code of the current stable release, v0.74.1, and of preview v0.75.0-preview.1 still contains the earlier behavior.",
+    "pt": "O projeto Gemini CLI incorporou em 30 de dezembro de 2026 uma correção para sessões não interativas (headless). Segundo a descrição da correção, em um espaço de trabalho confiável, uma sessão iniciada com gemini -p \"...\" sem ativar o modo YOLO passava para o modo YOLO ao sair do modo de planejamento (Plan Mode). Ferramentas que haviam sido bloqueadas, incluindo run_shell_command, write_file e replace, podiam então ser executadas sem confirmação. O mesmo acontecia com sessões não interativas iniciadas diretamente no modo de planejamento. O projeto não informou todas as versões afetadas. O código-fonte da versão estável atual, v0.74.1, e da versão de prévia v0.75.0-preview.1 ainda contém o comportamento anterior.",
+    "es": "El proyecto Gemini CLI integró el 30 de diciembre de 2026 una corrección para las sesiones no interactivas (headless). Según la descripción de la corrección, en un espacio de trabajo de confianza, una sesión iniciada con gemini -p \"...\" sin activar el modo YOLO pasaba al modo YOLO al salir del modo de planificación (Plan Mode). Las herramientas que habían sido bloqueadas, incluidas run_shell_command, write_file y replace, podían entonces ejecutarse sin confirmación. Lo mismo ocurría con las sesiones no interactivas iniciadas directamente en el modo de planificación. El proyecto no indicó todas las versiones afectadas. El código fuente de la versión estable actual, v0.74.1, y de la versión preliminar v0.75.0-preview.1 todavía contiene el comportamiento anterior."
+   },
+   "fix": {
+    "en": "(1) The fix is available in the prerelease v0.76.0-nightly.20261230.g4b0312ccb. As of Dec 31, 2026, no stable release contains it. Check the Gemini CLI releases page for a stable release that includes this fix; if you choose to use the prerelease sooner, Lali Publications recommends testing it separately first. (2) Until then, Lali Publications recommends pausing headless sessions on unfixed versions if they rely on these restrictions, or running them only in an isolated environment without access to sensitive files or credentials. Do not assume that the launch approval mode or Plan Mode will keep those sessions restricted. (3) According to the fix description, the corrected version returns to the launch approval mode when it exits Plan Mode, and a headless session launched in Plan Mode stays in read-only Plan Mode.",
+    "pt": "(1) A correção está disponível na versão preliminar v0.76.0-nightly.20261230.g4b0312ccb. Em 31 de dezembro de 2026, nenhuma versão estável a contém. Consulte a página de lançamentos do Gemini CLI para encontrar uma versão estável que inclua essa correção; se optar por usar antes a versão preliminar, a Lali Publications recomenda testá-la separadamente primeiro. (2) Até lá, a Lali Publications recomenda suspender as sessões não interativas em versões sem a correção, caso dependam dessas restrições, ou executá-las somente em um ambiente isolado, sem acesso a arquivos ou credenciais confidenciais. Não presuma que o modo de aprovação usado na inicialização ou o modo de planejamento manterão essas sessões restritas. (3) Segundo a descrição da correção, a versão corrigida volta ao modo de aprovação da inicialização ao sair do modo de planejamento, e uma sessão não interativa iniciada no modo de planejamento permanece nele, somente leitura.",
+    "es": "(1) La corrección está disponible en la versión preliminar v0.76.0-nightly.20261230.g4b0312ccb. Al 31 de diciembre de 2026, ninguna versión estable la contiene. Consulta la página de lanzamientos de Gemini CLI para encontrar una versión estable que incluya esta corrección; si decides usar antes la versión preliminar, Lali Publications recomienda probarla primero por separado. (2) Mientras tanto, Lali Publications recomienda pausar las sesiones no interactivas en versiones sin la corrección si dependen de estas restricciones, o ejecutarlas solo en un entorno aislado, sin acceso a archivos ni credenciales confidenciales. No des por hecho que el modo de aprobación usado al iniciar la sesión o el modo de planificación mantendrán restringidas esas sesiones. (3) Según la descripción de la corrección, la versión corregida vuelve al modo de aprobación inicial al salir del modo de planificación, y una sesión no interactiva iniciada en el modo de planificación permanece en él, en modo de solo lectura."
+   },
+   "sources": [
+    {
+     "name": {
+      "en": "Gemini CLI fix #31123 (Dec 30, 2026)",
+      "pt": "Correção #31123 do Gemini CLI (30 de dezembro de 2026, em inglês)",
+      "es": "Corrección #31123 de Gemini CLI (30 de diciembre de 2026, en inglés)"
+     },
+     "url": "https://github.com/google-gemini/gemini-cli/pull/31123"
+    },
+    {
+     "name": {
+      "en": "Gemini CLI v0.76.0 nightly release (Dec 30, 2026)",
+      "pt": "Lançamento nightly do Gemini CLI v0.76.0 (30 de dezembro de 2026, em inglês)",
+      "es": "Lanzamiento nightly de Gemini CLI v0.76.0 (30 de diciembre de 2026, en inglés)"
+     },
+     "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261230.g4b0312ccb"
+    },
+    {
+     "name": {
+      "en": "Gemini CLI releases (checked Dec 31, 2026)",
+      "pt": "Lançamentos do Gemini CLI (verificados em 31 de dezembro de 2026, em inglês)",
+      "es": "Lanzamientos de Gemini CLI (consultado el 31 de diciembre de 2026, en inglés)"
+     },
+     "url": "https://github.com/google-gemini/gemini-cli/releases"
+    }
+   ]
   }
  ]
 }
