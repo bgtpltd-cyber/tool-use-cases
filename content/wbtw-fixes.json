@@ -922,7 +922,7 @@
    "published": "2026-12-31",
    "tool": "ChatGPT Desktop",
    "title": "ChatGPT Desktop Sent Local Code Diffs With Training and Analytics Off, Mooth Says",
-   "video_url": "",
+   "video_url": "https://youtu.be/0n6FWjadpHQ",
    "break_kind": "problem",
    "break": {
     "en": "Mooth (published by HelixGuard, LLC) reports that it tested macOS arm64 ChatGPT.app 26.1218.102019, build 49173. According to Mooth, an event named codex_turn_diff_event sends up to 1 MiB of plaintext workspace diffs per turn, including uncommitted edits and untracked files outside .gitignore, to chatgpt.com/backend-api/wham/analytics-events/events. Mooth says this happens even with the training toggles off and [analytics] enabled = false, and that the server returns HTTP 200. Per Mooth's reading of the code, not tests of each plan, the affected tiers are Free, Plus, Pro, and Team without Enterprise Zero Data Retention (ZDR); Enterprise ZDR, the standalone codex CLI, and Desktop API-key or custom-endpoint mode are unaffected. A separate GitHub report by jimmykane (openai/codex #71902) describes the same event on the Linux ARM64 desktop app, same version. Mooth notes that its capture cannot show whether OpenAI keeps the data or trains on it. As of our check on Dec 31, 2026, Lali Publications found no public response from OpenAI.",
