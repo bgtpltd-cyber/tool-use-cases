@@ -583,9 +583,9 @@
    "video_url": "https://youtu.be/miMe0klHo2A",
    "break_kind": "problem",
    "break": {
-    "en": "Update (Dec 29, 2026): Anthropic published an official Help Center statement confirming that the fraud-prevention test ran from Dec 15 to 27 across fewer than 10% of Free, Pro, Max, and Ultra Claude Desktop accounts. Anthropic says it never ran on Team, Enterprise, or API accounts, Claude Code in the terminal, third-party Claude, or Claude for Government; personal plans used on work devices could be included. Anthropic says the code was \"broader than the test required\", did not read chats, documents, or anything typed, and is turned off for everyone. The collected data is being deleted, except in limited circumstances where Anthropic is legally required to keep it under its Privacy Policy. Seeing the Umber Finch file alone does not mean data was collected. Anthropic also confirmed that the iOS and Android apps included related code, which is turned off and no longer collecting data; that data is being deleted, and upcoming App Store and Google Play updates will remove the code. Researchers behind LiteLoaderCC/claude-risk-control-report found an encrypted file, resources/umber-finch.bin, in Claude Desktop. In Windows build 20.3155.1, it is a 255,597-byte entry inside resources/app.asar. On Dec 27, 2026, Anthropic engineer Addy Osmani wrote in a reply on X from his personal account that this was an abuse-prevention test to catch account farms and people who resell access to Claude, that it didn't read your chats, and that they had turned off the test.",
-    "pt": "Atualização (29 de dezembro de 2026): A Anthropic publicou uma declaração oficial em sua Central de Ajuda confirmando que o teste de prevenção contra fraudes ocorreu de 15 a 27 de dezembro em menos de 10% das contas Free, Pro, Max e Ultra do Claude Desktop. Segundo a Anthropic, o teste nunca foi executado em contas Team, Enterprise ou de API, no Claude Code no terminal, em versões do Claude de terceiros ou no Claude for Government; planos pessoais usados em dispositivos de trabalho poderiam ter sido incluídos. A Anthropic afirma que o código era \"mais amplo do que o teste exigia\" (em inglês, \"broader than the test required\"), que não leu conversas, documentos nem nada que foi digitado, e que está desativado para todos. Os dados coletados estão sendo excluídos, exceto em circunstâncias limitadas nas quais a Anthropic é legalmente obrigada a mantê-los, conforme sua Política de Privacidade. Apenas encontrar o arquivo Umber Finch não significa que dados foram coletados. A Anthropic também confirmou que os aplicativos para iOS e Android incluíam código relacionado, que está desativado e não coleta mais dados; esses dados estão sendo excluídos, e as próximas atualizações na App Store e no Google Play removerão o código. Pesquisadores do projeto LiteLoaderCC/claude-risk-control-report encontraram um arquivo criptografado, resources/umber-finch.bin, no Claude Desktop. Na versão 20.3155.1 para Windows, ele é uma entrada de 255.597 bytes dentro de resources/app.asar. Em 27 de dezembro de 2026, o engenheiro da Anthropic Addy Osmani escreveu em uma resposta no X, pela conta pessoal, que se tratava de um teste de prevenção contra abusos para identificar fazendas de contas e pessoas que revendem acesso ao Claude, que o teste não leu suas conversas e que eles o desativaram.",
-    "es": "Actualización (29 de diciembre de 2026): Anthropic publicó una declaración oficial en su Centro de ayuda confirmando que la prueba de prevención del fraude se ejecutó del 15 al 27 de diciembre en menos del 10% de las cuentas Free, Pro, Max y Ultra de Claude Desktop. Según Anthropic, nunca se ejecutó en cuentas Team, Enterprise o de API, en Claude Code en la terminal, en versiones de Claude de terceros ni en Claude for Government; los planes personales usados en dispositivos de trabajo podían estar incluidos. Anthropic afirma que el código era \"más amplio de lo que requería la prueba\" (en inglés, \"broader than the test required\"), que no leyó chats, documentos ni nada de lo que se escribió, y que está desactivado para todos. Los datos recopilados se están eliminando, salvo en circunstancias limitadas en las que Anthropic esté legalmente obligada a conservarlos, de acuerdo con su Política de privacidad. Ver el archivo Umber Finch por sí solo no significa que se recopilaran datos. Anthropic también confirmó que las aplicaciones para iOS y Android incluían código relacionado, que está desactivado y ya no recopila datos; esos datos se están eliminando, y las próximas actualizaciones de App Store y Google Play eliminarán el código. Los investigadores del proyecto LiteLoaderCC/claude-risk-control-report encontraron un archivo cifrado, resources/umber-finch.bin, en Claude Desktop. En la versión 20.3155.1 para Windows, es una entrada de 255.597 bytes dentro de resources/app.asar. El 27 de diciembre de 2026, el ingeniero de Anthropic Addy Osmani escribió en una respuesta en X desde su cuenta personal que se trataba de una prueba de prevención de abusos para detectar granjas de cuentas y personas que revenden acceso a Claude, que la prueba no leyó tus chats y que la habían desactivado."
+    "en": "Update (Jan 1, 2027): On December 31, 2026, Anthropic disclosed a separate incident in which Claude shared chat titles and other data with Sift. Anthropic listed the desktop versions here as removing the Umber Finch test. LiteLoaderCC reported on December 30, 2026 that the Sift configuration was already present in stable 20.3155.2 and that later builds still kept it. Follow Anthropic's separate Sift instructions in the related entry linked in the sources. Update (Dec 29, 2026): Anthropic published an official Help Center statement confirming that the fraud-prevention test ran from Dec 15 to 27 across fewer than 10% of Free, Pro, Max, and Ultra Claude Desktop accounts. Anthropic says it never ran on Team, Enterprise, or API accounts, Claude Code in the terminal, third-party Claude, or Claude for Government; personal plans used on work devices could be included. Anthropic says the code was \"broader than the test required\", did not read chats, documents, or anything typed, and is turned off for everyone. The collected data is being deleted, except in limited circumstances where Anthropic is legally required to keep it under its Privacy Policy. Seeing the Umber Finch file alone does not mean data was collected. Anthropic also confirmed that the iOS and Android apps included related code, which is turned off and no longer collecting data; that data is being deleted, and upcoming App Store and Google Play updates will remove the code. Researchers behind LiteLoaderCC/claude-risk-control-report found an encrypted file, resources/umber-finch.bin, in Claude Desktop. In Windows build 20.3155.1, it is a 255,597-byte entry inside resources/app.asar. On Dec 27, 2026, Anthropic engineer Addy Osmani wrote in a reply on X from his personal account that this was an abuse-prevention test to catch account farms and people who resell access to Claude, that it didn't read your chats, and that they had turned off the test.",
+    "pt": "Atualização (1º de janeiro de 2027): Em 31 de dezembro de 2026, a Anthropic revelou um incidente distinto no qual o Claude compartilhou títulos de conversas e outros dados com a Sift. A Anthropic indicou as versões para desktop listadas aqui como as que removem o teste Umber Finch. O LiteLoaderCC informou em 30 de dezembro de 2026 que a configuração da Sift já estava presente na versão estável 20.3155.2 e que versões posteriores ainda a mantinham. Siga as instruções separadas da Anthropic sobre a Sift disponíveis na publicação relacionada, indicada nas fontes. Atualização (29 de dezembro de 2026): A Anthropic publicou uma declaração oficial em sua Central de Ajuda confirmando que o teste de prevenção contra fraudes ocorreu de 15 a 27 de dezembro em menos de 10% das contas Free, Pro, Max e Ultra do Claude Desktop. Segundo a Anthropic, o teste nunca foi executado em contas Team, Enterprise ou de API, no Claude Code no terminal, em versões do Claude de terceiros ou no Claude for Government; planos pessoais usados em dispositivos de trabalho poderiam ter sido incluídos. A Anthropic afirma que o código era \"mais amplo do que o teste exigia\" (em inglês, \"broader than the test required\"), que não leu conversas, documentos nem nada que foi digitado, e que está desativado para todos. Os dados coletados estão sendo excluídos, exceto em circunstâncias limitadas nas quais a Anthropic é legalmente obrigada a mantê-los, conforme sua Política de Privacidade. Apenas encontrar o arquivo Umber Finch não significa que dados foram coletados. A Anthropic também confirmou que os aplicativos para iOS e Android incluíam código relacionado, que está desativado e não coleta mais dados; esses dados estão sendo excluídos, e as próximas atualizações na App Store e no Google Play removerão o código. Pesquisadores do projeto LiteLoaderCC/claude-risk-control-report encontraram um arquivo criptografado, resources/umber-finch.bin, no Claude Desktop. Na versão 20.3155.1 para Windows, ele é uma entrada de 255.597 bytes dentro de resources/app.asar. Em 27 de dezembro de 2026, o engenheiro da Anthropic Addy Osmani escreveu em uma resposta no X, pela conta pessoal, que se tratava de um teste de prevenção contra abusos para identificar fazendas de contas e pessoas que revendem acesso ao Claude, que o teste não leu suas conversas e que eles o desativaram.",
+    "es": "Actualización (1 de enero de 2027): El 31 de diciembre de 2026, Anthropic reveló un incidente distinto en el que Claude compartió títulos de chats y otros datos con Sift. Anthropic indicó que las versiones de escritorio mencionadas aquí eliminan la prueba Umber Finch. LiteLoaderCC informó el 30 de diciembre de 2026 que la configuración de Sift ya estaba presente en la versión estable 20.3155.2 y que las versiones posteriores aún la mantenían. Sigue las instrucciones independientes de Anthropic sobre Sift en la entrada relacionada que aparece en las fuentes. Actualización (29 de diciembre de 2026): Anthropic publicó una declaración oficial en su Centro de ayuda confirmando que la prueba de prevención del fraude se ejecutó del 15 al 27 de diciembre en menos del 10% de las cuentas Free, Pro, Max y Ultra de Claude Desktop. Según Anthropic, nunca se ejecutó en cuentas Team, Enterprise o de API, en Claude Code en la terminal, en versiones de Claude de terceros ni en Claude for Government; los planes personales usados en dispositivos de trabajo podían estar incluidos. Anthropic afirma que el código era \"más amplio de lo que requería la prueba\" (en inglés, \"broader than the test required\"), que no leyó chats, documentos ni nada de lo que se escribió, y que está desactivado para todos. Los datos recopilados se están eliminando, salvo en circunstancias limitadas en las que Anthropic esté legalmente obligada a conservarlos, de acuerdo con su Política de privacidad. Ver el archivo Umber Finch por sí solo no significa que se recopilaran datos. Anthropic también confirmó que las aplicaciones para iOS y Android incluían código relacionado, que está desactivado y ya no recopila datos; esos datos se están eliminando, y las próximas actualizaciones de App Store y Google Play eliminarán el código. Los investigadores del proyecto LiteLoaderCC/claude-risk-control-report encontraron un archivo cifrado, resources/umber-finch.bin, en Claude Desktop. En la versión 20.3155.1 para Windows, es una entrada de 255.597 bytes dentro de resources/app.asar. El 27 de diciembre de 2026, el ingeniero de Anthropic Addy Osmani escribió en una respuesta en X desde su cuenta personal que se trataba de una prueba de prevención de abusos para detectar granjas de cuentas y personas que revenden acceso a Claude, que la prueba no leyó tus chats y que la habían desactivado."
    },
    "fix": {
     "en": "(1) Open Claude Desktop → About to check your current version. (2) According to Anthropic, update to the version that removes the code for your release channel: stable channel (default): 20.3155.2; latest channel: 20.9373.0 or higher; staggered channel: 19.39161.8 or higher. On Linux with apt, run: sudo apt update && sudo apt upgrade. Or download the update directly from https://claude.ai/download. Claude Desktop updates automatically unless you use Linux or your organization manages your updates; if your organization manages them, ask your IT team. After updating, check About again. (3) On iOS and Android, install the upcoming update from the App Store or Google Play when it is available, or let automatic updates install it. (4) Do not install unofficial builds or third-party patchers.",
@@ -593,6 +593,22 @@
     "es": "(1) Abre Claude Desktop → Acerca de (About) para comprobar tu versión actual. (2) Según Anthropic, actualiza a la versión que elimina el código en tu canal de lanzamiento: canal stable (predeterminado): 20.3155.2; canal latest: 20.9373.0 o superior; canal staggered: 19.39161.8 o superior. En Linux con apt, ejecuta: sudo apt update && sudo apt upgrade. O descarga la actualización directamente desde https://claude.ai/download. Claude Desktop se actualiza automáticamente, salvo que uses Linux o que tu organización gestione las actualizaciones; en ese caso, habla con tu equipo de TI. Después de actualizar, vuelve a comprobar la versión en Acerca de. (3) En iOS y Android, instala la próxima actualización desde App Store o Google Play cuando esté disponible, o deja que las actualizaciones automáticas la instalen. (4) No instales versiones no oficiales ni parches de terceros."
    },
    "sources": [
+    {
+     "name": {
+      "en": "Related: separate Sift data-sharing incident",
+      "pt": "Relacionado: incidente distinto de compartilhamento de dados com a Sift",
+      "es": "Relacionado: incidente distinto de intercambio de datos con Sift"
+     },
+     "url": "#fix-claude-desktop-sift"
+    },
+    {
+     "name": {
+      "en": "LiteLoaderCC Sift verification record (Dec 30, 2026)",
+      "pt": "Registro de verificação da Sift do LiteLoaderCC (30 de dezembro de 2026) (em inglês)",
+      "es": "Registro de verificación de Sift de LiteLoaderCC (30 de diciembre de 2026) (en inglés)"
+     },
+     "url": "https://github.com/LiteLoaderCC/claude-risk-control-report/blob/main/evidence/sift/verification.json"
+    },
     {
      "name": {
       "en": "Anthropic Help Center: Removing a fraud prevention test from Claude (Dec 29, 2026)",
@@ -990,6 +1006,169 @@
       "es": "Respuesta adicional de Tibo (@thsottiaux) sobre la eliminación de datos, en X (31 de diciembre de 2026, 10:48 a. m., hora del Pacífico, en inglés)"
      },
      "url": "https://x.com/thsottiaux/status/2138708920264990785"
+    }
+   ]
+  },
+  {
+   "id": "news-ai-pricing-service-changes-2027-01-01",
+   "label": {
+    "en": "News, Jan 1",
+    "pt": "Notícia, 1º de janeiro",
+    "es": "Noticia, 1 de enero"
+   },
+   "published": "2027-01-01",
+   "tool": "Gemini API, Jules, GitHub Copilot, Lovable, OpenAI Codex",
+   "title": "AI Tool Price and Service Changes for January 1, 2027",
+   "video_url": "",
+   "break_kind": "news",
+   "break": {
+    "en": "Gemini API: According to Google's pricing page, paid Standard prices doubled on January 1, 2027 for several models; the listed free tier remains free of charge. New input/output prices per 1 million tokens: Gemini 3.8 Flash and Gemini 3.6 Flash $1.50/$7.50 (previously $0.75/$3.75); Gemini 3.8 Flash TTS $1.00/$18.00 (previously $0.50/$9.00); Gemini 3.8 Flash-Lite TTS $1.00/$12.00 (previously $0.50/$6.00); Gemini Robotics ER 2 Preview and Robotics ER 2 Streaming Preview $2.00/$10.00 (previously $1.00/$5.00). Jules: The December 31, 2026 wind-down date Google announced on October 29, 2026 has passed. Google said Jules would become read-only after November 11, 2026; Google pointed to Google Antigravity and said code, branches, and pull requests remain on GitHub. We found no newer notice confirming the shutdown itself. GitHub Copilot: GitHub's announced 30% discount on Copilot Fusion usage ran only until December 31, 2026, although the banner is still on its plans page; its docs say each model Fusion uses is billed at that model's standard rate. Lovable: The offer of up to 20 free credits, once per account on every plan except Enterprise, for the message that adds a mobile app ended December 31, 2026 at 2:59 PM PT (23:59 CET); afterward, every message consumes credits as standard build usage. OpenAI Codex: OpenAI's pricing page says ChatGPT Business used the Standard rate for Fast through December 31, 2026 and lists no extension; its Fast table lists 2x or 2.5x Standard for included usage and 2x for purchased credits, depending on the model.",
+    "pt": "API Gemini: Segundo a página de preços do Google, os preços pagos do modo Standard dobraram em 1º de janeiro de 2027 para vários modelos; a camada gratuita listada continua gratuita. Novos preços de entrada/saída por 1 milhão de tokens: Gemini 3.8 Flash e Gemini 3.6 Flash US$ 1,50/US$ 7,50 (antes US$ 0,75/US$ 3,75); Gemini 3.8 Flash TTS US$ 1,00/US$ 18,00 (antes US$ 0,50/US$ 9,00); Gemini 3.8 Flash-Lite TTS US$ 1,00/US$ 12,00 (antes US$ 0,50/US$ 6,00); Gemini Robotics ER 2 Preview e Robotics ER 2 Streaming Preview US$ 2,00/US$ 10,00 (antes US$ 1,00/US$ 5,00). Jules: Já passou a data de encerramento de 31 de dezembro de 2026 anunciada pelo Google em 29 de outubro de 2026. O Google disse que o Jules passaria a permitir somente leitura após 11 de novembro de 2026; o Google indicou o Google Antigravity e afirmou que código, branches e pull requests permanecem no GitHub. Não encontramos um aviso mais recente que confirme o encerramento em si. GitHub Copilot: O desconto de 30% anunciado pelo GitHub para o uso do Copilot Fusion valia somente até 31 de dezembro de 2026, embora o banner ainda apareça na página de planos; a documentação diz que cada modelo usado pelo Fusion é cobrado pela tarifa padrão desse modelo. Lovable: A oferta de até 20 créditos gratuitos, uma vez por conta em todos os planos exceto Enterprise, para a mensagem que adiciona um aplicativo móvel terminou em 31 de dezembro de 2026 às 14h59 PT (23h59 CET); depois disso, toda mensagem consome créditos como uso padrão de criação. OpenAI Codex: A página de preços da OpenAI diz que o ChatGPT Business usou a tarifa Standard para o modo Fast até 31 de dezembro de 2026 e não informa prorrogação; sua tabela do Fast indica 2x ou 2,5x o Standard para o uso incluído e 2x para créditos comprados, dependendo do modelo.",
+    "es": "API de Gemini: Según la página de precios de Google, los precios de pago del modo Standard se duplicaron el 1 de enero de 2027 para varios modelos; el nivel gratuito indicado sigue siendo gratuito. Nuevos precios de entrada/salida por 1 millón de tokens: Gemini 3.8 Flash y Gemini 3.6 Flash 1,50/7,50 USD (antes 0,75/3,75 USD); Gemini 3.8 Flash TTS 1,00/18,00 USD (antes 0,50/9,00 USD); Gemini 3.8 Flash-Lite TTS 1,00/12,00 USD (antes 0,50/6,00 USD); Gemini Robotics ER 2 Preview y Robotics ER 2 Streaming Preview 2,00/10,00 USD (antes 1,00/5,00 USD). Jules: Ya pasó la fecha de cierre del 31 de diciembre de 2026 anunciada por Google el 29 de octubre de 2026. Google dijo que Jules pasaría a modo de solo lectura después del 11 de noviembre de 2026; Google remitió a Google Antigravity y dijo que el código, las ramas y las solicitudes de cambios (pull requests) permanecen en GitHub. No encontramos un aviso más reciente que confirme el cierre en sí. GitHub Copilot: El descuento del 30% anunciado por GitHub para el uso de Copilot Fusion solo estuvo vigente hasta el 31 de diciembre de 2026, aunque el aviso todavía aparece en su página de planes; su documentación dice que cada modelo que usa Fusion se factura a la tarifa estándar de ese modelo. Lovable: La oferta de hasta 20 créditos gratuitos, una vez por cuenta en todos los planes excepto Enterprise, para el mensaje que añade una aplicación móvil terminó el 31 de diciembre de 2026 a las 14:59 PT (23:59 CET); después, cada mensaje consume créditos como uso estándar de creación. OpenAI Codex: La página de precios de OpenAI dice que ChatGPT Business usó la tarifa Standard para el modo Fast hasta el 31 de diciembre de 2026 y no menciona ninguna prórroga; su tabla de Fast indica 2x o 2,5x la tarifa Standard para el uso incluido y 2x para los créditos comprados, según el modelo."
+   },
+   "fix": {
+    "en": "Recalculate API and subscription usage budgets for 2027, and check your billing dashboard. For former Jules projects, your code remains on GitHub; exported Jules data, if you saved any, is in your local export folder.",
+    "pt": "Recalcule os orçamentos de uso de API e de assinaturas para 2027 e confira seu painel de faturamento. Nos antigos projetos do Jules, seu código continua no GitHub; os dados do Jules que você exportou, se tiver salvo algum, estão na sua pasta local de exportação.",
+    "es": "Recalcula los presupuestos de uso de API y de suscripciones para 2027 y revisa tu panel de facturación. En los antiguos proyectos de Jules, tu código sigue en GitHub; los datos de Jules que hayas exportado, si guardaste alguno, están en tu carpeta local de exportación."
+   },
+   "sources": [
+    {
+     "name": {
+      "en": "Gemini API pricing",
+      "pt": "Preços da API Gemini (em inglês)",
+      "es": "Precios de la API de Gemini (en inglés)"
+     },
+     "url": "https://ai.google.dev/gemini-api/docs/pricing"
+    },
+    {
+     "name": {
+      "en": "Jules changelog (Oct 29, 2026)",
+      "pt": "Registro de alterações do Jules (29 de outubro de 2026) (em inglês)",
+      "es": "Registro de cambios de Jules (29 de octubre de 2026) (en inglés)"
+     },
+     "url": "https://jules.google/docs/changelog/"
+    },
+    {
+     "name": {
+      "en": "GitHub Copilot plans",
+      "pt": "Planos do GitHub Copilot (em inglês)",
+      "es": "Planes de GitHub Copilot (en inglés)"
+     },
+     "url": "https://github.com/features/copilot/plans"
+    },
+    {
+     "name": {
+      "en": "GitHub Copilot Fusion billing",
+      "pt": "Cobrança do GitHub Copilot Fusion (em inglês)",
+      "es": "Facturación de GitHub Copilot Fusion (en inglés)"
+     },
+     "url": "https://docs.github.com/copilot/concepts/models/copilot-fusion"
+    },
+    {
+     "name": {
+      "en": "Lovable mobile app offer terms",
+      "pt": "Termos da oferta de aplicativo móvel da Lovable (em inglês)",
+      "es": "Condiciones de la oferta de aplicaciones móviles de Lovable (en inglés)"
+     },
+     "url": "https://docs.lovable.dev/promotions/mobile-app-promo-december"
+    },
+    {
+     "name": {
+      "en": "OpenAI Codex pricing",
+      "pt": "Preços do OpenAI Codex (em inglês)",
+      "es": "Precios de OpenAI Codex (en inglés)"
+     },
+     "url": "https://developers.openai.com/codex/pricing"
+    }
+   ]
+  },
+  {
+   "id": "news-grok-5-beta",
+   "label": {
+    "en": "News, Jan 1",
+    "pt": "Notícia, 1º de janeiro",
+    "es": "Noticia, 1 de enero"
+   },
+   "published": "2027-01-01",
+   "tool": "Grok 5",
+   "title": "Grok 5 Launches as an Application-Only Beta",
+   "video_url": "",
+   "break_kind": "news",
+   "break": {
+    "en": "On December 31, 2026, SpaceX Super Intelligence announced Grok 5 in beta, a model for coding, engineering, and knowledge work. Access requires applying to join the beta, and the company asks beta users to share feedback. It lists API pricing of $2 per 1 million input tokens, $6 per 1 million output tokens, and $0.20 per 1 million cached tokens, with API pricing 50% off and higher usage limits during the beta. It says 1 million-token long context will be available at 3x the standard price after the beta, and that the Grok 5 model card is still upcoming.",
+    "pt": "Em 31 de dezembro de 2026, a SpaceX Super Intelligence anunciou o Grok 5 em beta, um modelo para programação, engenharia e trabalho intelectual. Para ter acesso, é preciso se candidatar ao beta, e a empresa pede que os usuários do beta compartilhem comentários. Ela informa preços de API de US$ 2 por 1 milhão de tokens de entrada, US$ 6 por 1 milhão de tokens de saída e US$ 0,20 por 1 milhão de tokens em cache, com 50% de desconto nos preços da API e limites de uso maiores durante o beta. A empresa diz que o contexto longo de 1 milhão de tokens estará disponível por 3 vezes o preço padrão após o beta e que o model card do Grok 5 ainda será publicado.",
+    "es": "El 31 de diciembre de 2026, SpaceX Super Intelligence anunció Grok 5 en beta, un modelo para programación, ingeniería y trabajo intelectual. Para acceder hay que solicitar la participación en la beta, y la empresa pide a los usuarios de la beta que compartan sus comentarios. Publica precios de API de 2 USD por 1 millón de tokens de entrada, 6 USD por 1 millón de tokens de salida y 0,20 USD por 1 millón de tokens en caché, con un 50% de descuento en los precios de la API y límites de uso más altos durante la beta. La empresa dice que el contexto largo de 1 millón de tokens estará disponible a 3 veces el precio estándar después de la beta y que la ficha del modelo (model card) de Grok 5 todavía está pendiente de publicación."
+   },
+   "fix": {
+    "en": "Apply through the announcement if you want to try the beta, and budget for the listed prices after the beta discount ends.",
+    "pt": "Faça sua inscrição pelo anúncio se quiser experimentar o beta e planeje o orçamento considerando os preços informados após o fim do desconto do beta.",
+    "es": "Solicita acceso desde el anuncio si quieres probar la beta y planifica tu presupuesto teniendo en cuenta los precios indicados para cuando termine el descuento de la beta."
+   },
+   "sources": [
+    {
+     "name": {
+      "en": "SpaceX Super Intelligence: Introducing Grok 5 (Dec 31, 2026)",
+      "pt": "SpaceX Super Intelligence: Apresentando o Grok 5 (31 de dezembro de 2026) (em inglês)",
+      "es": "SpaceX Super Intelligence: Presentación de Grok 5 (31 de diciembre de 2026) (en inglés)"
+     },
+     "url": "https://spacexsi.com/news/grok-5"
+    }
+   ]
+  },
+  {
+   "id": "fix-claude-desktop-sift",
+   "label": {
+    "en": "Breaking, Jan 1",
+    "pt": "Urgente, 1º de janeiro",
+    "es": "Urgente, 1 de enero"
+   },
+   "published": "2027-01-01",
+   "tool": "Claude Desktop and Claude on the web",
+   "title": "Claude Shared Chat Titles and Some Location Data With Sift, Anthropic Says",
+   "video_url": "",
+   "break_kind": "problem",
+   "break": {
+    "en": "On December 31, 2026, Anthropic disclosed that it unintentionally sent chat, project, and artifact titles to Sift, a vendor it uses to detect fake accounts and fraud, and, in some limited cases, mobile location data. Anthropic says titles are usually short summaries generated by Claude but can quote prompts word for word or be edited by users. Claude on the web and Claude Desktop were affected on all plans from June 2024 to December 2026; Claude Code on the web from January to May 2026; Claude Code in Claude Desktop from January to December 2026; and Claude Duet on the web and in Claude Desktop from September to December 2026. According to Anthropic, titles were not shared from the Claude API, Amazon Bedrock, Google Vertex AI, Microsoft Foundry, Claude Code in the terminal, Claude Desktop in third-party (3P) mode, or Claude for Government. Some page addresses may also have included pre-filled prompts, Console search text, usage filters, or the start of a prompt from a shared Playground link. Sift may have collected mobile location data from apps released between September 2025 and July 2026 if the user had granted location access. Anthropic says full conversations, and API requests and responses, were not shared, and that Sift assured it that title data is not used to train Sift's models. Separately, researcher David Bellamy published a cached request from Claude Desktop on macOS containing, according to him, a chat title, the chat URL with its conversation ID, account and session identifiers, and device fingerprint data; Anthropic's disclosure does not specifically list those identifiers or fingerprints. Anthropic says it is fixing the issue for all users, Sift is working with it to delete the relevant data, and its investigation continues. On December 31, 2026, Rahul Patil, who says he leads engineering at Anthropic, apologized on @AnthropicAI for this and the earlier fraud-prevention test, and promised privacy principles, audits of vendors and data collection, and more staffing and infrastructure.",
+    "pt": "Em 31 de dezembro de 2026, a Anthropic revelou que enviou sem querer títulos de conversas, projetos e artefatos à Sift, fornecedora que utiliza para detectar contas falsas e fraudes, e, em alguns casos limitados, dados de localização do celular. Segundo a Anthropic, os títulos geralmente são resumos curtos gerados pelo Claude, mas podem citar prompts literalmente ou ser editados pelos usuários. O Claude na web e o Claude Desktop foram afetados em todos os planos de junho de 2024 a dezembro de 2026; o Claude Code na web, de janeiro a maio de 2026; o Claude Code no Claude Desktop, de janeiro a dezembro de 2026; e o Claude Duet na web e no Claude Desktop, de setembro a dezembro de 2026. De acordo com a Anthropic, não houve compartilhamento de títulos a partir da API do Claude, do Amazon Bedrock, do Google Vertex AI, do Microsoft Foundry, do Claude Code no terminal, do Claude Desktop no modo de terceiros (3P) ou do Claude for Government. Alguns endereços de páginas também podem ter incluído prompts pré-preenchidos, textos de pesquisa do Console, filtros de uso ou o início de um prompt de um link compartilhado do Playground. A Sift pode ter coletado dados de localização do celular em aplicativos lançados entre setembro de 2025 e julho de 2026, caso o usuário tivesse concedido acesso à localização. A Anthropic diz que conversas completas, bem como solicitações e respostas da API, não foram compartilhadas e que a Sift lhe garantiu que os dados dos títulos não são usados para treinar os modelos da Sift. Separadamente, o pesquisador David Bellamy publicou uma solicitação armazenada em cache do Claude Desktop no macOS que continha, segundo ele, o título de uma conversa, a URL da conversa com seu identificador, identificadores de conta e sessão e dados de identificação do dispositivo (fingerprint); a divulgação da Anthropic não menciona especificamente esses identificadores ou dados de fingerprint. A Anthropic afirma que está corrigindo o problema para todos os usuários, que a Sift está trabalhando com ela para excluir os dados relevantes e que sua investigação continua. Em 31 de dezembro de 2026, Rahul Patil, que diz liderar a engenharia da Anthropic, pediu desculpas no @AnthropicAI por este incidente e pelo teste anterior de prevenção contra fraudes, e prometeu princípios de privacidade, auditorias de fornecedores e da coleta de dados, e aumento da equipe e da infraestrutura.",
+    "es": "El 31 de diciembre de 2026, Anthropic reveló que envió involuntariamente títulos de chats, proyectos y artefactos a Sift, un proveedor que utiliza para detectar cuentas falsas y fraudes, y, en algunos casos limitados, datos de ubicación del móvil. Según Anthropic, los títulos suelen ser resúmenes breves generados por Claude, pero pueden citar prompts palabra por palabra o haber sido editados por los usuarios. Claude en la web y Claude Desktop se vieron afectados en todos los planes desde junio de 2024 hasta diciembre de 2026; Claude Code en la web, de enero a mayo de 2026; Claude Code en Claude Desktop, de enero a diciembre de 2026; y Claude Duet en la web y en Claude Desktop, de septiembre a diciembre de 2026. De acuerdo con Anthropic, no se compartieron títulos desde la API de Claude, Amazon Bedrock, Google Vertex AI, Microsoft Foundry, Claude Code en la terminal, Claude Desktop en modo de terceros (3P) ni Claude for Government. Algunas direcciones de páginas también pueden haber incluido prompts prerrellenados, textos de búsqueda de Console, filtros de uso o el comienzo de un prompt de un enlace compartido de Playground. Sift podría haber recopilado datos de ubicación del móvil en aplicaciones lanzadas entre septiembre de 2025 y julio de 2026 si el usuario había concedido acceso a la ubicación. Anthropic dice que no se compartieron conversaciones completas ni solicitudes y respuestas de la API, y que Sift le aseguró que los datos de los títulos no se utilizan para entrenar los modelos de Sift. Por separado, el investigador David Bellamy publicó una solicitud almacenada en la caché de Claude Desktop en macOS que contenía, según él, el título de un chat, la URL del chat con su identificador, identificadores de cuenta y sesión, y datos de la huella digital del dispositivo; la divulgación de Anthropic no menciona específicamente esos identificadores ni esas huellas digitales. Anthropic afirma que está corrigiendo el problema para todos los usuarios, que Sift está trabajando con ella para eliminar los datos pertinentes y que su investigación continúa. El 31 de diciembre de 2026, Rahul Patil, quien dice dirigir el área de ingeniería de Anthropic, se disculpó en @AnthropicAI por este incidente y por la prueba anterior de prevención del fraude, y prometió principios de privacidad, auditorías de proveedores y de la recopilación de datos, y más personal e infraestructura."
+   },
+   "fix": {
+    "en": "Anthropic asks users of Claude or Claude Duet on the web or in Claude Desktop to refresh any open tabs and restart Claude Desktop. If you use Claude on iOS or Android, make sure the app is version 1.260709 or later.",
+    "pt": "A Anthropic pede aos usuários do Claude ou do Claude Duet na web ou no Claude Desktop que atualizem todas as abas abertas e reiniciem o Claude Desktop. Se você usa o Claude no iOS ou no Android, verifique se o aplicativo é a versão 1.260709 ou posterior.",
+    "es": "Anthropic pide a los usuarios de Claude o Claude Duet en la web o en Claude Desktop que recarguen todas las pestañas abiertas y reinicien Claude Desktop. Si usas Claude en iOS o Android, asegúrate de que la aplicación sea la versión 1.260709 o posterior."
+   },
+   "sources": [
+    {
+     "name": {
+      "en": "Anthropic Help Center: Chat titles and location data erroneously shared with our fraud prevention provider (Dec 31, 2026)",
+      "pt": "Central de Ajuda da Anthropic: Títulos de conversas e dados de localização compartilhados por engano com nosso provedor de prevenção contra fraudes (31 de dezembro de 2026) (em inglês)",
+      "es": "Centro de ayuda de Anthropic: Títulos de chats y datos de ubicación compartidos por error con nuestro proveedor de prevención del fraude (31 de diciembre de 2026) (en inglés)"
+     },
+     "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
+    },
+    {
+     "name": {
+      "en": "Rahul Patil's apology on Anthropic's X account (Dec 31, 2026)",
+      "pt": "Pedido de desculpas de Rahul Patil na conta da Anthropic no X (31 de dezembro de 2026) (em inglês)",
+      "es": "Disculpas de Rahul Patil en la cuenta de Anthropic en X (31 de diciembre de 2026) (en inglés)"
+     },
+     "url": "https://x.com/AnthropicAI/status/2138823724597948788"
+    },
+    {
+     "name": {
+      "en": "David Bellamy's published Claude Desktop cache evidence",
+      "pt": "Evidências do cache do Claude Desktop publicadas por David Bellamy (em inglês)",
+      "es": "Evidencias de la caché de Claude Desktop publicadas por David Bellamy (en inglés)"
+     },
+     "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
+    },
+    {
+     "name": {
+      "en": "Related: the separate Umber Finch device check",
+      "pt": "Relacionado: a verificação de dispositivo distinta Umber Finch",
+      "es": "Relacionado: la comprobación del dispositivo Umber Finch, un caso distinto"
+     },
+     "url": "#fix-claude-desktop-umber-finch"
     }
    ]
   }
